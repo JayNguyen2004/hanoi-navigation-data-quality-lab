@@ -1,0 +1,138 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "forward main",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.84,
+            21.03
+          ],
+          [
+            105.841,
+            21.03
+          ],
+          [
+            105.842,
+            21.03
+          ]
+        ]
+      },
+      "properties": {
+        "id": "forward main",
+        "start": [
+          105.84,
+          21.03
+        ],
+        "end": [
+          105.842,
+          21.03
+        ],
+        "expected": "reachable",
+        "passed": true,
+        "status": "reachable",
+        "distance_m": 207.58,
+        "feature_ids": [
+          "demo-main",
+          "demo-main"
+        ],
+        "snap_start_m": 0.0,
+        "snap_end_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "reverse oneway",
+      "geometry": null,
+      "properties": {
+        "id": "reverse oneway",
+        "start": [
+          105.842,
+          21.03
+        ],
+        "end": [
+          105.84,
+          21.03
+        ],
+        "expected": "unreachable",
+        "passed": true,
+        "status": "unreachable",
+        "distance_m": null,
+        "snap_start_m": 0.0,
+        "snap_end_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "junction route",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.84,
+            21.03
+          ],
+          [
+            105.841,
+            21.03
+          ],
+          [
+            105.841,
+            21.031
+          ],
+          [
+            105.842,
+            21.031
+          ]
+        ]
+      },
+      "properties": {
+        "id": "junction route",
+        "start": [
+          105.84,
+          21.03
+        ],
+        "end": [
+          105.842,
+          21.031
+        ],
+        "expected": "reachable",
+        "passed": true,
+        "status": "reachable",
+        "distance_m": 318.77,
+        "feature_ids": [
+          "demo-main",
+          "demo-north",
+          "demo-east"
+        ],
+        "snap_start_m": 0.0,
+        "snap_end_m": 0.0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "private road excluded",
+      "geometry": null,
+      "properties": {
+        "id": "private road excluded",
+        "start": [
+          105.842,
+          21.03
+        ],
+        "end": [
+          105.843,
+          21.03
+        ],
+        "expected": "unsnapped",
+        "passed": true,
+        "status": "unsnapped",
+        "distance_m": null,
+        "snap_start_m": 0.0,
+        "snap_end_m": 103.78867144242828
+      }
+    }
+  ]
+}

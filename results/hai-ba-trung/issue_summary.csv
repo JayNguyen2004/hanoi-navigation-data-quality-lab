@@ -1,0 +1,10 @@
+﻿issue_code,count
+unmatched_endpoint,386
+outside_boundary,125
+disconnected_component,30
+conditional_tags_unsupported,8
+long_vertex_gap,6
+near_miss_endpoint,6
+junction_without_shared_node,1
+self_intersection,1
+unsupported_turn_restrictions,1

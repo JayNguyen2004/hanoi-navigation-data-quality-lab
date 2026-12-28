@@ -1,0 +1,136 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo-main:0",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes",
+        "maxspeed": "30",
+        "source_id": "demo-main",
+        "part": 0,
+        "length_m": 207.58
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.84,
+            21.03
+          ],
+          [
+            105.841,
+            21.03
+          ],
+          [
+            105.842,
+            21.03
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-north:0",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes",
+        "maxspeed": "30",
+        "source_id": "demo-north",
+        "part": 0,
+        "length_m": 111.2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.841,
+            21.03
+          ],
+          [
+            105.841,
+            21.031
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-east:0",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes",
+        "source_id": "demo-east",
+        "part": 0,
+        "length_m": 103.79
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.841,
+            21.031
+          ],
+          [
+            105.842,
+            21.031
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-return:0",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes",
+        "source_id": "demo-return",
+        "part": 0,
+        "length_m": 111.2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.842,
+            21.031
+          ],
+          [
+            105.842,
+            21.03
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-service:0",
+      "properties": {
+        "highway": "service",
+        "source": "synthetic_test_only",
+        "access": "private",
+        "source_id": "demo-service",
+        "part": 0,
+        "length_m": 103.79
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.842,
+            21.03
+          ],
+          [
+            105.843,
+            21.03
+          ]
+        ]
+      }
+    }
+  ]
+}

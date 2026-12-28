@@ -1,0 +1,11 @@
+QStandardPaths: wrong permissions on runtime directory /home/agent/.local/run, 0755 instead of 0700
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Audit issue points True 564 /tmp/hanoi-qa-real-run/hanoi-route-qa-v2/results/hai-ba-trung/issues.geojson
+Audited road geometry True 1387 /tmp/hanoi-qa-real-run/hanoi-route-qa-v2/results/hai-ba-trung/network.geojson
+OSM ward study boundary True 1 /tmp/hanoi-qa-real-run/hanoi-route-qa-v2/data/hai-ba-trung/boundary.geojson
+Route regression True 5 /tmp/hanoi-qa-real-run/hanoi-route-qa-v2/results/hai-ba-trung/routes.geojson
+All four QGIS project layers reopened and counts verified.

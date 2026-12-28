@@ -1,0 +1,20 @@
+{
+  "osm_base": "2026-12-28T05:56:58Z",
+  "source_sha256": "b67af77e3008e88ca79f2ac0eb4498da42890eb103b6ddf75610ed1f25410188",
+  "counts": {
+    "nodes": 16803,
+    "ways": 4580,
+    "relations": 123
+  },
+  "ward_area_km2": 3.931252,
+  "buffer_area_km2": 3.931252,
+  "buffer_m": 0.0,
+  "query_bbox_wsen": null,
+  "excluded_ways": {
+    "outside_buffer": 1507,
+    "nonlinear_or_area": 27
+  },
+  "missing_node_ways": [],
+  "relation_id": "19335053",
+  "restriction_count_raw": 64
+}

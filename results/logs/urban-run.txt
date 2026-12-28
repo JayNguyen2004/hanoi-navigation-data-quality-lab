@@ -1,0 +1,2 @@
+Road parts: 509 | Errors: 2 | Warnings: 32 | Components: 9
+exit_code=1

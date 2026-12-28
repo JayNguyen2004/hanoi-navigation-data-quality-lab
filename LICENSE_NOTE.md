@@ -1,0 +1,7 @@
+# License and attribution
+
+No software license was present in the supplied prototype and no new license has been selected in this release. The repository owner should confirm ownership/permissions and choose a license before public redistribution or accepting contributions. This file does not itself grant an open-source license.
+
+The included example geometries are fictional test fixtures and are not sourced from OpenStreetMap or a survey. Do not upload them to OSM. When using externally sourced data, record its actual license, provenance and attribution; the source's terms are separate from the software licensing decision. The real OSM extract and adapted database outputs under data/hai-ba-trung and results/hai-ba-trung are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), licensed under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The synthetic fixture data is separate. No third-party runtime Python libraries are bundled.
+
+Additional real OSM datasets under `data/hai-ba-trung-buffer`, `data/multiward`, and adapted spatial/database outputs in `results/v3` are likewise © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The complete underlying XML and adapted database files are included. Rendered maps, figures and offline HTML retain attribution. The repository does not imply rights to software originating in any prior project.

@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "QA-000001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.84,
+          21.03
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000001",
+        "feature_id": "demo-main",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.843,
+          21.03
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000002",
+        "feature_id": "demo-service",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    }
+  ]
+}

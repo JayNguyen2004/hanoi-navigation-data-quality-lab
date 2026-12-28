@@ -1,0 +1,645 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "QA-000001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82424575,
+          21.02231697
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000001",
+        "feature_id": "injected-duplicate",
+        "code": "duplicate_geometry",
+        "severity": "warning",
+        "detail": "Identical vertex sequence, including reverse order",
+        "related_feature_id": "E-04-03"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835438,
+          21.0263
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000002",
+        "feature_id": "injected-zero-length",
+        "code": "duplicate_vertex",
+        "severity": "warning",
+        "detail": "Part 0, consecutive vertices 0/1 overlap",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835438,
+          21.0263
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000003",
+        "feature_id": "injected-zero-length",
+        "code": "zero_length",
+        "severity": "error",
+        "detail": "Zero-length part excluded",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835936,
+          21.0305
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000004",
+        "feature_id": "injected-duplicate-vertex",
+        "code": "duplicate_vertex",
+        "severity": "warning",
+        "detail": "Part 0, consecutive vertices 0/1 overlap",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835936,
+          21.0305
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000005",
+        "feature_id": "injected-duplicate-vertex",
+        "code": "review_maxspeed",
+        "severity": "warning",
+        "detail": "Review maxspeed=fast; not parsed by this profile",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000006",
+      "geometry": null,
+      "properties": {
+        "issue_id": "QA-000006",
+        "feature_id": "injected-invalid-crs",
+        "code": "invalid_coordinates",
+        "severity": "error",
+        "detail": "Part 0: Coordinate outside WGS84 bounds",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83909,
+          21.02375
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000007",
+        "feature_id": "injected-outside-boundary",
+        "code": "outside_boundary",
+        "severity": "warning",
+        "detail": "Vertex outside supplied polygon boundary (not clipping)",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82249,
+          21.0247625
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000008",
+        "feature_id": "grade-separated-bridge",
+        "code": "long_vertex_gap",
+        "severity": "warning",
+        "detail": "Part 0, segment 0: 947.6 m",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.823590755,
+          21.022318300000002
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000009",
+        "feature_id": "E-04-03",
+        "code": "overlapping_segments",
+        "severity": "warning",
+        "detail": "Collinear overlapping road segments",
+        "related_feature_id": "injected-duplicate"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.824023495,
+          21.022308449999997
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000010",
+        "feature_id": "E-04-03",
+        "code": "overlapping_segments",
+        "severity": "warning",
+        "detail": "Collinear overlapping road segments",
+        "related_feature_id": "injected-duplicate"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000011",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82843627,
+          21.026708980000002
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000011",
+        "feature_id": "E-10-09",
+        "code": "junction_without_shared_node",
+        "severity": "warning",
+        "detail": "At-grade crossing or T-junction candidate without explicit shared node",
+        "related_feature_id": "injected-unnoded-T"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83614349999999,
+          21.0246125
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000012",
+        "feature_id": "injected-self-cross",
+        "code": "self_intersection",
+        "severity": "warning",
+        "detail": "Non-simple road geometry",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83577,
+          21.02225
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000013",
+        "feature_id": "isolated-oneway-A",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83743,
+          21.02225
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000014",
+        "feature_id": "isolated-oneway-B",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.818672,
+          21.02525
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000015",
+        "feature_id": "private-spur",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82843627,
+          21.026888980000003
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000016",
+        "feature_id": "injected-unnoded-T",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.831146595,
+          21.02292727
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000017",
+        "feature_id": "injected-near-miss",
+        "code": "near_miss_endpoint",
+        "severity": "warning",
+        "detail": "Endpoint 1.11 m from another road; review undershoot/near miss",
+        "related_feature_id": "E-13-04"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.831146595,
+          21.02314727
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000018",
+        "feature_id": "injected-near-miss",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835272,
+          21.0239
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000019",
+        "feature_id": "injected-self-cross",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.837015,
+          21.0239
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000020",
+        "feature_id": "injected-self-cross",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835936,
+          21.0305
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000021",
+        "feature_id": "injected-duplicate-vertex",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.836932,
+          21.0305
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000022",
+        "feature_id": "injected-duplicate-vertex",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000023",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83909,
+          21.02375
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000023",
+        "feature_id": "injected-outside-boundary",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000024",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83992,
+          21.02375
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000024",
+        "feature_id": "injected-outside-boundary",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000025",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82249,
+          21.0247625
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000025",
+        "feature_id": "grade-separated-bridge",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000026",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83162,
+          21.0247625
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000026",
+        "feature_id": "grade-separated-bridge",
+        "code": "unmatched_endpoint",
+        "severity": "warning",
+        "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000027",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83577,
+          21.0275
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000027",
+        "feature_id": "isolated-loop-0",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 4 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000028",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835272,
+          21.0239
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000028",
+        "feature_id": "injected-self-cross",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 4 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000029",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83577,
+          21.02225
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000029",
+        "feature_id": "isolated-oneway-A",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 3 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000030",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82843627,
+          21.026708980000002
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000030",
+        "feature_id": "injected-unnoded-T",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 2 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000031",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.831146595,
+          21.02292727
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000031",
+        "feature_id": "injected-near-miss",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 2 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000032",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.835936,
+          21.0305
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000032",
+        "feature_id": "injected-duplicate-vertex",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 2 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000033",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.83909,
+          21.02375
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000033",
+        "feature_id": "injected-outside-boundary",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 2 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "QA-000034",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          105.82249,
+          21.0247625
+        ]
+      },
+      "properties": {
+        "issue_id": "QA-000034",
+        "feature_id": "grade-separated-bridge",
+        "code": "disconnected_component",
+        "severity": "warning",
+        "detail": "Weak motorcar component with 2 nodes, outside largest component",
+        "related_feature_id": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿id,start,end,start_osm_node,end_osm_node,status,distance_m,start_component_size,end_component_size,explanation,snap_start_m,snap_end_m
+WE-01,Nguyễn Thượng Hiền / Trần Bình Trọng,Nguyễn Huy Tự / Trần Khánh Dư,102994445,995292117,unreachable,,135,1503,Different weak components,0.0,0.0
+EW-02,Nguyễn Huy Tự / Trần Khánh Dư,Nguyễn Thượng Hiền / Trần Bình Trọng,995292117,102994445,unreachable,,1503,135,Different weak components,0.0,0.0
+NS-03,Bà Triệu / Trần Nhân Tông,Bà Triệu / Lê Đại Hành,102999741,98023547,reachable,705.23,1503,1503,Directed path found,0.0,0.0
+SN-04,Bà Triệu / Lê Đại Hành,Bà Triệu / Trần Nhân Tông,98023547,102999741,reachable,840.1,1503,1503,Directed path found,0.0,0.0
+SW-SE-05,Nguyễn Đình Chiểu / Vân Hồ 3,Lò Đúc / Nguyễn Cao,8167688782,103007947,unreachable,,1503,1503,No directed path within same weak component,0.0,0.0

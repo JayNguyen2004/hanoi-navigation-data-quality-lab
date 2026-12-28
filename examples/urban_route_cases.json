@@ -1,0 +1,74 @@
+[
+  {
+    "id": "cross-grid perimeter",
+    "start": [
+      105.81999039,
+      21.02000171
+    ],
+    "end": [
+      105.83396033,
+      21.03041564
+    ],
+    "expect": "reachable"
+  },
+  {
+    "id": "central trunk to northeast",
+    "start": [
+      105.82009869,
+      21.02523743
+    ],
+    "end": [
+      105.83396033,
+      21.03041564
+    ],
+    "expect": "reachable"
+  },
+  {
+    "id": "isolated one-way forward",
+    "start": [
+      105.83577,
+      21.02225
+    ],
+    "end": [
+      105.83743,
+      21.02225
+    ],
+    "expect": "reachable"
+  },
+  {
+    "id": "isolated one-way reverse",
+    "start": [
+      105.83743,
+      21.02225
+    ],
+    "end": [
+      105.83577,
+      21.02225
+    ],
+    "expect": "unreachable"
+  },
+  {
+    "id": "main network to isolated loop",
+    "start": [
+      105.83409163,
+      21.02740142
+    ],
+    "end": [
+      105.83577,
+      21.0275
+    ],
+    "expect": "unreachable"
+  },
+  {
+    "id": "private spur endpoint",
+    "start": [
+      105.82009869,
+      21.02523743
+    ],
+    "end": [
+      105.818672,
+      21.02525
+    ],
+    "expect": "unsnapped"
+  }
+]

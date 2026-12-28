@@ -1,0 +1,6 @@
+{
+  "python_js_named_algorithm_comparisons": 30,
+  "custom_map_endpoint_handler_checks": 2,
+  "filter_and_viewport_handlers": "passed",
+  "actual_browser_render": "not tested"
+}

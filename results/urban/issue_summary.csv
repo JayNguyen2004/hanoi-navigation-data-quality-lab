@@ -1,0 +1,14 @@
+﻿code,severity,count
+disconnected_component,warning,8
+duplicate_geometry,warning,1
+duplicate_vertex,warning,2
+invalid_coordinates,error,1
+junction_without_shared_node,warning,1
+long_vertex_gap,warning,1
+near_miss_endpoint,warning,1
+outside_boundary,warning,1
+overlapping_segments,warning,2
+review_maxspeed,warning,1
+self_intersection,warning,1
+unmatched_endpoint,warning,13
+zero_length,error,1

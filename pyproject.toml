@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "hanoi-route-qa"
+version = "3.0.0"
+description = "Reproducible OSM network QA and turn-aware multimodal routing experiments."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+[project.scripts]
+route-qa = "route_lab.cli:main"
+route-nav = "route_lab.nav_cli:main"
+route-experiment = "route_lab.experiments:main"
+route-change = "route_lab.change_detection:main"
+[tool.setuptools.packages.find]
+include = ["route_lab*"]
+[tool.setuptools.package-data]
+route_lab = ["dashboard.html", "dashboard_v3.html"]

@@ -1,0 +1,1 @@
+Dashboard script smoke test: metrics, list filter, selection and zoom handlers passed (mock DOM/canvas).

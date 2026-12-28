@@ -1,0 +1,10 @@
+{
+  "before_ways": 1387,
+  "after_ways": 1387,
+  "common_ids": 1387,
+  "added_to_selection": [],
+  "missing_from_selection": [],
+  "common_way_changes": [],
+  "unchanged_common": 1387,
+  "limitation": "Selection deltas are not proof of map edits or real road change. Compare equivalent queries, boundaries, timestamps; common ID changes can reflect mapping edits rather than ground change."
+}

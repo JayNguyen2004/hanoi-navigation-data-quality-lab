@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanoi Route QA | Network review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f4;color:#15283b;font-family:system-ui,-apple-system,sans-serif}header{background:#142c41;color:white;padding:22px 5vw}h1{font-size:24px;margin:0 0 6px}header p{margin:0;color:#c4d4de;font-size:14px}main{max-width:1480px;margin:auto;padding:22px 3vw}.metrics{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.metric,.panel{background:white;border:1px solid #dbe4ea;border-radius:10px;padding:16px}.metric span{font-size:12px;color:#596d7e}.metric strong{display:block;font-size:27px;margin-top:3px}.workspace{display:grid;grid-template-columns:minmax(0,2fr) minmax(280px,1fr);gap:14px;margin-top:14px}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}h2{margin:0 0 12px;font-size:17px}button,select,input{font:inherit;font-size:13px;background:white;border:1px solid #b7c6d1;border-radius:6px;padding:8px;color:inherit}button{cursor:pointer}button:hover{background:#edf4f9}canvas{width:100%;height:440px;margin-top:10px;border:1px solid #d4dee5;border-radius:8px;display:block;background:#f6f9fa;touch-action:none;cursor:grab}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#586c7d;margin-top:10px}.dot{width:9px;height:9px;display:inline-block;border-radius:50%;margin-right:4px}.scroll{max-height:476px;overflow:auto}.issue{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #e7edf1;padding:12px 3px;border-radius:0}.issue small{display:block;color:#65798a;margin-top:4px}.issue.active{background:#e9f3fa}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.05em;font-weight:700;margin-right:6px}.error{color:#b42318}.warning{color:#956215}#detail{margin-top:10px;font-size:13px;min-height:35px;color:#40596c}.lower{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:8px;border-bottom:1px solid #e7edf1}th{color:#65798a;font-size:12px}.source{font-size:12px;color:#526678;overflow-wrap:anywhere;line-height:1.6}.filters{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap}.filters select,.filters input{max-width:100%;flex:1;min-width:100px}.muted{font-size:12px;color:#65798a}@media(max-width:850px){.workspace,.lower{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}canvas{height:330px}}
+</style></head><body>
+<header><h1>Hanoi Route QA</h1><p>Road network quality assessment · Offline review · Experimental motorcar profile</p></header>
+<main><div class="metrics" id="metrics"></div>
+<div class="workspace">
+<section class="panel"><h2>Network &amp; issue locations</h2><div class="toolbar"><button id="zoomIn" aria-label="Zoom in">+</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="reset">Fit extent</button><label><input type="checkbox" id="routes" checked> Route tests</label><span class="muted" id="mapInfo"></span></div><canvas id="map" aria-label="Road geometry and QA issue map"></canvas><div class="legend"><span><i class="dot" style="background:#506c81"></i>Road</span><span><i class="dot" style="background:#d14338"></i>Error</span><span><i class="dot" style="background:#d49a2b"></i>Warning</span><span><i class="dot" style="background:#07957c"></i>Test route</span></div><p id="osmCredit" class="muted"></p><div id="detail" aria-live="polite">Select an issue to inspect its location. Drag to pan and scroll to zoom.</div></section>
+<section class="panel"><h2>Issue explorer</h2><div class="filters"><select id="sev" aria-label="Severity"><option value="">All severities</option><option>error</option><option>warning</option></select><select id="code" aria-label="Issue type"><option value="">All issue types</option></select><input id="search" placeholder="Search feature or issue…" aria-label="Search"></div><p class="muted" id="count"></p><div class="scroll" id="issues"></div></section></div>
+<div class="lower"><section class="panel"><h2>Route regression tests</h2><table><thead><tr><th>Case</th><th>Status</th><th>Distance</th><th>Result</th></tr></thead><tbody id="routeTable"></tbody></table></section><section class="panel"><h2>Dataset &amp; scope</h2><div class="source" id="provenance"></div></section></div>
+</main><script>
+const R=/* REPORT_DATA */; const $=id=>document.getElementById(id);
+function el(tag,t,cls){const e=document.createElement(tag);if(t!=null)e.textContent=t;if(cls)e.className=cls;return e;}
+const n=x=>Number(x).toLocaleString('en-US');
+for(const [label,val] of [['Road parts',n(R.valid_lines)],['Length',n((R.total_length_m/1000).toFixed(2))+' km'],['Errors',n(R.error_count)],['Warnings',n(R.warning_count)],['Weak components',n(R.graph.weak_components)]]){
+ const c=el('div',null,'metric');c.append(el('span',label),el('strong',val));$('metrics').append(c);
+}
+for(const code of Object.keys(R.issue_counts)){const o=el('option',code);o.value=code;$('code').append(o)}
+const canvas=$('map'),ctx=canvas.getContext('2d');const roads=R.network.features.map(f=>f.geometry.coordinates);
+const centerLat=roads[0]?.[0]?.[1]??21,cos=Math.max(.01,Math.cos(centerLat*Math.PI/180));const raw=p=>[p[0]*cos,p[1]];
+let xmin=Infinity,xmax=-Infinity,ymin=Infinity,ymax=-Infinity;
+function bounds(p){const [x,y]=raw(p);xmin=Math.min(xmin,x);xmax=Math.max(xmax,x);ymin=Math.min(ymin,y);ymax=Math.max(ymax,y)}
+roads.forEach(line=>line.forEach(bounds));R.issues.forEach(i=>{if(i.coordinates)bounds(i.coordinates)});
+if(!Number.isFinite(xmin)){xmin=105*cos;xmax=106*cos;ymin=20.5;ymax=21.5}
+let cx=(xmin+xmax)/2,cy=(ymin+ymax)/2,zoom=1,offsetX=0,offsetY=0,W,H,scale,filtered=R.issues,selected=null,drag=null;
+function project(p){const [x,y]=raw(p);return [(x-cx)*scale+W/2+offsetX,(cy-y)*scale+H/2+offsetY]}
+function draw(){const box=canvas.getBoundingClientRect(),dpr=devicePixelRatio||1;W=box.width;H=box.height;canvas.width=W*dpr;canvas.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ scale=Math.min((W-40)/Math.max(xmax-xmin,0.00001),(H-40)/Math.max(ymax-ymin,0.00001))*zoom;
+ ctx.lineWidth=1.6;ctx.strokeStyle='#6a8191';ctx.lineCap='round';ctx.beginPath();
+ for(const l of roads){l.forEach((p,i)=>{const [x,y]=project(p);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)})}ctx.stroke();
+ if($('routes').checked){ctx.strokeStyle='#07957c';ctx.lineWidth=3;for(const r of R.route_tests){ctx.beginPath();r.coordinates.forEach((p,i)=>{const [x,y]=project(p);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.stroke()}}
+ for(const i of filtered){if(!i.coordinates)continue;const [x,y]=project(i.coordinates);ctx.beginPath();ctx.arc(x,y,i===selected?8:4,0,Math.PI*2);ctx.fillStyle=i.severity==='error'?'#d14338':'#d49a2b';ctx.fill();ctx.strokeStyle=i===selected?'#142c41':'white';ctx.lineWidth=i===selected?2:1;ctx.stroke()}
+ $('mapInfo').textContent='Local schematic · '+zoom.toFixed(1)+'×';
+}
+function focus(i){selected=i;if(i.coordinates){const [x,y]=project(i.coordinates);offsetX+=W/2-x;offsetY+=H/2-y}$('detail').textContent=i.issue_id+' · '+i.feature_id+' · '+i.detail+(i.coordinates?' · '+i.coordinates.map(v=>v.toFixed(6)).join(', '):' · No spatial location');renderIssues();draw();}
+function renderIssues(){const query=$('search').value.toLowerCase();filtered=R.issues.filter(i=>(!$('sev').value||i.severity===$('sev').value)&&(!$('code').value||i.code===$('code').value)&&[i.feature_id,i.detail,i.code,i.issue_id].join(' ').toLowerCase().includes(query));
+ $('issues').replaceChildren();$('count').textContent=n(filtered.length)+' issues'+(filtered.length>500?' · first 500 listed':'');
+ for(const i of filtered.slice(0,500)){const b=el('button',null,'issue'+(selected===i?' active':''));b.append(el('span',i.severity,'tag '+i.severity),el('strong',i.code.replaceAll('_',' ')),el('small',i.feature_id+' · '+i.detail));b.onclick=()=>focus(i);$('issues').append(b)}
+ if(!filtered.length)$('issues').append(el('p','No matching issues.','muted'));
+}
+for(const k of ['sev','code','search'])$(k).addEventListener(k==='search'?'input':'change',()=>{renderIssues();draw()});
+function changeZoom(f){zoom=Math.max(.3,Math.min(100,zoom*f));draw()}
+$('zoomIn').onclick=()=>changeZoom(1.5);$('zoomOut').onclick=()=>changeZoom(1/1.5);$('reset').onclick=()=>{zoom=1;offsetX=offsetY=0;draw()};$('routes').onchange=draw;
+canvas.addEventListener('wheel',e=>{e.preventDefault();changeZoom(e.deltaY<0?1.2:1/1.2)},{passive:false});
+canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,offsetX,offsetY];canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener('pointermove',e=>{if(drag){offsetX=drag[2]+e.clientX-drag[0];offsetY=drag[3]+e.clientY-drag[1];draw()}});
+canvas.addEventListener('pointerup',e=>{if(drag&&Math.hypot(e.clientX-drag[0],e.clientY-drag[1])<5){const b=canvas.getBoundingClientRect();let near=null,min=12;for(const i of filtered){if(!i.coordinates)continue;const [x,y]=project(i.coordinates),d=Math.hypot(x-e.clientX+b.left,y-e.clientY+b.top);if(d<min){min=d;near=i}}if(near)focus(near)}drag=null});canvas.addEventListener('pointercancel',()=>{drag=null});
+for(const r of R.route_tests){const tr=el('tr');for(const val of [r.id,r.status,r.distance_m==null?'—':n(r.distance_m)+' m',r.passed===null?'Exploratory':r.passed?'PASS':'FAIL'])tr.append(el('td',val));$('routeTable').append(tr)}
+if(!R.route_tests.length){const tr=el('tr'),td=el('td','No route cases supplied.');td.colSpan=4;tr.append(td);$('routeTable').append(tr)}
+const prov=R.provenance||{};if(R.source_metadata?.boundary_relation){$('osmCredit').textContent="© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright";}for(const l of ['Source: '+(prov.source||'Unspecified'),'License / attribution: '+(prov.license_info||'Unspecified'),'Input: '+(prov.input?.filename||'—'),'Graph: '+n(R.graph.nodes)+' nodes · '+n(R.graph.directed_edges)+' directed edges · largest weak component '+(R.graph.largest_component_share*100).toFixed(1)+'%',R.limitation])$('provenance').append(el('p',l));
+window.addEventListener('resize',draw);renderIssues();draw();
+</script></body></html>

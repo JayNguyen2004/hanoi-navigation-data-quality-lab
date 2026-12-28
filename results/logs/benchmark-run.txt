@@ -1,0 +1,5 @@
+{"input_features": 100, "repeats": 3, "times_s": [0.00442, 0.004029, 0.004637], "median_s": 0.00442, "min_s": 0.004029, "max_s": 0.004637, "features_per_second": 22624, "valid_parts": 100, "errors": 0, "warnings": 2}
+{"input_features": 1000, "repeats": 3, "times_s": [0.059471, 0.052637, 0.048757], "median_s": 0.052637, "min_s": 0.048757, "max_s": 0.059471, "features_per_second": 18998, "valid_parts": 1000, "errors": 0, "warnings": 5}
+{"input_features": 5000, "repeats": 3, "times_s": [0.299312, 0.283034, 0.284309], "median_s": 0.284309, "min_s": 0.283034, "max_s": 0.299312, "features_per_second": 17587, "valid_parts": 5000, "errors": 0, "warnings": 29}
+{"input_features": 10000, "repeats": 3, "times_s": [0.61432, 0.617052, 0.58591], "median_s": 0.61432, "min_s": 0.58591, "max_s": 0.617052, "features_per_second": 16278, "valid_parts": 10000, "errors": 0, "warnings": 59}
+{"input_features": 50000, "repeats": 3, "times_s": [3.380281, 3.265139, 3.51364], "median_s": 3.380281, "min_s": 3.265139, "max_s": 3.51364, "features_per_second": 14792, "valid_parts": 50000, "errors": 0, "warnings": 299}

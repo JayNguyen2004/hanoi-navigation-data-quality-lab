@@ -1,0 +1,565 @@
+﻿issue_id,feature_id,severity,code,detail,related_feature_id,longitude,latitude
+QA-000001,dataset,warning,unsupported_turn_restrictions,47 restriction relations not enforced,,,
+QA-000002,way/11550985,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8583962,21.0190759
+QA-000003,way/11551120,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.854072,21.0179264
+QA-000004,way/11551583,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8414031,21.0182234
+QA-000005,way/28913112,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8414055,21.0199175
+QA-000006,way/28913122,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413984,21.0193508
+QA-000007,way/37862131,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413515,21.0110836
+QA-000008,way/59150901,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8587079,21.019044
+QA-000009,way/163843395,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8410324,21.0078205
+QA-000010,way/163843397,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413355,21.0087937
+QA-000011,way/178100060,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8483549,21.0082955
+QA-000012,way/178100077,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8573744,21.0090462
+QA-000013,way/219871157,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8555713,21.0090207
+QA-000014,way/408808099,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8426704,21.0202983
+QA-000015,way/457841319,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8503556,21.0086788
+QA-000016,way/457841322,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8525937,21.0086718
+QA-000017,way/460259937,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8473042,21.019172
+QA-000018,way/464097838,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8604276,21.0090861
+QA-000019,way/464097840,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8584136,21.0090358
+QA-000020,way/464097842,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8623304,21.0088016
+QA-000021,way/600055413,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413104,21.0179853
+QA-000022,way/600485705,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413683,21.0160981
+QA-000023,way/600485708,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413676,21.0162185
+QA-000024,way/600544650,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8632826,21.013738
+QA-000025,way/600544654,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8639262,21.0113862
+QA-000026,way/601455488,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8414823,21.0075347
+QA-000027,way/601476617,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.864485,21.0085702
+QA-000028,way/601529284,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413987,21.0167095
+QA-000029,way/601867550,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.86402,21.0114232
+QA-000030,way/685021666,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8401045,21.0153214
+QA-000031,way/699016139,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8607957,21.0089324
+QA-000032,way/702919608,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8415924,21.0076356
+QA-000033,way/708979871,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8575656,21.0090385
+QA-000034,way/709685352,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8506266,21.008591
+QA-000035,way/710096005,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8485823,21.0111729
+QA-000036,way/711028669,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8545832,21.0086491
+QA-000037,way/711028670,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8549369,21.0088968
+QA-000038,way/711089263,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8484927,21.0082527
+QA-000039,way/711089906,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8658625,21.0088254
+QA-000040,way/711089911,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8643606,21.008583
+QA-000041,way/711089913,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8613737,21.0089488
+QA-000042,way/711091539,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8658804,21.0085714
+QA-000043,way/711091540,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8657599,21.0089389
+QA-000044,way/711119045,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8635329,21.0086304
+QA-000045,way/711134699,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8619996,21.0186433
+QA-000046,way/711138757,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.855011,21.0183662
+QA-000047,way/711372335,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8641016,21.0112501
+QA-000048,way/711372337,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8634841,21.0128872
+QA-000049,way/711530188,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8637369,21.0118001
+QA-000050,way/711530189,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8633719,21.012922
+QA-000051,way/764859227,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8460893,21.0079147
+QA-000052,way/818018266,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8659417,21.0085902
+QA-000053,way/840613329,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8454716,21.0077861
+QA-000054,way/863044709,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8410756,21.0082107
+QA-000055,way/878604347,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8469568,21.0171098
+QA-000056,way/878622961,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.850364,21.0185013
+QA-000057,way/878622988,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8490222,21.0187958
+QA-000058,way/878622989,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.847778,21.019071
+QA-000059,way/878622992,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8494981,21.0188071
+QA-000060,way/879132472,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.851508,21.0183671
+QA-000061,way/879132473,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8499019,21.018639
+QA-000062,way/879132474,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8500488,21.0186058
+QA-000063,way/879132476,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8504145,21.0185297
+QA-000064,way/879132477,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8506032,21.0184935
+QA-000065,way/879792670,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.844498,21.0196969
+QA-000066,way/879792709,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8539568,21.0179465
+QA-000067,way/879792710,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8541431,21.0179727
+QA-000068,way/879792712,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8527901,21.0181779
+QA-000069,way/879792713,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.853025,21.0180736
+QA-000070,way/880504064,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8565702,21.0186307
+QA-000071,way/880504065,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8552247,21.0184242
+QA-000072,way/880504073,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8567739,21.01871
+QA-000073,way/880504074,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8584531,21.0191224
+QA-000074,way/881062572,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8441319,21.0198091
+QA-000075,way/881062584,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8425414,21.0203685
+QA-000076,way/881062585,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8428109,21.0202651
+QA-000077,way/881062586,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8415578,21.0206257
+QA-000078,way/898272869,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8414031,21.0182234
+QA-000079,way/918225680,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8510329,21.0085965
+QA-000080,way/946030641,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8546899,21.0088509
+QA-000081,way/953227389,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8514097,21.008583
+QA-000082,way/954705800,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413912,21.0188449
+QA-000083,way/965041063,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8426704,21.0202983
+QA-000084,way/971422901,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8448097,21.0172681
+QA-000085,way/971422903,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8493412,21.0187503
+QA-000086,way/1067558028,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413112,21.0181068
+QA-000087,way/1087647918,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8473244,21.0081088
+QA-000088,way/1087829916,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8412819,21.0105904
+QA-000089,way/1104594564,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413543,21.0153153
+QA-000090,way/1104594565,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413199,21.0134184
+QA-000091,way/1104594567,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.851299,21.0085855
+QA-000092,way/1107061412,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.847556,21.0191855
+QA-000093,way/1107061456,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8548139,21.0183263
+QA-000094,way/1107666403,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8515988,21.0085743
+QA-000095,way/1107916730,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8606276,21.0088722
+QA-000096,way/1107916731,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8608757,21.008841
+QA-000097,way/1108118616,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.860083,21.0187292
+QA-000098,way/1108118617,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.858915,21.0190685
+QA-000099,way/1108118635,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8639483,21.0115977
+QA-000100,way/1108118636,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8635174,21.012765
+QA-000101,way/1108445913,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8616915,21.0186269
+QA-000102,way/1108445954,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8585615,21.0190811
+QA-000103,way/1109218733,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413584,21.0204461
+QA-000104,way/1109218734,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413515,21.0199889
+QA-000105,way/1109218735,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413428,21.0194826
+QA-000106,way/1109218737,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413311,21.0189758
+QA-000107,way/1109218738,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8412785,21.01871
+QA-000108,way/1113733617,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8544027,21.0086404
+QA-000109,way/1124409200,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413094,21.0178275
+QA-000110,way/1124409201,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8413261,21.0173079
+QA-000111,way/1211560103,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.851748,21.0183239
+QA-000112,way/1225587548,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8476612,21.0190967
+QA-000113,way/1229239672,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8499867,21.0186208
+QA-000114,way/1229242025,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8505078,21.0185114
+QA-000115,way/1240127118,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8565648,21.0186505
+QA-000116,way/1240127118,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8565648,21.0186505
+QA-000117,way/1240199915,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8528936,21.0180897
+QA-000118,way/1246298985,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8443164,21.0198187
+QA-000119,way/1331222477,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.849241,21.0084545
+QA-000120,way/1333362367,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8412932,21.0078348
+QA-000121,way/1368031452,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8518988,21.0086695
+QA-000122,way/1436593859,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8628822,21.0192862
+QA-000123,way/1474600854,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8526149,21.0181279
+QA-000124,way/1559271737,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.851603,21.0182926
+QA-000125,way/1560056162,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8493412,21.0187503
+QA-000126,way/1563676356,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8548234,21.018272
+QA-000127,way/1563677551,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8539568,21.0179465
+QA-000128,way/1563678010,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8566645,21.018663
+QA-000129,way/1564020781,warning,conditional_tags_unsupported,Conditional tags not applied by routing model,,105.8482508,21.0115139
+QA-000130,way/1567229131,warning,long_vertex_gap,"Part 0, segment 12: 706.5 m",,105.841151,20.9795674
+QA-000131,way/1567229131,warning,long_vertex_gap,"Part 0, segment 13: 1060.1 m",,105.8413385,20.9859183
+QA-000132,way/1567229131,warning,long_vertex_gap,"Part 0, segment 14: 502.9 m",,105.841381,20.9954519
+QA-000133,way/1567229131,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8432547,20.956062
+QA-000134,way/1567229133,warning,long_vertex_gap,"Part 0, segment 12: 706.5 m",,105.841053,20.9795679
+QA-000135,way/1567229133,warning,long_vertex_gap,"Part 0, segment 13: 1060.1 m",,105.8412405,20.9859188
+QA-000136,way/1567229133,warning,long_vertex_gap,"Part 0, segment 14: 502.9 m",,105.8412829,20.9954524
+QA-000137,way/1567229133,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8431582,20.9560458
+QA-000138,way/1573846557,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8618049,21.0185343
+QA-000139,way/1573848330,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8611697,21.0184181
+QA-000140,way/1573848342,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.8603005,21.0186077
+QA-000141,way/601418349,warning,self_intersection,Non-simple road geometry,,105.8545996,21.011112
+QA-000142,way/879132478,warning,junction_without_shared_node,At-grade crossing or T-junction candidate without explicit shared node,way/1493317895,105.85207274028289,21.01685316153926
+QA-000143,way/11550985,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8583962,21.0190759
+QA-000144,way/11552218,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8523285,21.0119848
+QA-000145,way/28913112,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8414055,21.0199175
+QA-000146,way/28913122,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413984,21.0193508
+QA-000147,way/59150901,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8587079,21.019044
+QA-000148,way/163843395,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8406625,21.0078991
+QA-000149,way/163843397,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413355,21.0087937
+QA-000150,way/178100060,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8483549,21.0082955
+QA-000151,way/178100077,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8573744,21.0090462
+QA-000152,way/180085324,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8555253,21.0109147
+QA-000153,way/218403567,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.846829,21.0105703
+QA-000154,way/218427308,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8571986,21.0116303
+QA-000155,way/219871157,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8555713,21.0090207
+QA-000156,way/219871159,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8563238,21.0178487
+QA-000157,way/221152909,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8496966,21.0172092
+QA-000158,way/228035037,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8485534,21.0136311
+QA-000159,way/228035038,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8486902,21.0136136
+QA-000160,way/228035063,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8486768,21.0129175
+QA-000161,way/228035064,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8488726,21.0127047
+QA-000162,way/228035234,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8468981,21.0118657
+QA-000163,way/228035391,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8469275,21.0100549
+QA-000164,way/228035394,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8474535,21.009447
+QA-000165,way/228036067,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8497049,21.0175277
+QA-000166,way/228036558,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8481621,21.0176017
+QA-000167,way/228075933,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8480845,21.0165962
+QA-000168,way/251584922,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8454387,21.01542
+QA-000169,way/405076987,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8544071,21.0114599
+QA-000170,way/457841319,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.852259,21.0086774
+QA-000171,way/457841322,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8525937,21.0086718
+QA-000172,way/460259937,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8473042,21.019172
+QA-000173,way/464097840,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8584136,21.0090358
+QA-000174,way/479076326,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.854367,21.0120302
+QA-000175,way/600055413,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8410399,21.017988
+QA-000176,way/600115682,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8562836,21.0172415
+QA-000177,way/600115708,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8608956,21.0144486
+QA-000178,way/600485690,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.843011,21.0160321
+QA-000179,way/600485698,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.842658,21.0168609
+QA-000180,way/600485705,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8410674,21.0156817
+QA-000181,way/600485708,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8404547,21.0161348
+QA-000182,way/600494219,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8467698,21.0149255
+QA-000183,way/600494220,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8460858,21.0138153
+QA-000184,way/600494221,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8462652,21.0143539
+QA-000185,way/600494224,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8548499,21.016051
+QA-000186,way/600494225,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.854921,21.0157668
+QA-000187,way/600494230,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8467681,21.0161014
+QA-000188,way/600496141,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8617902,21.0164428
+QA-000189,way/600515744,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8473172,21.0115158
+QA-000190,way/600544650,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8632826,21.013738
+QA-000191,way/600544656,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8623186,21.0127797
+QA-000192,way/600544658,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8608018,21.0142295
+QA-000193,way/601418347,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8547362,21.011284
+QA-000194,way/601418348,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8533715,21.0095131
+QA-000195,way/601418349,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8545996,21.011112
+QA-000196,way/601418351,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.855346,21.0103019
+QA-000197,way/601418352,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8552322,21.0107941
+QA-000198,way/601418354,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8551678,21.0095222
+QA-000199,way/601418357,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8531692,21.0094469
+QA-000200,way/601423227,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.862968,21.0109979
+QA-000201,way/601423228,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.861007,21.0121863
+QA-000202,way/601423231,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8596793,21.0101582
+QA-000203,way/601423252,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.86381,21.0094309
+QA-000204,way/601423253,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8617875,21.009745
+QA-000205,way/601423254,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8623105,21.0106289
+QA-000206,way/601437467,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8580575,21.0101676
+QA-000207,way/601455488,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8414823,21.0075347
+QA-000208,way/601476617,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.864485,21.0085702
+QA-000209,way/601529284,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413476,21.010746
+QA-000210,way/601867550,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.86402,21.0114232
+QA-000211,way/684081210,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8577273,21.0129187
+QA-000212,way/684081212,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8576857,21.0132066
+QA-000213,way/684081213,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8572937,21.0139891
+QA-000214,way/684083108,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8579446,21.0125118
+QA-000215,way/684083115,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8585457,21.0108589
+QA-000216,way/684083117,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8588829,21.0116468
+QA-000217,way/684083118,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8587142,21.0118659
+QA-000218,way/684089071,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8604289,21.0119862
+QA-000219,way/684894526,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8474708,21.0086825
+QA-000220,way/685021666,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8401045,21.0153214
+QA-000221,way/699016139,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8607957,21.0089324
+QA-000222,way/702919608,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.841594,21.0076232
+QA-000223,way/704700153,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8466714,21.01216
+QA-000224,way/704700155,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8464739,21.0114627
+QA-000225,way/708950524,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8584207,21.0123153
+QA-000226,way/708979871,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8575621,21.0088953
+QA-000227,way/709685352,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8506266,21.008591
+QA-000228,way/711023297,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8531186,21.0103598
+QA-000229,way/711028669,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8545832,21.0086491
+QA-000230,way/711028670,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8549641,21.0087611
+QA-000231,way/711044254,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8528571,21.0090953
+QA-000232,way/711044255,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8529671,21.0090974
+QA-000233,way/711044256,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8533949,21.0091454
+QA-000234,way/711089263,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8484927,21.0082527
+QA-000235,way/711089906,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8658625,21.0088254
+QA-000236,way/711089911,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8643499,21.0084861
+QA-000237,way/711089913,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8614453,21.0088242
+QA-000238,way/711091539,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8659738,21.0084696
+QA-000239,way/711091540,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8657599,21.0089389
+QA-000240,way/711119045,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8635275,21.0085409
+QA-000241,way/711134699,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8619996,21.0186433
+QA-000242,way/711138757,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.855011,21.0183662
+QA-000243,way/711372335,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.864153,21.0112723
+QA-000244,way/711372337,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8634841,21.0128872
+QA-000245,way/711408811,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8542494,21.0137022
+QA-000246,way/711499647,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8571526,21.0153374
+QA-000247,way/711530187,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8643031,21.0099301
+QA-000248,way/711530190,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8625075,21.0148877
+QA-000249,way/764859227,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8460893,21.0079147
+QA-000250,way/818018266,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8659417,21.0085902
+QA-000251,way/838419175,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8527873,21.0141468
+QA-000252,way/840613329,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8454716,21.0077861
+QA-000253,way/863044709,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8410756,21.0082107
+QA-000254,way/865855242,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8445154,21.0182906
+QA-000255,way/865980172,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.849676,21.0108243
+QA-000256,way/868592648,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8503846,21.0116313
+QA-000257,way/868592650,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.850366,21.011204
+QA-000258,way/877859693,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8514528,21.0101741
+QA-000259,way/877859695,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8514721,21.0104295
+QA-000260,way/877898469,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8509385,21.0146598
+QA-000261,way/878622988,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8490358,21.0188499
+QA-000262,way/878622989,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8477959,21.0191422
+QA-000263,way/878622992,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8494981,21.0188071
+QA-000264,way/879132472,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.851508,21.0183671
+QA-000265,way/879132473,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8499156,21.0186932
+QA-000266,way/879132474,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8500613,21.0186604
+QA-000267,way/879132476,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8504219,21.0185875
+QA-000268,way/879132477,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.850614,21.0185486
+QA-000269,way/879792709,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.853965,21.0179879
+QA-000270,way/879792710,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8541431,21.0179727
+QA-000271,way/879792712,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8527901,21.0181779
+QA-000272,way/879792713,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.853029,21.0181142
+QA-000273,way/880504065,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8552247,21.0184242
+QA-000274,way/880504073,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8567739,21.01871
+QA-000275,way/880504074,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8584531,21.0191224
+QA-000276,way/881062584,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8425414,21.0203685
+QA-000277,way/881062585,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8428275,21.0203153
+QA-000278,way/881062586,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8415583,21.020661
+QA-000279,way/888336532,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8604169,21.0117331
+QA-000280,way/888336534,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8609614,21.010058
+QA-000281,way/888336535,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.860838,21.0101056
+QA-000282,way/888336536,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8607092,21.0102033
+QA-000283,way/888336537,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8605376,21.0104937
+QA-000284,way/888336539,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8596,21.0105883
+QA-000285,way/888336540,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.85969,21.0103234
+QA-000286,way/888336541,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8598872,21.0102684
+QA-000287,way/888336541,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8603753,21.0106064
+QA-000288,way/888336543,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8582607,21.0105779
+QA-000289,way/888336545,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8578291,21.0109233
+QA-000290,way/888336546,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.857977,21.0107546
+QA-000291,way/888336548,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8579841,21.0106565
+QA-000292,way/888336549,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8580565,21.0104987
+QA-000293,way/888336550,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8581692,21.0102784
+QA-000294,way/888336551,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8584535,21.0101468
+QA-000295,way/888336552,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8584812,21.0106444
+QA-000296,way/888336553,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8565974,21.0096148
+QA-000297,way/888336554,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.857099,21.0095948
+QA-000298,way/888336556,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.85807,21.0094771
+QA-000299,way/888336558,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8582604,21.0095047
+QA-000300,way/888336559,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.85854,21.0095554
+QA-000301,way/888336560,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8589477,21.0095196
+QA-000302,way/888336561,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8598375,21.0101156
+QA-000303,way/888336572,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8570373,21.0100806
+QA-000304,way/888336578,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8577937,21.0108042
+QA-000305,way/888336580,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8564708,21.0099531
+QA-000306,way/888336582,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.861015,21.010341
+QA-000307,way/888336583,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8609265,21.0103034
+QA-000308,way/888336584,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.860846,21.0102208
+QA-000309,way/888336585,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8616078,21.01053
+QA-000310,way/888336586,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8615541,21.009725
+QA-000311,way/888336589,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8619707,21.0110243
+QA-000312,way/888336599,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8615166,21.0126445
+QA-000313,way/888336615,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8617097,21.0128073
+QA-000314,way/888336616,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8582523,21.0123641
+QA-000315,way/888336618,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8568086,21.0115522
+QA-000316,way/888336619,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8574933,21.0118461
+QA-000317,way/888336621,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8578111,21.0120849
+QA-000318,way/888336622,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.857954,21.0127171
+QA-000319,way/888336623,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8576844,21.0127203
+QA-000320,way/888336625,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8573565,21.0135058
+QA-000321,way/888336626,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8569635,21.0138476
+QA-000322,way/888336626,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8573283,21.0134069
+QA-000323,way/888336630,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8554307,21.0130076
+QA-000324,way/888336631,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8561026,21.0131516
+QA-000325,way/888336632,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8564606,21.0131716
+QA-000326,way/888336634,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.857044,21.0131904
+QA-000327,way/888336635,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8571513,21.013124
+QA-000328,way/888336637,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8574262,21.0124855
+QA-000329,way/888336641,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8563654,21.0137925
+QA-000330,way/888336642,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8562179,21.0137725
+QA-000331,way/888336643,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8561133,21.0137587
+QA-000332,way/888336644,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8560087,21.0137212
+QA-000333,way/888336645,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8556291,21.0129725
+QA-000334,way/888336646,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8553582,21.0126482
+QA-000335,way/888336647,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8545724,21.0135033
+QA-000336,way/888336648,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8546878,21.0125487
+QA-000337,way/888336652,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8550364,21.0135033
+QA-000338,way/888336652,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.855133,21.0125651
+QA-000339,way/888336653,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8547004,21.013452
+QA-000340,way/888336654,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8545375,21.013601
+QA-000341,way/888336657,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8538535,21.0158995
+QA-000342,way/888336658,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8538455,21.0160272
+QA-000343,way/888336659,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8538803,21.0162726
+QA-000344,way/888336660,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8534539,21.0164779
+QA-000345,way/888336660,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8538964,21.0164879
+QA-000346,way/888336661,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.853942,21.0156466
+QA-000347,way/888336662,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8540037,21.0157292
+QA-000348,way/888336663,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8539796,21.0158482
+QA-000349,way/888336664,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8550015,21.0167157
+QA-000350,way/888336665,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8544047,21.0165642
+QA-000351,way/888336666,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8544659,21.0164083
+QA-000352,way/888336667,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8545261,21.0161248
+QA-000353,way/888336668,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8547266,21.0162701
+QA-000354,way/888336669,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.855778,21.0164128
+QA-000355,way/888336670,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8558571,21.0165242
+QA-000356,way/888336671,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8556265,21.0162675
+QA-000357,way/888336672,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8564633,21.0163902
+QA-000358,way/888336673,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8564365,21.016583
+QA-000359,way/888336674,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8556104,21.0166056
+QA-000360,way/888336675,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8558759,21.0160948
+QA-000361,way/888336676,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8557633,21.0162375
+QA-000362,way/888336677,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8569089,21.0166694
+QA-000363,way/888336680,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8577159,21.0152811
+QA-000364,way/888336681,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8560422,21.0156748
+QA-000365,way/888336682,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8569005,21.0158219
+QA-000366,way/888336683,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8561307,21.015554
+QA-000367,way/888336683,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8567637,21.0158995
+QA-000368,way/888336684,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8570775,21.0154713
+QA-000369,way/888336685,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8562782,21.015261
+QA-000370,way/888336685,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8575523,21.0157342
+QA-000371,way/889984897,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8463848,21.0146815
+QA-000372,way/889984901,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8480763,21.014217
+QA-000373,way/889984902,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8521257,21.0141721
+QA-000374,way/889984905,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8522987,21.0148962
+QA-000375,way/895498831,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8596772,21.0159323
+QA-000376,way/895499074,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8593393,21.0171332
+QA-000377,way/896406742,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8623036,21.0144025
+QA-000378,way/897367196,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8522409,21.0113803
+QA-000379,way/897368147,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8525178,21.0120511
+QA-000380,way/897371876,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8469763,21.0096937
+QA-000381,way/897445834,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.855556,21.0097726
+QA-000382,way/897918907,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.842316,21.0162193
+QA-000383,way/918225680,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8510329,21.0085965
+QA-000384,way/946030641,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8546899,21.0088509
+QA-000385,way/953227389,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8514097,21.008583
+QA-000386,way/954148323,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8617513,21.0094208
+QA-000387,way/954705800,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413912,21.0188449
+QA-000388,way/965041063,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8414183,21.0206551
+QA-000389,way/1016569372,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.857681,21.0119409
+QA-000390,way/1034358742,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8611919,21.0096411
+QA-000391,way/1053569302,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8422833,21.0185793
+QA-000392,way/1063191481,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8569535,21.0102322
+QA-000393,way/1067558028,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413112,21.0181068
+QA-000394,way/1080880651,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8455283,21.015226
+QA-000395,way/1080880655,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8454158,21.0144594
+QA-000396,way/1080884304,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8456931,21.0092604
+QA-000397,way/1080884307,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8461235,21.0125592
+QA-000398,way/1080884310,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8460726,21.0140322
+QA-000399,way/1080884316,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8455137,21.0155161
+QA-000400,way/1080910690,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.842384,21.0110686
+QA-000401,way/1080910692,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8425183,21.010832
+QA-000402,way/1080910695,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8425742,21.0112215
+QA-000403,way/1081171781,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8456153,21.0156041
+QA-000404,way/1087647918,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.847342,21.0080262
+QA-000405,way/1087829916,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8412819,21.0105904
+QA-000406,way/1104594564,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413543,21.0153153
+QA-000407,way/1104594565,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413199,21.0134184
+QA-000408,way/1104594567,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8512923,21.0085255
+QA-000409,way/1107061412,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.847556,21.0191855
+QA-000410,way/1107061456,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8548139,21.0183263
+QA-000411,way/1107666403,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8515912,21.0085138
+QA-000412,way/1107916730,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8606276,21.0088722
+QA-000413,way/1107916731,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8608757,21.008841
+QA-000414,way/1108118616,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.860083,21.0187292
+QA-000415,way/1108118617,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.858915,21.0190685
+QA-000416,way/1108118634,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8633075,21.0128086
+QA-000417,way/1108118635,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8639976,21.0116151
+QA-000418,way/1108118636,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8635744,21.0127808
+QA-000419,way/1108445913,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8616915,21.0186269
+QA-000420,way/1108445939,warning,near_miss_endpoint,Endpoint 1.06 m from another road; review undershoot/near miss,way/1108445941,105.8608209,21.0131222
+QA-000421,way/1108445954,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8585353,21.0191639
+QA-000422,way/1109218733,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413584,21.0204461
+QA-000423,way/1109218734,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413515,21.0199889
+QA-000424,way/1109218735,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413428,21.0194826
+QA-000425,way/1109218737,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413311,21.0189758
+QA-000426,way/1109218738,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8412785,21.01871
+QA-000427,way/1111019913,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.853781,21.0174837
+QA-000428,way/1113733617,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8544027,21.0086404
+QA-000429,way/1124409200,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413094,21.0178275
+QA-000430,way/1124409201,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8413261,21.0173079
+QA-000431,way/1149055302,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8585415,21.0110232
+QA-000432,way/1201916366,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8485991,21.0091879
+QA-000433,way/1208505615,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8497026,21.01172
+QA-000434,way/1211560103,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.851748,21.0183239
+QA-000435,way/1216168371,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8612184,21.0158254
+QA-000436,way/1220527312,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8569113,21.013984
+QA-000437,way/1225587548,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8476612,21.0190967
+QA-000438,way/1228202666,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8586013,21.0151958
+QA-000439,way/1229239672,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8499867,21.0186208
+QA-000440,way/1229242025,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8505078,21.0185114
+QA-000441,way/1229830999,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8610279,21.015211
+QA-000442,way/1231308567,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8604472,21.0173922
+QA-000443,way/1231308567,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8604602,21.0173354
+QA-000444,way/1231308568,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8597928,21.017196
+QA-000445,way/1231308569,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8598353,21.0174088
+QA-000446,way/1231308576,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8598915,21.0172773
+QA-000447,way/1231308576,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8599047,21.0172194
+QA-000448,way/1231308594,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8606322,21.0167489
+QA-000449,way/1231308594,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8608842,21.0168014
+QA-000450,way/1231308595,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8610762,21.0167684
+QA-000451,way/1231308596,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8616296,21.0168861
+QA-000452,way/1231308597,warning,near_miss_endpoint,Endpoint 1.90 m from another road; review undershoot/near miss,way/600115730,105.8610289,21.0169761
+QA-000453,way/1231308598,warning,near_miss_endpoint,Endpoint 1.74 m from another road; review undershoot/near miss,way/600115730,105.8615845,21.017093
+QA-000454,way/1231308599,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8618668,21.0169375
+QA-000455,way/1231308600,warning,near_miss_endpoint,Endpoint 1.60 m from another road; review undershoot/near miss,way/600115730,105.8618192,21.017143
+QA-000456,way/1231308601,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8604621,21.0169772
+QA-000457,way/1231308601,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8603745,21.0170182
+QA-000458,way/1231308602,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.860561,21.0165436
+QA-000459,way/1231308602,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8604995,21.0164723
+QA-000460,way/1231374565,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8593471,21.0185627
+QA-000461,way/1231374566,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8594066,21.0184382
+QA-000462,way/1233492876,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8532056,21.0177231
+QA-000463,way/1238550126,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8509358,21.0147126
+QA-000464,way/1238646321,warning,near_miss_endpoint,Endpoint 1.45 m from another road; review undershoot/near miss,way/1238646320,105.8507759,21.0113631
+QA-000465,way/1240127118,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8565648,21.0186505
+QA-000466,way/1240199915,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8528936,21.0180897
+QA-000467,way/1246298985,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8443164,21.0198187
+QA-000468,way/1250193569,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8479653,21.015882
+QA-000469,way/1250193570,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8483044,21.0155124
+QA-000470,way/1250193579,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8507704,21.0173956
+QA-000471,way/1250193583,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.850875,21.0181408
+QA-000472,way/1254353713,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8499467,21.0102617
+QA-000473,way/1256473557,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8510676,21.0092906
+QA-000474,way/1256907120,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8510031,21.009486
+QA-000475,way/1258915698,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8569766,21.0135064
+QA-000476,way/1258915699,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8568058,21.0134953
+QA-000477,way/1258915700,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.856775,21.0132522
+QA-000478,way/1262843273,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8579794,21.0182267
+QA-000479,way/1265045752,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.861767,21.0115395
+QA-000480,way/1265045752,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8615691,21.0118206
+QA-000481,way/1268967679,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8524162,21.0143416
+QA-000482,way/1268967680,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8528114,21.0143908
+QA-000483,way/1290580166,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8460143,21.0134494
+QA-000484,way/1290580167,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8462081,21.0140021
+QA-000485,way/1290580168,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8464682,21.0118704
+QA-000486,way/1305854697,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8495007,21.0146913
+QA-000487,way/1308477373,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8486122,21.0123296
+QA-000488,way/1312202155,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8621496,21.0122602
+QA-000489,way/1312353842,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8560067,21.0107347
+QA-000490,way/1312353844,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8564553,21.0131018
+QA-000491,way/1312353845,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.856067,21.0138432
+QA-000492,way/1312353848,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8575419,21.0128866
+QA-000493,way/1312363601,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8558457,21.0160065
+QA-000494,way/1312363602,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8550055,21.0164109
+QA-000495,way/1312363603,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8571949,21.0181698
+QA-000496,way/1312365156,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8534552,21.0118039
+QA-000497,way/1312365157,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8531857,21.012202
+QA-000498,way/1312365158,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8532064,21.0124843
+QA-000499,way/1312365159,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8533949,21.012806
+QA-000500,way/1312365160,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8530824,21.0130915
+QA-000501,way/1331222477,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.849241,21.0084545
+QA-000502,way/1333362367,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8412932,21.0078348
+QA-000503,way/1333448199,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8468348,21.0164654
+QA-000504,way/1333448209,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8464371,21.0164613
+QA-000505,way/1333448212,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8461546,21.0163798
+QA-000506,way/1333448219,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8454917,21.0167943
+QA-000507,way/1334256296,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8459512,21.014312
+QA-000508,way/1334256302,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8457128,21.0152135
+QA-000509,way/1339364897,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8623469,21.0119894
+QA-000510,way/1368031452,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8519979,21.0085599
+QA-000511,way/1392160833,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8631116,21.0101309
+QA-000512,way/1392251096,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8524414,21.0113547
+QA-000513,way/1409676749,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8601406,21.0110145
+QA-000514,way/1436593859,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8628822,21.0192862
+QA-000515,way/1467221081,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8610336,21.011686
+QA-000516,way/1467221082,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8608887,21.0114706
+QA-000517,way/1474600854,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8526149,21.0181279
+QA-000518,way/1474600854,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.852588,21.0177004
+QA-000519,way/1492978429,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8574379,21.0177139
+QA-000520,way/1492978430,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8574671,21.0180441
+QA-000521,way/1492978432,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8572598,21.0181208
+QA-000522,way/1492978434,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8573693,21.0181609
+QA-000523,way/1493317895,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8520763,21.0171997
+QA-000524,way/1545349528,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8526835,21.0091157
+QA-000525,way/1559271737,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.851603,21.0182926
+QA-000526,way/1563676356,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8548234,21.018272
+QA-000527,way/1567229131,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8432547,20.956062
+QA-000528,way/1567229131,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8416322,21.0077935
+QA-000529,way/1567229133,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8431582,20.9560458
+QA-000530,way/1567229133,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8415342,21.0077952
+QA-000531,way/1573846557,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8618049,21.0185343
+QA-000532,way/1573848330,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8611697,21.0184181
+QA-000533,way/1573848342,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.8603005,21.0186077
+QA-000534,way/1574132265,warning,near_miss_endpoint,Endpoint 1.21 m from another road; review undershoot/near miss,way/1492978434,105.8573217,21.0180908
+QA-000535,way/408808099,warning,disconnected_component,"Weak motorcar component with 135 nodes, outside largest component",,105.842177,21.0188567
+QA-000536,way/1216168361,warning,disconnected_component,"Weak motorcar component with 12 nodes, outside largest component",,105.8602758,21.0184228
+QA-000537,way/1216168368,warning,disconnected_component,"Weak motorcar component with 10 nodes, outside largest component",,105.8605666,21.0172247
+QA-000538,way/767792162,warning,disconnected_component,"Weak motorcar component with 9 nodes, outside largest component",,105.8642799,21.0106771
+QA-000539,way/1108118613,warning,disconnected_component,"Weak motorcar component with 6 nodes, outside largest component",,105.8611894,21.018325
+QA-000540,way/601418357,warning,disconnected_component,"Weak motorcar component with 4 nodes, outside largest component",,105.8521639,21.0094013
+QA-000541,way/601423231,warning,disconnected_component,"Weak motorcar component with 4 nodes, outside largest component",,105.8591723,21.0104411
+QA-000542,way/1254353713,warning,disconnected_component,"Weak motorcar component with 4 nodes, outside largest component",,105.8499467,21.0102617
+QA-000543,way/1415592397,warning,disconnected_component,"Weak motorcar component with 4 nodes, outside largest component",,105.8644223,21.0102774
+QA-000544,way/600544646,warning,disconnected_component,"Weak motorcar component with 3 nodes, outside largest component",,105.8614216,21.0122927
+QA-000545,way/601418347,warning,disconnected_component,"Weak motorcar component with 3 nodes, outside largest component",,105.8547287,21.0116607
+QA-000546,way/711530187,warning,disconnected_component,"Weak motorcar component with 3 nodes, outside largest component",,105.8645542,21.0100688
+QA-000547,way/1063191492,warning,disconnected_component,"Weak motorcar component with 3 nodes, outside largest component",,105.8522283,21.0110394
+QA-000548,way/1474600854,warning,disconnected_component,"Weak motorcar component with 3 nodes, outside largest component",,105.8526149,21.0181279
+QA-000549,way/600115708,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8607234,21.0151464
+QA-000550,way/601867550,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8639262,21.0113862
+QA-000551,way/1063191481,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8564512,21.0101911
+QA-000552,way/1216168367,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8607912,21.0162511
+QA-000553,way/1216168372,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8613843,21.0154728
+QA-000554,way/1258915699,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8567115,21.0134709
+QA-000555,way/1312202155,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8620613,21.0124862
+QA-000556,way/1312363601,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8559458,21.0158348
+QA-000557,way/1312363602,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8547313,21.0164128
+QA-000558,way/1392251096,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8528047,21.0113749
+QA-000559,way/1415592398,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8646076,21.0099894
+QA-000560,way/1415592399,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8648004,21.0097328
+QA-000561,way/1415592400,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8650091,21.0094733
+QA-000562,way/1467221081,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8616218,21.0120599
+QA-000563,way/1467221082,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8609743,21.0115484
+QA-000564,way/1545349528,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.8521379,21.0091148

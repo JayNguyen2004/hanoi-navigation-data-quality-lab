@@ -1,0 +1,3 @@
+﻿issue_id,feature_id,severity,code,detail,related_feature_id,longitude,latitude
+QA-000001,demo-main,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.84,21.03
+QA-000002,demo-service,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.843,21.03

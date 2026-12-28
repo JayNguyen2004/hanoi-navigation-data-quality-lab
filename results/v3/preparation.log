@@ -1,0 +1,9 @@
+QStandardPaths: wrong permissions on runtime directory /home/agent/.local/run, 0755 instead of 0700
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+ward ways 1387 restrictions 47 inside ward km 113.36426 scope km 113.36426
+buffer ways 3530 restrictions 120 inside ward km 113.36426 scope km 271.34064
+source: {'osm_base': '2026-12-28T05:47:51Z', 'source_sha256': '43c72ae4244019f8ea9367938d8397cb0624e2d957d676b0e68acd05183936b5', 'counts': {'nodes': 17710, 'ways': 4568, 'relations': 188}, 'ward_area_km2': 2.610549, 'buffer_area_km2': 6.566675, 'buffer_m': 450, 'query_bbox_wsen': [105.8362, 21.0028, 105.8711, 21.0251], 'excluded_ways': {'outside_buffer': 913, 'nonlinear_or_area': 25}, 'missing_node_ways': [], 'relation_id': '19331654', 'restriction_count_raw': 162}

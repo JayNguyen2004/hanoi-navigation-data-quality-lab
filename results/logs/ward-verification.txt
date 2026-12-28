@@ -1,0 +1,1 @@
+Verified the saved OSM snapshot hash, scope counts, audit/export counts, source hashes, exploratory route outcomes, component totals, PNG signatures, unit tests and mock dashboard smoke test.

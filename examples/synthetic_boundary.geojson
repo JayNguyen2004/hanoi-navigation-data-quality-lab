@@ -1,0 +1,33 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Fictional test polygon; not official Hanoi boundary"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          105.839,
+          21.027
+        ],
+        [
+          105.848,
+          21.027
+        ],
+        [
+          105.848,
+          21.033
+        ],
+        [
+          105.839,
+          21.033
+        ],
+        [
+          105.839,
+          21.027
+        ]
+      ]
+    ]
+  }
+}

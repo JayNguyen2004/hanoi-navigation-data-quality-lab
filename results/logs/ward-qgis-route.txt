@@ -1,0 +1,12 @@
+QStandardPaths: wrong permissions on runtime directory /home/agent/.local/run, 0755 instead of 0700
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+Could not create AF_NETLINK socket (Operation not permitted)
+This plugin does not support propagateSizeHints()
+QBasicTimer::start: QBasicTimer can only be used with threads started with QThread
+QBasicTimer::start: QBasicTimer can only be used with threads started with QThread
+QGIS version: 3.40.6-Bratislava
+Loaded actual exports: network=1387, issues=0, route records=1
+Captured real native QGIS review widget: hai-ba-trung-route.png, 1700×1080

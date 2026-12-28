@@ -1,0 +1,50 @@
+[
+  {
+    "id": "forward main",
+    "start": [
+      105.84,
+      21.03
+    ],
+    "end": [
+      105.842,
+      21.03
+    ],
+    "expect": "reachable"
+  },
+  {
+    "id": "reverse oneway",
+    "start": [
+      105.842,
+      21.03
+    ],
+    "end": [
+      105.84,
+      21.03
+    ],
+    "expect": "unreachable"
+  },
+  {
+    "id": "junction route",
+    "start": [
+      105.84,
+      21.03
+    ],
+    "end": [
+      105.842,
+      21.031
+    ],
+    "expect": "reachable"
+  },
+  {
+    "id": "private road excluded",
+    "start": [
+      105.842,
+      21.03
+    ],
+    "end": [
+      105.843,
+      21.03
+    ],
+    "expect": "unsnapped"
+  }
+]

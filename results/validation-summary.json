@@ -1,0 +1,49 @@
+{
+  "data_scope": "synthetic test fixtures only",
+  "test_suite": {
+    "tests": 37,
+    "passed": 37,
+    "evidence": "results/logs/unit-tests.txt"
+  },
+  "route_cases": {
+    "passed": 10,
+    "total": 10,
+    "clean_fixture": 4,
+    "urban_fixture": 6
+  },
+  "urban_fixture": {
+    "input_features": 511,
+    "valid_parts": 509,
+    "errors": 2,
+    "warnings": 32,
+    "valid_length_m": 45098.25,
+    "weak_components": 9,
+    "graph_nodes": 786,
+    "directed_edges": 1446,
+    "largest_weak_component_share": 0.9733
+  },
+  "defect_fixture": {
+    "expected_issue_codes_present": 12,
+    "expected_issue_codes": [
+      "disconnected_component",
+      "duplicate_geometry",
+      "duplicate_vertex",
+      "invalid_coordinates",
+      "junction_without_shared_node",
+      "near_miss_endpoint",
+      "outside_boundary",
+      "overlapping_segments",
+      "review_maxspeed",
+      "self_intersection",
+      "unmatched_endpoint",
+      "zero_length"
+    ],
+    "observed_issue_records": 33
+  },
+  "benchmark": {
+    "features_max": 50000,
+    "repeats_per_size": 3,
+    "median_seconds_at_max": 3.380281
+  },
+  "validation": "Reports, spatial export counts, source hashes, expected issue codes and regression cases verified. Not a field accuracy or full browser validation."
+}

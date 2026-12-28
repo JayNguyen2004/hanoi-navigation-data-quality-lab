@@ -1,0 +1,325 @@
+{
+  "seed": 20261228,
+  "cases": [
+    {
+      "id": "WE-01",
+      "start": "102994445",
+      "end": "995292117",
+      "type": "named",
+      "start_label": "Nguyễn Thượng Hiền / Trần Bình Trọng",
+      "end_label": "Nguyễn Huy Tự / Trần Khánh Dư"
+    },
+    {
+      "id": "EW-02",
+      "start": "995292117",
+      "end": "102994445",
+      "type": "named",
+      "start_label": "Nguyễn Huy Tự / Trần Khánh Dư",
+      "end_label": "Nguyễn Thượng Hiền / Trần Bình Trọng"
+    },
+    {
+      "id": "NS-03",
+      "start": "102999741",
+      "end": "98023547",
+      "type": "named",
+      "start_label": "Bà Triệu / Trần Nhân Tông",
+      "end_label": "Bà Triệu / Lê Đại Hành"
+    },
+    {
+      "id": "SN-04",
+      "start": "98023547",
+      "end": "102999741",
+      "type": "named",
+      "start_label": "Bà Triệu / Lê Đại Hành",
+      "end_label": "Bà Triệu / Trần Nhân Tông"
+    },
+    {
+      "id": "SW-SE-05",
+      "start": "8167688782",
+      "end": "103007947",
+      "type": "named",
+      "start_label": "Nguyễn Đình Chiểu / Vân Hồ 3",
+      "end_label": "Lò Đúc / Nguyễn Cao"
+    },
+    {
+      "id": "R-01",
+      "start": "5704543861",
+      "end": "421501193",
+      "type": "seeded",
+      "start_label": "OSM node 5704543861",
+      "end_label": "OSM node 421501193"
+    },
+    {
+      "id": "R-02",
+      "start": "6667987118",
+      "end": "8173551020",
+      "type": "seeded",
+      "start_label": "OSM node 6667987118",
+      "end_label": "OSM node 8173551020"
+    },
+    {
+      "id": "R-03",
+      "start": "11197869095",
+      "end": "8179214849",
+      "type": "seeded",
+      "start_label": "OSM node 11197869095",
+      "end_label": "OSM node 8179214849"
+    },
+    {
+      "id": "R-04",
+      "start": "5716648787",
+      "end": "6617787567",
+      "type": "seeded",
+      "start_label": "OSM node 5716648787",
+      "end_label": "OSM node 6617787567"
+    },
+    {
+      "id": "R-05",
+      "start": "5716281512",
+      "end": "5707599775",
+      "type": "seeded",
+      "start_label": "OSM node 5716281512",
+      "end_label": "OSM node 5707599775"
+    },
+    {
+      "id": "R-06",
+      "start": "11621684815",
+      "end": "11621684840",
+      "type": "seeded",
+      "start_label": "OSM node 11621684815",
+      "end_label": "OSM node 11621684840"
+    },
+    {
+      "id": "R-07",
+      "start": "14124133177",
+      "end": "8259084751",
+      "type": "seeded",
+      "start_label": "OSM node 14124133177",
+      "end_label": "OSM node 8259084751"
+    },
+    {
+      "id": "R-08",
+      "start": "8259070070",
+      "end": "13026648790",
+      "type": "seeded",
+      "start_label": "OSM node 8259070070",
+      "end_label": "OSM node 13026648790"
+    },
+    {
+      "id": "R-09",
+      "start": "13026648774",
+      "end": "102992079",
+      "type": "seeded",
+      "start_label": "OSM node 13026648774",
+      "end_label": "OSM node 102992079"
+    },
+    {
+      "id": "R-10",
+      "start": "8173551083",
+      "end": "10142626182",
+      "type": "seeded",
+      "start_label": "OSM node 8173551083",
+      "end_label": "OSM node 10142626182"
+    },
+    {
+      "id": "R-11",
+      "start": "14188777197",
+      "end": "8189781669",
+      "type": "seeded",
+      "start_label": "OSM node 14188777197",
+      "end_label": "OSM node 8189781669"
+    },
+    {
+      "id": "R-12",
+      "start": "319490589",
+      "end": "13820937911",
+      "type": "seeded",
+      "start_label": "OSM node 319490589",
+      "end_label": "OSM node 13820937911"
+    },
+    {
+      "id": "R-13",
+      "start": "6685099241",
+      "end": "11419728441",
+      "type": "seeded",
+      "start_label": "OSM node 6685099241",
+      "end_label": "OSM node 11419728441"
+    },
+    {
+      "id": "R-14",
+      "start": "10142034359",
+      "end": "11389502011",
+      "type": "seeded",
+      "start_label": "OSM node 10142034359",
+      "end_label": "OSM node 11389502011"
+    },
+    {
+      "id": "R-15",
+      "start": "8167688785",
+      "end": "13008625318",
+      "type": "seeded",
+      "start_label": "OSM node 8167688785",
+      "end_label": "OSM node 13008625318"
+    },
+    {
+      "id": "R-16",
+      "start": "13680910882",
+      "end": "11965817580",
+      "type": "seeded",
+      "start_label": "OSM node 13680910882",
+      "end_label": "OSM node 11965817580"
+    },
+    {
+      "id": "R-17",
+      "start": "2366820480",
+      "end": "10142034292",
+      "type": "seeded",
+      "start_label": "OSM node 2366820480",
+      "end_label": "OSM node 10142034292"
+    },
+    {
+      "id": "R-18",
+      "start": "5710118228",
+      "end": "8184202764",
+      "type": "seeded",
+      "start_label": "OSM node 5710118228",
+      "end_label": "OSM node 8184202764"
+    },
+    {
+      "id": "R-19",
+      "start": "8340574473",
+      "end": "84806343",
+      "type": "seeded",
+      "start_label": "OSM node 8340574473",
+      "end_label": "OSM node 84806343"
+    },
+    {
+      "id": "R-20",
+      "start": "8179214826",
+      "end": "11733538724",
+      "type": "seeded",
+      "start_label": "OSM node 8179214826",
+      "end_label": "OSM node 11733538724"
+    },
+    {
+      "id": "R-21",
+      "start": "103005820",
+      "end": "11733538721",
+      "type": "seeded",
+      "start_label": "OSM node 103005820",
+      "end_label": "OSM node 11733538721"
+    },
+    {
+      "id": "R-22",
+      "start": "10282179335",
+      "end": "8173550216",
+      "type": "seeded",
+      "start_label": "OSM node 10282179335",
+      "end_label": "OSM node 8173550216"
+    },
+    {
+      "id": "R-23",
+      "start": "11420294199",
+      "end": "6689714417",
+      "type": "seeded",
+      "start_label": "OSM node 11420294199",
+      "end_label": "OSM node 6689714417"
+    },
+    {
+      "id": "R-24",
+      "start": "11621684841",
+      "end": "9907062283",
+      "type": "seeded",
+      "start_label": "OSM node 11621684841",
+      "end_label": "OSM node 9907062283"
+    },
+    {
+      "id": "R-25",
+      "start": "11197872514",
+      "end": "13008625314",
+      "type": "seeded",
+      "start_label": "OSM node 11197872514",
+      "end_label": "OSM node 13008625314"
+    },
+    {
+      "id": "R-26",
+      "start": "6689794094",
+      "end": "12147077289",
+      "type": "seeded",
+      "start_label": "OSM node 6689794094",
+      "end_label": "OSM node 12147077289"
+    },
+    {
+      "id": "R-27",
+      "start": "14233045749",
+      "end": "8121037396",
+      "type": "seeded",
+      "start_label": "OSM node 14233045749",
+      "end_label": "OSM node 8121037396"
+    },
+    {
+      "id": "R-28",
+      "start": "102991303",
+      "end": "14233045750",
+      "type": "seeded",
+      "start_label": "OSM node 102991303",
+      "end_label": "OSM node 14233045750"
+    },
+    {
+      "id": "R-29",
+      "start": "98022529",
+      "end": "5710267069",
+      "type": "seeded",
+      "start_label": "OSM node 98022529",
+      "end_label": "OSM node 5710267069"
+    },
+    {
+      "id": "R-30",
+      "start": "8189781623",
+      "end": "14238315973",
+      "type": "seeded",
+      "start_label": "OSM node 8189781623",
+      "end_label": "OSM node 14238315973"
+    },
+    {
+      "id": "R-31",
+      "start": "11733538725",
+      "end": "8344828735",
+      "type": "seeded",
+      "start_label": "OSM node 11733538725",
+      "end_label": "OSM node 8344828735"
+    },
+    {
+      "id": "R-32",
+      "start": "8259084766",
+      "end": "10142034339",
+      "type": "seeded",
+      "start_label": "OSM node 8259084766",
+      "end_label": "OSM node 10142034339"
+    },
+    {
+      "id": "R-33",
+      "start": "14184656061",
+      "end": "5710267069",
+      "type": "seeded",
+      "start_label": "OSM node 14184656061",
+      "end_label": "OSM node 5710267069"
+    },
+    {
+      "id": "R-34",
+      "start": "14233590007",
+      "end": "5716239306",
+      "type": "seeded",
+      "start_label": "OSM node 14233590007",
+      "end_label": "OSM node 5716239306"
+    },
+    {
+      "id": "R-35",
+      "start": "8259084631",
+      "end": "12973295082",
+      "type": "seeded",
+      "start_label": "OSM node 8259084631",
+      "end_label": "OSM node 12973295082"
+    }
+  ]
+}

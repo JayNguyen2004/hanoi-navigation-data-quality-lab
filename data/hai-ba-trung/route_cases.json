@@ -1,0 +1,77 @@
+[
+  {
+    "id": "WE-01",
+    "start": [
+      105.8440234,
+      21.0188761
+    ],
+    "end": [
+      105.8627915,
+      21.0140733
+    ],
+    "start_osm_node": "102994445",
+    "end_osm_node": "995292117",
+    "start_label": "Nguyễn Thượng Hiền / Trần Bình Trọng",
+    "end_label": "Nguyễn Huy Tự / Trần Khánh Dư"
+  },
+  {
+    "id": "EW-02",
+    "start": [
+      105.8627915,
+      21.0140733
+    ],
+    "end": [
+      105.8440234,
+      21.0188761
+    ],
+    "start_osm_node": "995292117",
+    "end_osm_node": "102994445",
+    "start_label": "Nguyễn Huy Tự / Trần Khánh Dư",
+    "end_label": "Nguyễn Thượng Hiền / Trần Bình Trọng"
+  },
+  {
+    "id": "NS-03",
+    "start": [
+      105.8492523,
+      21.0169984
+    ],
+    "end": [
+      105.8490747,
+      21.0106586
+    ],
+    "start_osm_node": "102999741",
+    "end_osm_node": "98023547",
+    "start_label": "Bà Triệu / Trần Nhân Tông",
+    "end_label": "Bà Triệu / Lê Đại Hành"
+  },
+  {
+    "id": "SN-04",
+    "start": [
+      105.8490747,
+      21.0106586
+    ],
+    "end": [
+      105.8492523,
+      21.0169984
+    ],
+    "start_osm_node": "98023547",
+    "end_osm_node": "102999741",
+    "start_label": "Bà Triệu / Lê Đại Hành",
+    "end_label": "Bà Triệu / Trần Nhân Tông"
+  },
+  {
+    "id": "SW-SE-05",
+    "start": [
+      105.8458178,
+      21.0108533
+    ],
+    "end": [
+      105.8593349,
+      21.0114263
+    ],
+    "start_osm_node": "8167688782",
+    "end_osm_node": "103007947",
+    "start_label": "Nguyễn Đình Chiểu / Vân Hồ 3",
+    "end_label": "Lò Đúc / Nguyễn Cao"
+  }
+]

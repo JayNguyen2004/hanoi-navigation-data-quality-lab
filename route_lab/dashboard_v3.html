@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanoi Navigation Data Quality Lab · OSM research dashboard</title>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,sans-serif;color:#173044;background:#eef3f5;font-size:14px;--line:#dce6ec;--muted:#597083;--teal:#087f71}
+*{box-sizing:border-box}body{margin:0}header{background:#142d40;color:#fff;padding:21px 32px;display:flex;align-items:center;gap:20px;justify-content:space-between}
+header h1{font-size:23px;margin:0 0 5px;font-weight:750;letter-spacing:-.5px}header p{margin:0;color:#b8ced9;font-size:13px}header .stamp{font-size:12px;color:#c6dce4;white-space:nowrap}
+main{max-width:1650px;margin:auto;padding:23px 26px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:15px}.metric,.panel{background:white;border:1px solid var(--line);border-radius:11px}
+.metric{padding:17px 18px}.metric span{font-size:12px;color:var(--muted)}.metric strong{font-size:27px;display:block;margin:5px 0 0;font-weight:760;letter-spacing:-.65px;font-variant-numeric:tabular-nums}
+.workspace{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(335px,1fr);gap:14px}.panel{padding:16px}.panel h2{font-size:17px;margin:0 0 5px;letter-spacing:-.2px}.sub{font-size:12px;color:var(--muted);margin:0 0 13px}
+.toolbar{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-bottom:10px}button,select{font:inherit;min-height:36px;border:1px solid #c7d6e0;border-radius:6px;background:#fff;color:#173044;padding:7px 10px}button{cursor:pointer;font-weight:600}button:hover{background:#eef4f6}button.active{border-color:var(--teal);color:var(--teal);background:#e7f4f1}.primary{background:var(--teal);color:white;border-color:var(--teal)}.primary:hover{background:#066c60;color:white}button:focus-visible,select:focus-visible{outline:3px solid #6cbed4;outline-offset:1px}
+canvas{display:block;width:100%;height:565px;border:1px solid var(--line);border-radius:7px;touch-action:none;cursor:crosshair;background:#f5f9fa}
+.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin:11px 0}.key{display:inline-block;width:16px;height:3px;margin-right:4px;vertical-align:middle}.dot{height:8px;width:8px;border-radius:50%;display:inline-block;margin-right:5px}.attribution{color:#526d7c;font-size:11px;line-height:1.5;margin-top:8px}a{color:#126d8a}
+label{font-size:12px;color:#516b7d;display:block;margin:10px 0 4px;font-weight:650}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.formgrid select,select#preset{width:100%}.endpoints{display:grid;gap:8px;margin:10px 0}.endpoint{padding:10px;border:1px solid var(--line);border-radius:6px;background:#f7fafb;font-size:12px;line-height:1.5;overflow-wrap:anywhere}.endpoint b{color:#173044}.pin{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:#087f71}.end .pin{background:#c85f37}.endpoint small{display:block;color:#567182}.buttons{display:flex;gap:8px}.buttons button{flex:1}.result{margin-top:13px;padding:14px;background:#e9f4f2;border:1px solid #cce2df;border-radius:7px}.result strong{font-size:25px;display:block;color:#087f71;letter-spacing:-.6px}.result small{color:#42665f}.result.warn{background:#fbf2e5;border-color:#e7d3bd}.result.warn strong{font-size:17px;color:#a36a1d}.rule-note{font-size:11px;line-height:1.5;color:var(--muted);margin:10px 0}.links{font-size:12px;color:#45616f}
+.lower{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}table{border-collapse:collapse;width:100%;font-size:12px}th,td{text-align:left;padding:9px 5px;border-bottom:1px solid #e7eef1}th{font-size:11px;color:var(--muted)}td.num{text-align:right;font-variant-numeric:tabular-nums}.barrow{display:grid;grid-template-columns:minmax(120px,1.2fr) minmax(60px,1fr) 38px;align-items:center;gap:9px;font-size:12px;margin:9px 0}.bartrack{height:9px;border-radius:5px;background:#e6edf0;overflow:hidden}.bartrack i{display:block;height:100%;background:#d29423;border-radius:5px}.muted{color:var(--muted);font-size:12px}
+@media(max-width:1000px){.workspace,.lower{grid-template-columns:1fr}canvas{height:480px}.metrics{grid-template-columns:repeat(2,1fr)}header{padding:18px 20px}.stamp{display:none}}
+@media(max-width:560px){main{padding:12px}.metric{padding:11px}.metric strong{font-size:22px}canvas{height:400px}header h1{font-size:19px}.panel{padding:12px}}
+</style></head><body>
+<header><div><h1>Hanoi Navigation Data Quality Lab</h1><p>Hai Ba Trung ward · Real OSM snapshot · Directed shortest-path research</p></div><div class="stamp" id="stamp"></div></header>
+<main>
+<div class="metrics" id="metrics"></div>
+<section class="workspace">
+<div class="panel">
+<h2>Network &amp; spatial quality review</h2><p class="sub">Ward boundary, 450 m context window and actual route geometry</p>
+<div class="toolbar"><button id="fitWard">Fit ward</button><button id="fitBuffer" class="active">Fit buffer</button><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><select id="issueFilter" aria-label="Candidate filter"><option value="topology_review">Topology review</option><option value="ward">All ward candidates</option><option value="tagged_endpoint">Tagged endpoints</option><option value="low_priority_endpoint">Endpoint review</option><option value="none">Hide candidates</option></select><label style="margin:0 0 0 auto"><input id="context" type="checkbox" checked> Context roads</label></div>
+<canvas id="map" aria-label="Interactive OSM road network map: click to pick endpoints; drag to pan"></canvas>
+<div class="legend"><span><i class="key" style="background:#7391a4"></i>Major road</span><span><i class="key" style="background:#b0bdc4"></i>Local / path</span><span><i class="key" style="background:#8b9ead"></i>Ward outline</span><span><i class="key" style="background:#087f71"></i>Calculated route</span><span><i class="dot" style="background:#d29423"></i>QA candidate</span></div>
+<div class="attribution">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0 · No basemap · GIS research boundary, not statutory boundary. Scroll to zoom; drag to pan.</div>
+</div>
+<aside class="panel">
+<h2>Route explorer</h2><p class="sub">Run on buffered graph at fixed scenario time 12:00 ICT.</p>
+<div class="formgrid"><div><label for="mode">Profile</label><select id="mode"><option value="motorcar">Motorcar</option><option value="motorcycle">Motorcycle</option><option value="foot">Walking</option></select></div><div><label for="algorithm">Algorithm</label><select id="algorithm"><option value="astar">A*</option><option value="dijkstra">Dijkstra</option></select></div></div>
+<label for="preset">Named test pair</label><select id="preset"></select>
+<div class="endpoints"><div class="endpoint" id="startLabel"><b><i class="pin"></i>Start</b><small>Choose an eligible map node</small></div><div class="endpoint end" id="endLabel"><b><i class="pin"></i>Destination</b><small>Choose an eligible map node</small></div></div>
+<div class="buttons"><button id="pickStart">Pick start</button><button id="pickEnd">Pick destination</button></div>
+<button class="primary" id="route" style="width:100%;margin-top:10px">Find shortest route</button>
+<div class="result" id="result" role="status" aria-live="polite"></div>
+<div class="rule-note" id="ruleStats"></div><p class="rule-note">Research prototype. Unresolved restrictions and access assumptions remain. Do not use as live navigation.</p>
+<table id="comparisons"></table>
+</aside>
+</section>
+<section class="lower">
+<div class="panel"><h2>Candidate triage · within ward</h2><p class="sub">Raw rule triggers classified for manual review, with surrounding roads as context.</p><div id="triage"></div></div>
+<div class="panel"><h2>Mode and scope comparison</h2><p class="sub">Same 40 endpoint pairs · fixed midday scenario · reachable in model.</p><table id="scopeTable"></table><p class="muted">Algorithm agreement verifies implementation consistency, not real-world travel accuracy.</p></div>
+</section>
+</main>
+<script>
+const D=/* PAYLOAD */;
+const $=id=>document.getElementById(id), fmt=x=>Number(x).toLocaleString('en-US'), modeNames={motorcar:'Motorcar',motorcycle:'Motorcycle',foot:'Walking'};
+const sc=D.summary.scenarios, q=D.summary.qa, named=D.cases.filter(x=>x.type==='named');
+$('stamp').textContent='OSM '+D.summary.data.osm_base.replace('T',' ').replace('Z',' UTC');
+const midday=m=>sc.find(x=>x.scope==='buffer'&&x.mode===m&&x.slot==='midday');
+function tag(name,txt){const e=document.createElement(name);e.textContent=txt;return e}
+for(const [label,val] of [['Ward area',D.summary.data.ward_area_km2.toFixed(2)+' km²'],['Context ways',fmt(q.audited_context_ways)],['Ward QA candidates',fmt(q.ward_candidate_records)],['A* / Dijkstra agreement',fmt(D.summary.algorithm_agreement)+' / '+fmt(D.summary.algorithm_pairs)]]){
+ const e=document.createElement('div');e.className='metric';e.append(tag('span',label),tag('strong',val));$('metrics').append(e)}
+for(const v of named){const o=tag('option',v.id+' · '+v.start_label+' → '+v.end_label);o.value=v.id;$('preset').append(o)}
+function table(el,headers,rows){el.replaceChildren();const hr=document.createElement('tr');headers.forEach(h=>hr.append(tag('th',h)));el.append(hr);for(const r of rows){const tr=document.createElement('tr');r.forEach(v=>tr.append(tag('td',v)));el.append(tr)}}
+table($('scopeTable'),['Profile','Ward only','450 m context'],Object.keys(modeNames).map(m=>{const a=sc.find(x=>x.scope==='ward'&&x.mode===m&&x.slot==='midday'),b=midday(m);return [modeNames[m],a.reachable+'/'+a.cases,b.reachable+'/'+b.cases]}))
+const priorities={topology_review:'Topology review',low_priority_endpoint:'Unmatched endpoint',tagged_endpoint:'Tagged endpoint',attribute_or_geometry_review:'Other rule review',rule_error:'Rule error'};
+let mx=Math.max(1,...Object.values(q.ward_priority_counts));for(const [k,v] of Object.entries(q.ward_priority_counts).sort((a,b)=>b[1]-a[1])){const row=document.createElement('div');row.className='barrow';const track=document.createElement('div');track.className='bartrack';const b=document.createElement('i');b.style.width=(100*v/mx)+'%';track.append(b);row.append(tag('span',priorities[k]||k),track,tag('b',fmt(v)));$('triage').append(row)}
+// Metric map coordinates and simple planar display projection, independent of routing metric.
+const cos=Math.cos(21.015*Math.PI/180), xy=p=>[(p[0]-105.85)*cos*111195,(p[1]-21.015)*111195];
+const map=$('map'),ctx=map.getContext('2d');let W,H,scale=1,cx=0,cy=0,activePick=null,start=null,end=null,route=null,drag=null;
+const raw=D.boundary.features[0].geometry, buf=D.buffer.features[0].geometry;
+function rings(g){return g.type==='Polygon'?[g.coordinates]:g.coordinates}
+function extent(g){const pts=rings(g).flat(2).map(xy);return [Math.min(...pts.map(p=>p[0])),Math.min(...pts.map(p=>p[1])),Math.max(...pts.map(p=>p[0])),Math.max(...pts.map(p=>p[1]))]}
+function project(p){let [x,y]=xy(p);return [W/2+(x-cx)*scale,H/2-(y-cy)*scale]}
+function fit(g){let [a,b,c,d]=extent(g);cx=(a+c)/2;cy=(b+d)/2;scale=Math.min(W/(c-a),H/(d-b))*.88;draw()}
+function resize(){let r=map.getBoundingClientRect();W=r.width;H=r.height;let d=devicePixelRatio||1;map.width=Math.round(W*d);map.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0);fit(buf)}
+function trace(points){if(!points.length)return;let a=project(points[0]);ctx.moveTo(...a);for(let p of points.slice(1))ctx.lineTo(...project(p))}
+function polygon(g,fill,stroke,dash){ctx.beginPath();for(const poly of rings(g))for(const ring of poly){trace(ring);ctx.closePath()}ctx.fillStyle=fill;ctx.fill('evenodd');ctx.strokeStyle=stroke;ctx.lineWidth=1.3;ctx.setLineDash(dash);ctx.stroke();ctx.setLineDash([])}
+const major=new Set(['primary','secondary','tertiary','primary_link','secondary_link','trunk']);
+function draw(){
+ ctx.clearRect(0,0,W,H);ctx.fillStyle='#f4f8fa';ctx.fillRect(0,0,W,H);
+ polygon(buf,'#edf3f5','#b4c2ca',[5,6]);polygon(raw,'#ffffff','#6c8798',[5,4]);
+ for(const road of D.roads){
+  if(!$('context').checked&&!road.ward)continue;
+  ctx.beginPath();trace(road.points);ctx.strokeStyle=major.has(road.highway)?'#7592a3':'#b6c4cc';ctx.lineWidth=major.has(road.highway)?1.5:.7;ctx.stroke()
+ }
+ polygon(raw,'#ffffff00','#6c8798',[5,4]);const filter=$('issueFilter').value;
+ if(filter!=='none'){ctx.fillStyle='#d29423';ctx.strokeStyle='#fff';ctx.lineWidth=.8;for(const f of D.issues){if(!f.geometry||f.properties.scope!=='ward'||(filter!=='ward'&&f.properties.priority!==filter))continue;let [x,y]=project(f.geometry.coordinates);ctx.beginPath();ctx.arc(x,y,filter==='topology_review'?4:2.6,0,Math.PI*2);ctx.fill();ctx.stroke()}}
+ const g=currentGraph();if(route&&route.status==='reachable'){ctx.beginPath();trace(route.nodes.map(n=>g.nodes[n]));ctx.lineWidth=4;ctx.strokeStyle='#087f71';ctx.lineJoin='round';ctx.lineCap='round';ctx.stroke()}
+ for(const [n,color,label] of [[start,'#087f71','A'],[end,'#c85f37','B']]){if(n&&g.nodes[n]){const [x,y]=project(g.nodes[n]);ctx.beginPath();ctx.arc(x,y,9,0,Math.PI*2);ctx.fillStyle=color;ctx.fill();ctx.strokeStyle='#fff';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='white';ctx.font='bold 10px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(label,x,y+.5)}}
+ let m=100;while(m*scale<45)m*=2;while(m*scale>170)m/=2;ctx.strokeStyle='#29485b';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(14,H-19);ctx.lineTo(14+m*scale,H-19);ctx.stroke();ctx.fillStyle='#29485b';ctx.font='11px system-ui';ctx.textAlign='left';ctx.fillText(Math.round(m)+' m',14,H-29)
+}
+function currentGraph(){return D.graphs[$('mode').value]}
+function initGraph(g){if(g.adj)return;g.adj={};g.prefixSet=new Set(g.prefixes);g.noSet=new Set(g.no);g.edges.forEach((e,i)=>(g.adj[e[0]]||=[]).push(i))}
+function step(g,state,id){let n=[];for(let p of state){if((g.only[p]||[]).some(a=>!a.includes(id)))return null;let t=p+','+id;if(g.noSet.has(t))return null;if(g.prefixSet.has(t))n.push(t)}if(g.prefixSet.has(String(id)))n.push(String(id));return [...new Set(n)].sort()}
+class Heap{constructor(){this.a=[]}push(x){let a=this.a,i=a.length;a.push(x);while(i>0){let p=(i-1)>>1;if(a[p][0]<=x[0])break;a[i]=a[p];i=p}a[i]=x}pop(){let a=this.a,top=a[0],x=a.pop();if(a.length){let i=0;while(i*2+1<a.length){let k=i*2+1;if(k+1<a.length&&a[k+1][0]<a[k][0])k++;if(a[k][0]>=x[0])break;a[i]=a[k];i=k}a[i]=x}return top}}
+function hav(a,b){let r=Math.PI/180,dy=(b[1]-a[1])*r,dx=(b[0]-a[0])*r;return 12742017.6*Math.asin(Math.min(1,Math.sqrt(Math.sin(dy/2)**2+Math.cos(a[1]*r)*Math.cos(b[1]*r)*Math.sin(dx/2)**2)))}
+function solve(g,a,b,alg){initGraph(g);if(!g.nodes[a]||!g.nodes[b])return {status:'unsnapped'};let t=performance.now(),heap=new Heap(),dist=new Map(),prev=new Map(),key=(n,p)=>n+'|'+p.join(';'),s=key(a,[]),nStates=0;const h=n=>alg==='astar'?hav(g.nodes[n],g.nodes[b]):0;dist.set(s,0);heap.push([h(a),0,a,[],s]);while(heap.a.length){let [f,d,u,p,k]=heap.pop();if(d!==dist.get(k))continue;nStates++;if(u===b){let nodes=[u];while(k!==s){let v=prev.get(k);nodes.push(v[1]);k=v[0]}return {status:'reachable',nodes:nodes.reverse(),distance:d,expanded:nStates,ms:performance.now()-t}}for(let i of g.adj[u]||[]){let e=g.edges[i],pp=step(g,p,i);if(pp===null)continue;let v=e[1],kk=key(v,pp),dd=d+e[3];if(dd<(dist.get(kk)??Infinity)){dist.set(kk,dd);prev.set(kk,[k,u]);heap.push([dd+h(v),dd,v,pp,kk])}}}return {status:'unreachable',expanded:nStates,ms:performance.now()-t}}
+function resetResult(){route=null;$('result').className='result';$('result').replaceChildren(tag('strong','Ready'),tag('small','Select a test pair or map nodes.'));draw()}
+function updateLabels(){const g=currentGraph();for(const [id,n,label] of [['startLabel',start,'Start'],['endLabel',end,'Destination']]){let e=$(id),b=tag('b',label),i=document.createElement('i');i.className='pin';b.prepend(i);let c=n&&g.nodes[n];e.replaceChildren(b,tag('small',n?'OSM node '+n+(c?' · '+c.map(x=>x.toFixed(6)).join(', '):' · Not eligible for profile'):'Choose map node'))}
+ const s=g.summary,rs=s.restriction_status;let applied=(rs.enforced||0)+(rs.enforced_only_no_exit||0);$('ruleStats').textContent=fmt(s.nodes)+' nodes · '+fmt(s.directed_edges)+' directed edges · '+applied+' applied restriction relations at midday. Fixed-time profile; restrictions with missing or unresolved members are reported separately.'}
+function applyPreset(){let c=named.find(x=>x.id===$('preset').value);if(!c)return;start=c.start;end=c.end;activePick=null;updateLabels();run()}
+function comparePreset(){let c=named.find(x=>x.start===start&&x.end===end);if(!c){table($('comparisons'),['Evaluation','Result'],[['Selected map pair','Custom query']]);return}const xs=D.named_results.filter(x=>x.case===c.id&&x.slot==='midday'&&x.mode===$('mode').value);table($('comparisons'),['Saved Python runs','Outcome','Distance'],xs.map(x=>[x.scope==='ward'?'Ward only':'450 m context',x.status,x.distance_m==null?'—':fmt(x.distance_m.toFixed(1))+' m']))}
+function run(){route=solve(currentGraph(),start,end,$('algorithm').value);let box=$('result');box.className='result'+(route.status==='reachable'?'':' warn');box.replaceChildren(tag('strong',route.status==='reachable'?(route.distance/1000).toFixed(3)+' km':route.status==='unsnapped'?'Endpoints not eligible':'No path in model'),tag('small',route.status==='reachable'?fmt(route.expanded)+' expanded states · '+route.ms.toFixed(2)+' ms browser search':(route.expanded||0)+' expanded states · review profile and endpoints'));comparePreset();draw()}
+$('preset').onchange=applyPreset;$('mode').onchange=()=>{updateLabels();run()};$('algorithm').onchange=run;$('route').onclick=run;
+function setPick(which){activePick=which;$('pickStart').classList.toggle('active',which==='start');$('pickEnd').classList.toggle('active',which==='end')}
+$('pickStart').onclick=()=>setPick('start');$('pickEnd').onclick=()=>setPick('end');$('fitWard').onclick=()=>{fit(raw);$('fitWard').classList.add('active');$('fitBuffer').classList.remove('active')};$('fitBuffer').onclick=()=>{fit(buf);$('fitBuffer').classList.add('active');$('fitWard').classList.remove('active')};$('plus').onclick=()=>{scale*=1.4;draw()};$('minus').onclick=()=>{scale/=1.4;draw()};$('issueFilter').onchange=draw;$('context').onchange=draw;
+map.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,cx,cy};map.setPointerCapture(e.pointerId)});
+map.addEventListener('pointermove',e=>{if(!drag)return;let dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.abs(dx)+Math.abs(dy)>4){cx=drag.cx-dx/scale;cy=drag.cy+dy/scale;draw()}});
+map.addEventListener('pointerup',e=>{if(!drag)return;let moved=Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)>4;drag=null;if(moved||!activePick)return;let b=map.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,g=currentGraph();let best=null,d=Infinity;for(let [n,p] of Object.entries(g.nodes)){let a=project(p),dd=Math.hypot(a[0]-x,a[1]-y)/scale;if(dd<d){best=n;d=dd}}if(d>60){$('result').textContent='No eligible node within 60 m. Click closer to a road.';return}if(activePick==='start')start=best;else end=best;setPick(null);updateLabels();resetResult();comparePreset()});
+map.addEventListener('wheel',e=>{e.preventDefault();scale*=e.deltaY<0?1.2:1/1.2;draw()},{passive:false});window.addEventListener('resize',resize);
+$('preset').value='SW-SE-05';resize();applyPreset();
+</script></body></html>

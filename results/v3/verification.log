@@ -1,0 +1,8 @@
+data/hai-ba-trung-buffer/source.osm {'nodes': 17710, 'ways': 4568, 'relations': 188} SHA-256 verified
+data/multiward/source.osm {'nodes': 16803, 'ways': 4580, 'relations': 123} SHA-256 verified
+data/hai-ba-trung-buffer ward 1387 original OSM way/node sequences verified
+data/hai-ba-trung-buffer buffer 3530 original OSM way/node sequences verified
+data/multiward/bach-mai ward 1494 original OSM way/node sequences verified
+data/multiward/cau-giay ward 2838 original OSM way/node sequences verified
+630/630 recorded algorithm comparisons; scenario, QA, restriction, ablation and snapshot counts consistent
+PASS: immutable input and recorded artifact integrity

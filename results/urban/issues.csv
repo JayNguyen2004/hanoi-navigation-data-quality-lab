@@ -1,0 +1,35 @@
+﻿issue_id,feature_id,severity,code,detail,related_feature_id,longitude,latitude
+QA-000001,injected-duplicate,warning,duplicate_geometry,"Identical vertex sequence, including reverse order",E-04-03,105.82424575,21.02231697
+QA-000002,injected-zero-length,warning,duplicate_vertex,"Part 0, consecutive vertices 0/1 overlap",,105.835438,21.0263
+QA-000003,injected-zero-length,error,zero_length,Zero-length part excluded,,105.835438,21.0263
+QA-000004,injected-duplicate-vertex,warning,duplicate_vertex,"Part 0, consecutive vertices 0/1 overlap",,105.835936,21.0305
+QA-000005,injected-duplicate-vertex,warning,review_maxspeed,Review maxspeed=fast; not parsed by this profile,,105.835936,21.0305
+QA-000006,injected-invalid-crs,error,invalid_coordinates,Part 0: Coordinate outside WGS84 bounds,,,
+QA-000007,injected-outside-boundary,warning,outside_boundary,Vertex outside supplied polygon boundary (not clipping),,105.83909,21.02375
+QA-000008,grade-separated-bridge,warning,long_vertex_gap,"Part 0, segment 0: 947.6 m",,105.82249,21.0247625
+QA-000009,E-04-03,warning,overlapping_segments,Collinear overlapping road segments,injected-duplicate,105.823590755,21.022318300000002
+QA-000010,E-04-03,warning,overlapping_segments,Collinear overlapping road segments,injected-duplicate,105.824023495,21.022308449999997
+QA-000011,E-10-09,warning,junction_without_shared_node,At-grade crossing or T-junction candidate without explicit shared node,injected-unnoded-T,105.82843627,21.026708980000002
+QA-000012,injected-self-cross,warning,self_intersection,Non-simple road geometry,,105.83614349999999,21.0246125
+QA-000013,isolated-oneway-A,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.83577,21.02225
+QA-000014,isolated-oneway-B,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.83743,21.02225
+QA-000015,private-spur,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.818672,21.02525
+QA-000016,injected-unnoded-T,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.82843627,21.026888980000003
+QA-000017,injected-near-miss,warning,near_miss_endpoint,Endpoint 1.11 m from another road; review undershoot/near miss,E-13-04,105.831146595,21.02292727
+QA-000018,injected-near-miss,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.831146595,21.02314727
+QA-000019,injected-self-cross,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.835272,21.0239
+QA-000020,injected-self-cross,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.837015,21.0239
+QA-000021,injected-duplicate-vertex,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.835936,21.0305
+QA-000022,injected-duplicate-vertex,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.836932,21.0305
+QA-000023,injected-outside-boundary,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.83909,21.02375
+QA-000024,injected-outside-boundary,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.83992,21.02375
+QA-000025,grade-separated-bridge,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.82249,21.0247625
+QA-000026,grade-separated-bridge,warning,unmatched_endpoint,No same-level nearby road within threshold; may be a legitimate dead end,,105.83162,21.0247625
+QA-000027,isolated-loop-0,warning,disconnected_component,"Weak motorcar component with 4 nodes, outside largest component",,105.83577,21.0275
+QA-000028,injected-self-cross,warning,disconnected_component,"Weak motorcar component with 4 nodes, outside largest component",,105.835272,21.0239
+QA-000029,isolated-oneway-A,warning,disconnected_component,"Weak motorcar component with 3 nodes, outside largest component",,105.83577,21.02225
+QA-000030,injected-unnoded-T,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.82843627,21.026708980000002
+QA-000031,injected-near-miss,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.831146595,21.02292727
+QA-000032,injected-duplicate-vertex,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.835936,21.0305
+QA-000033,injected-outside-boundary,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.83909,21.02375
+QA-000034,grade-separated-bridge,warning,disconnected_component,"Weak motorcar component with 2 nodes, outside largest component",,105.82249,21.0247625

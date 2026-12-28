@@ -1,0 +1,7 @@
+﻿id,expected,status,passed,distance_m,snap_start_m,snap_end_m
+cross-grid perimeter,reachable,reachable,True,2563.08,0.0,0.0
+central trunk to northeast,reachable,reachable,True,2014.49,0.0,0.0
+isolated one-way forward,reachable,reachable,True,172.3,0.0,0.0
+isolated one-way reverse,unreachable,unreachable,True,,0.0,0.0
+main network to isolated loop,unreachable,unreachable,True,,0.0,0.0
+private spur endpoint,unsnapped,unsnapped,True,,0.0,148.08558143796157

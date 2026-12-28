@@ -1,0 +1,122 @@
+{
+  "type": "FeatureCollection",
+  "name": "Synthetic QA fixtures \u2014 fictional geometry; never upload to OSM",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo-main",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes",
+        "maxspeed": "30"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.84,
+            21.03
+          ],
+          [
+            105.841,
+            21.03
+          ],
+          [
+            105.842,
+            21.03
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-north",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes",
+        "maxspeed": "30"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.841,
+            21.03
+          ],
+          [
+            105.841,
+            21.031
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-east",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.841,
+            21.031
+          ],
+          [
+            105.842,
+            21.031
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-return",
+      "properties": {
+        "highway": "residential",
+        "source": "synthetic_test_only",
+        "oneway": "yes"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.842,
+            21.031
+          ],
+          [
+            105.842,
+            21.03
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-service",
+      "properties": {
+        "highway": "service",
+        "source": "synthetic_test_only",
+        "access": "private"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.842,
+            21.03
+          ],
+          [
+            105.843,
+            21.03
+          ]
+        ]
+      }
+    }
+  ]
+}

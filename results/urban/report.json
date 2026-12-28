@@ -1,0 +1,4215 @@
+{
+  "schema_version": "2.0",
+  "input_features": 511,
+  "valid_lines": 509,
+  "total_length_m": 45098.25,
+  "error_count": 2,
+  "warning_count": 32,
+  "issue_counts": {
+    "disconnected_component": 8,
+    "duplicate_geometry": 1,
+    "duplicate_vertex": 2,
+    "invalid_coordinates": 1,
+    "junction_without_shared_node": 1,
+    "long_vertex_gap": 1,
+    "near_miss_endpoint": 1,
+    "outside_boundary": 1,
+    "overlapping_segments": 2,
+    "review_maxspeed": 1,
+    "self_intersection": 1,
+    "unmatched_endpoint": 13,
+    "zero_length": 1
+  },
+  "thresholds": {
+    "max_gap_m": 500,
+    "endpoint_tolerance_m": 2,
+    "bbox": [
+      105.1,
+      20.5,
+      106.1,
+      21.5
+    ],
+    "polygon_boundary": true,
+    "route_snap_m": 30
+  },
+  "graph": {
+    "profile": "experimental motorcar",
+    "nodes": 786,
+    "directed_edges": 1446,
+    "weak_components": 9,
+    "largest_component_nodes": 765,
+    "largest_component_share": 0.9733
+  },
+  "route_tests": [
+    {
+      "id": "cross-grid perimeter",
+      "start": [
+        105.81999039,
+        21.02000171
+      ],
+      "end": [
+        105.83396033,
+        21.03041564
+      ],
+      "expected": "reachable",
+      "passed": true,
+      "status": "reachable",
+      "distance_m": 2563.08,
+      "coordinates": [
+        [
+          105.81999039,
+          21.02000171
+        ],
+        [
+          105.81996775,
+          21.02036993
+        ],
+        [
+          105.82001646,
+          21.02072836
+        ],
+        [
+          105.82010745,
+          21.021118
+        ],
+        [
+          105.82010454,
+          21.02146173
+        ],
+        [
+          105.82045644,
+          21.02149064
+        ],
+        [
+          105.82090464,
+          21.02149908
+        ],
+        [
+          105.82126076,
+          21.02148767
+        ],
+        [
+          105.82171182,
+          21.02155684
+        ],
+        [
+          105.82176732,
+          21.02188349
+        ],
+        [
+          105.82181316,
+          21.02226537
+        ],
+        [
+          105.82225179,
+          21.02228532
+        ],
+        [
+          105.82262662,
+          21.02234903
+        ],
+        [
+          105.82298402,
+          21.02235401
+        ],
+        [
+          105.82338027,
+          21.02233667
+        ],
+        [
+          105.82380124,
+          21.02229993
+        ],
+        [
+          105.82424575,
+          21.02231697
+        ],
+        [
+          105.82459694,
+          21.02229877
+        ],
+        [
+          105.82504034,
+          21.02233652
+        ],
+        [
+          105.82544611,
+          21.02234364
+        ],
+        [
+          105.82594233,
+          21.02231504
+        ],
+        [
+          105.82627836,
+          21.02231712
+        ],
+        [
+          105.8267036,
+          21.02225969
+        ],
+        [
+          105.82711134,
+          21.02224567
+        ],
+        [
+          105.82753877,
+          21.02222806
+        ],
+        [
+          105.82790103,
+          21.0222198
+        ],
+        [
+          105.82835068,
+          21.02226974
+        ],
+        [
+          105.82841279,
+          21.02265645
+        ],
+        [
+          105.82843538,
+          21.02296215
+        ],
+        [
+          105.82884398,
+          21.02292555
+        ],
+        [
+          105.82923405,
+          21.02293644
+        ],
+        [
+          105.82962041,
+          21.02292418
+        ],
+        [
+          105.8300381,
+          21.02294169
+        ],
+        [
+          105.83010867,
+          21.02330603
+        ],
+        [
+          105.83010445,
+          21.02366095
+        ],
+        [
+          105.83009095,
+          21.02403908
+        ],
+        [
+          105.83008771,
+          21.02441043
+        ],
+        [
+          105.8304443,
+          21.02444491
+        ],
+        [
+          105.83086859,
+          21.02440246
+        ],
+        [
+          105.83124863,
+          21.02443972
+        ],
+        [
+          105.83169157,
+          21.0244472
+        ],
+        [
+          105.83166051,
+          21.02481477
+        ],
+        [
+          105.83164058,
+          21.02511895
+        ],
+        [
+          105.83165218,
+          21.02548558
+        ],
+        [
+          105.8316772,
+          21.02587113
+        ],
+        [
+          105.83207552,
+          21.02590941
+        ],
+        [
+          105.83248137,
+          21.02591347
+        ],
+        [
+          105.83249772,
+          21.02628015
+        ],
+        [
+          105.83245032,
+          21.02663168
+        ],
+        [
+          105.83247597,
+          21.02702466
+        ],
+        [
+          105.83243212,
+          21.02740199
+        ],
+        [
+          105.83280215,
+          21.02745208
+        ],
+        [
+          105.83317569,
+          21.02745315
+        ],
+        [
+          105.83319938,
+          21.02781577
+        ],
+        [
+          105.8331994,
+          21.02813141
+        ],
+        [
+          105.833224,
+          21.02853729
+        ],
+        [
+          105.83318588,
+          21.02891778
+        ],
+        [
+          105.8331557,
+          21.02927419
+        ],
+        [
+          105.83314679,
+          21.02962739
+        ],
+        [
+          105.83311189,
+          21.0299867
+        ],
+        [
+          105.83314752,
+          21.0303729
+        ],
+        [
+          105.83351827,
+          21.0304105
+        ],
+        [
+          105.83396033,
+          21.03041564
+        ]
+      ],
+      "feature_ids": [
+        "N-00-00",
+        "N-00-00",
+        "N-00-01",
+        "N-00-01",
+        "E-00-02",
+        "E-00-02",
+        "E-01-02",
+        "E-01-02",
+        "N-02-02",
+        "N-02-02",
+        "E-02-03",
+        "E-02-03",
+        "E-03-03",
+        "E-03-03",
+        "E-04-03",
+        "E-04-03",
+        "E-05-03",
+        "E-05-03",
+        "E-06-03",
+        "E-06-03",
+        "E-07-03",
+        "E-07-03",
+        "E-08-03",
+        "E-08-03",
+        "E-09-03",
+        "E-09-03",
+        "N-10-03",
+        "N-10-03",
+        "E-10-04",
+        "E-10-04",
+        "E-11-04",
+        "E-11-04",
+        "N-12-04",
+        "N-12-04",
+        "N-12-05",
+        "N-12-05",
+        "E-12-06",
+        "E-12-06",
+        "E-13-06",
+        "E-13-06",
+        "N-14-06",
+        "N-14-06",
+        "N-14-07",
+        "N-14-07",
+        "E-14-08",
+        "E-14-08",
+        "N-15-08",
+        "N-15-08",
+        "N-15-09",
+        "N-15-09",
+        "E-15-10",
+        "E-15-10",
+        "N-16-10",
+        "N-16-10",
+        "N-16-11",
+        "N-16-11",
+        "N-16-12",
+        "N-16-12",
+        "N-16-13",
+        "N-16-13",
+        "E-16-14",
+        "E-16-14"
+      ],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "central trunk to northeast",
+      "start": [
+        105.82009869,
+        21.02523743
+      ],
+      "end": [
+        105.83396033,
+        21.03041564
+      ],
+      "expected": "reachable",
+      "passed": true,
+      "status": "reachable",
+      "distance_m": 2014.49,
+      "coordinates": [
+        [
+          105.82009869,
+          21.02523743
+        ],
+        [
+          105.82047166,
+          21.02523082
+        ],
+        [
+          105.82086144,
+          21.0252839
+        ],
+        [
+          105.82133226,
+          21.02530618
+        ],
+        [
+          105.82175006,
+          21.02534889
+        ],
+        [
+          105.8217166,
+          21.0257361
+        ],
+        [
+          105.82164591,
+          21.02605606
+        ],
+        [
+          105.82158503,
+          21.0264072
+        ],
+        [
+          105.82161247,
+          21.0267966
+        ],
+        [
+          105.82201214,
+          21.02683397
+        ],
+        [
+          105.82244268,
+          21.02681817
+        ],
+        [
+          105.82245386,
+          21.02718045
+        ],
+        [
+          105.82247964,
+          21.0275381
+        ],
+        [
+          105.82285713,
+          21.02753134
+        ],
+        [
+          105.82324056,
+          21.02760736
+        ],
+        [
+          105.82321861,
+          21.02798088
+        ],
+        [
+          105.82324781,
+          21.02829826
+        ],
+        [
+          105.82323749,
+          21.02864268
+        ],
+        [
+          105.82321985,
+          21.02904801
+        ],
+        [
+          105.82362454,
+          21.02903272
+        ],
+        [
+          105.82408327,
+          21.02910339
+        ],
+        [
+          105.82444705,
+          21.02907972
+        ],
+        [
+          105.82482235,
+          21.02912861
+        ],
+        [
+          105.82480137,
+          21.02951309
+        ],
+        [
+          105.82487535,
+          21.0298626
+        ],
+        [
+          105.82484744,
+          21.03018806
+        ],
+        [
+          105.82490191,
+          21.03057301
+        ],
+        [
+          105.82534246,
+          21.030615
+        ],
+        [
+          105.82573026,
+          21.03056895
+        ],
+        [
+          105.82611123,
+          21.03050345
+        ],
+        [
+          105.82654661,
+          21.03050822
+        ],
+        [
+          105.82701001,
+          21.0305215
+        ],
+        [
+          105.82740675,
+          21.03056451
+        ],
+        [
+          105.82778807,
+          21.03054657
+        ],
+        [
+          105.82817544,
+          21.03051607
+        ],
+        [
+          105.82855425,
+          21.03047474
+        ],
+        [
+          105.82900545,
+          21.03050385
+        ],
+        [
+          105.82947201,
+          21.0304744
+        ],
+        [
+          105.82988072,
+          21.03045257
+        ],
+        [
+          105.83030214,
+          21.03042913
+        ],
+        [
+          105.83072261,
+          21.03044173
+        ],
+        [
+          105.83108357,
+          21.03042119
+        ],
+        [
+          105.83150947,
+          21.03037168
+        ],
+        [
+          105.83186217,
+          21.03037844
+        ],
+        [
+          105.83230064,
+          21.0304172
+        ],
+        [
+          105.83274976,
+          21.0304105
+        ],
+        [
+          105.83314752,
+          21.0303729
+        ],
+        [
+          105.83351827,
+          21.0304105
+        ],
+        [
+          105.83396033,
+          21.03041564
+        ]
+      ],
+      "feature_ids": [
+        "E-00-07",
+        "E-00-07",
+        "E-01-07",
+        "E-01-07",
+        "N-02-07",
+        "N-02-07",
+        "N-02-08",
+        "N-02-08",
+        "E-02-09",
+        "E-02-09",
+        "N-03-09",
+        "N-03-09",
+        "E-03-10",
+        "E-03-10",
+        "N-04-10",
+        "N-04-10",
+        "N-04-11",
+        "N-04-11",
+        "E-04-12",
+        "E-04-12",
+        "E-05-12",
+        "E-05-12",
+        "N-06-12",
+        "N-06-12",
+        "N-06-13",
+        "N-06-13",
+        "E-06-14",
+        "E-06-14",
+        "E-07-14",
+        "E-07-14",
+        "E-08-14",
+        "E-08-14",
+        "E-09-14",
+        "E-09-14",
+        "E-10-14",
+        "E-10-14",
+        "E-11-14",
+        "E-11-14",
+        "E-12-14",
+        "E-12-14",
+        "E-13-14",
+        "E-13-14",
+        "E-14-14",
+        "E-14-14",
+        "E-15-14",
+        "E-15-14",
+        "E-16-14",
+        "E-16-14"
+      ],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "isolated one-way forward",
+      "start": [
+        105.83577,
+        21.02225
+      ],
+      "end": [
+        105.83743,
+        21.02225
+      ],
+      "expected": "reachable",
+      "passed": true,
+      "status": "reachable",
+      "distance_m": 172.3,
+      "coordinates": [
+        [
+          105.83577,
+          21.02225
+        ],
+        [
+          105.8366,
+          21.02225
+        ],
+        [
+          105.83743,
+          21.02225
+        ]
+      ],
+      "feature_ids": [
+        "isolated-oneway-A",
+        "isolated-oneway-B"
+      ],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "isolated one-way reverse",
+      "start": [
+        105.83743,
+        21.02225
+      ],
+      "end": [
+        105.83577,
+        21.02225
+      ],
+      "expected": "unreachable",
+      "passed": true,
+      "status": "unreachable",
+      "distance_m": null,
+      "coordinates": [],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "main network to isolated loop",
+      "start": [
+        105.83409163,
+        21.02740142
+      ],
+      "end": [
+        105.83577,
+        21.0275
+      ],
+      "expected": "unreachable",
+      "passed": true,
+      "status": "unreachable",
+      "distance_m": null,
+      "coordinates": [],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "private spur endpoint",
+      "start": [
+        105.82009869,
+        21.02523743
+      ],
+      "end": [
+        105.818672,
+        21.02525
+      ],
+      "expected": "unsnapped",
+      "passed": true,
+      "status": "unsnapped",
+      "distance_m": null,
+      "coordinates": [],
+      "snap_start_m": 0.0,
+      "snap_end_m": 148.08558143796157
+    }
+  ],
+  "source_metadata": {},
+  "lines": [
+    {
+      "feature_id": "E-00-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.94
+    },
+    {
+      "feature_id": "E-01-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.3
+    },
+    {
+      "feature_id": "E-02-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.37
+    },
+    {
+      "feature_id": "E-03-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.23
+    },
+    {
+      "feature_id": "E-04-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.35
+    },
+    {
+      "feature_id": "E-05-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.96
+    },
+    {
+      "feature_id": "E-06-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.73
+    },
+    {
+      "feature_id": "E-07-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.86
+    },
+    {
+      "feature_id": "E-08-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.69
+    },
+    {
+      "feature_id": "E-09-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.66
+    },
+    {
+      "feature_id": "E-10-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.11
+    },
+    {
+      "feature_id": "E-11-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.86
+    },
+    {
+      "feature_id": "E-12-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.54
+    },
+    {
+      "feature_id": "E-13-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.37
+    },
+    {
+      "feature_id": "E-14-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.73
+    },
+    {
+      "feature_id": "E-15-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.56
+    },
+    {
+      "feature_id": "E-16-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.47
+    },
+    {
+      "feature_id": "E-00-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.35
+    },
+    {
+      "feature_id": "E-01-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.9
+    },
+    {
+      "feature_id": "E-02-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.29
+    },
+    {
+      "feature_id": "E-03-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.61
+    },
+    {
+      "feature_id": "E-04-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.3
+    },
+    {
+      "feature_id": "E-05-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.27
+    },
+    {
+      "feature_id": "E-06-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.76
+    },
+    {
+      "feature_id": "E-07-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.3
+    },
+    {
+      "feature_id": "E-08-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.18
+    },
+    {
+      "feature_id": "E-09-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.13
+    },
+    {
+      "feature_id": "E-10-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.05
+    },
+    {
+      "feature_id": "E-11-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.53
+    },
+    {
+      "feature_id": "E-12-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.55
+    },
+    {
+      "feature_id": "E-13-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.1
+    },
+    {
+      "feature_id": "E-14-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.91
+    },
+    {
+      "feature_id": "E-15-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.11
+    },
+    {
+      "feature_id": "E-16-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.71
+    },
+    {
+      "feature_id": "E-00-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.2
+    },
+    {
+      "feature_id": "E-01-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.43
+    },
+    {
+      "feature_id": "E-02-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.7
+    },
+    {
+      "feature_id": "E-03-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.91
+    },
+    {
+      "feature_id": "E-04-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.33
+    },
+    {
+      "feature_id": "E-05-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.84
+    },
+    {
+      "feature_id": "E-06-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.87
+    },
+    {
+      "feature_id": "E-07-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.11
+    },
+    {
+      "feature_id": "E-08-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.46
+    },
+    {
+      "feature_id": "E-09-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.92
+    },
+    {
+      "feature_id": "E-10-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.89
+    },
+    {
+      "feature_id": "E-11-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.28
+    },
+    {
+      "feature_id": "E-12-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.31
+    },
+    {
+      "feature_id": "E-13-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.02
+    },
+    {
+      "feature_id": "E-14-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.66
+    },
+    {
+      "feature_id": "E-15-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.38
+    },
+    {
+      "feature_id": "E-16-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.95
+    },
+    {
+      "feature_id": "E-00-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.68
+    },
+    {
+      "feature_id": "E-01-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 96.44
+    },
+    {
+      "feature_id": "E-02-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.13
+    },
+    {
+      "feature_id": "E-03-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.27
+    },
+    {
+      "feature_id": "E-04-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.06
+    },
+    {
+      "feature_id": "E-05-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.72
+    },
+    {
+      "feature_id": "E-06-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.73
+    },
+    {
+      "feature_id": "E-07-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.48
+    },
+    {
+      "feature_id": "E-08-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.76
+    },
+    {
+      "feature_id": "E-09-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.61
+    },
+    {
+      "feature_id": "E-10-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 97.28
+    },
+    {
+      "feature_id": "E-11-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.76
+    },
+    {
+      "feature_id": "E-12-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.92
+    },
+    {
+      "feature_id": "E-13-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 96.37
+    },
+    {
+      "feature_id": "E-14-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.25
+    },
+    {
+      "feature_id": "E-15-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.67
+    },
+    {
+      "feature_id": "E-16-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.15
+    },
+    {
+      "feature_id": "E-00-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.05
+    },
+    {
+      "feature_id": "E-01-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.67
+    },
+    {
+      "feature_id": "E-02-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.91
+    },
+    {
+      "feature_id": "E-03-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.2
+    },
+    {
+      "feature_id": "E-04-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.25
+    },
+    {
+      "feature_id": "E-05-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.97
+    },
+    {
+      "feature_id": "E-06-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.97
+    },
+    {
+      "feature_id": "E-07-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.43
+    },
+    {
+      "feature_id": "E-08-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.55
+    },
+    {
+      "feature_id": "E-09-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.04
+    },
+    {
+      "feature_id": "E-10-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.11
+    },
+    {
+      "feature_id": "E-11-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.52
+    },
+    {
+      "feature_id": "E-12-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.62
+    },
+    {
+      "feature_id": "E-13-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.67
+    },
+    {
+      "feature_id": "E-14-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.79
+    },
+    {
+      "feature_id": "E-15-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.76
+    },
+    {
+      "feature_id": "E-16-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.35
+    },
+    {
+      "feature_id": "E-00-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.35
+    },
+    {
+      "feature_id": "E-01-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.82
+    },
+    {
+      "feature_id": "E-02-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.48
+    },
+    {
+      "feature_id": "E-03-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.35
+    },
+    {
+      "feature_id": "E-04-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.57
+    },
+    {
+      "feature_id": "E-05-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.25
+    },
+    {
+      "feature_id": "E-06-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.48
+    },
+    {
+      "feature_id": "E-07-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.04
+    },
+    {
+      "feature_id": "E-08-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.67
+    },
+    {
+      "feature_id": "E-09-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.35
+    },
+    {
+      "feature_id": "E-10-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.09
+    },
+    {
+      "feature_id": "E-11-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.72
+    },
+    {
+      "feature_id": "E-12-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.89
+    },
+    {
+      "feature_id": "E-13-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.1
+    },
+    {
+      "feature_id": "E-14-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.76
+    },
+    {
+      "feature_id": "E-15-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.43
+    },
+    {
+      "feature_id": "E-16-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.61
+    },
+    {
+      "feature_id": "E-00-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.83
+    },
+    {
+      "feature_id": "E-01-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.51
+    },
+    {
+      "feature_id": "E-02-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.68
+    },
+    {
+      "feature_id": "E-03-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.13
+    },
+    {
+      "feature_id": "E-04-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.0
+    },
+    {
+      "feature_id": "E-05-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.68
+    },
+    {
+      "feature_id": "E-06-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.52
+    },
+    {
+      "feature_id": "E-07-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.85
+    },
+    {
+      "feature_id": "E-08-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.1
+    },
+    {
+      "feature_id": "E-09-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.52
+    },
+    {
+      "feature_id": "E-10-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.5
+    },
+    {
+      "feature_id": "E-11-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.81
+    },
+    {
+      "feature_id": "E-12-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.5
+    },
+    {
+      "feature_id": "E-13-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.64
+    },
+    {
+      "feature_id": "E-14-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.24
+    },
+    {
+      "feature_id": "E-15-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.67
+    },
+    {
+      "feature_id": "E-16-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.27
+    },
+    {
+      "feature_id": "E-00-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.6
+    },
+    {
+      "feature_id": "E-01-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.55
+    },
+    {
+      "feature_id": "E-02-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.54
+    },
+    {
+      "feature_id": "E-03-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.2
+    },
+    {
+      "feature_id": "E-04-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.0
+    },
+    {
+      "feature_id": "E-05-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.06
+    },
+    {
+      "feature_id": "E-06-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.76
+    },
+    {
+      "feature_id": "E-07-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.5
+    },
+    {
+      "feature_id": "E-08-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.16
+    },
+    {
+      "feature_id": "E-09-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.32
+    },
+    {
+      "feature_id": "E-10-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.97
+    },
+    {
+      "feature_id": "E-11-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.42
+    },
+    {
+      "feature_id": "E-12-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.17
+    },
+    {
+      "feature_id": "E-13-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.73
+    },
+    {
+      "feature_id": "E-14-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.18
+    },
+    {
+      "feature_id": "E-15-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.15
+    },
+    {
+      "feature_id": "E-16-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.77
+    },
+    {
+      "feature_id": "E-00-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.16
+    },
+    {
+      "feature_id": "E-01-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.85
+    },
+    {
+      "feature_id": "E-02-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.07
+    },
+    {
+      "feature_id": "E-03-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.1
+    },
+    {
+      "feature_id": "E-04-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.53
+    },
+    {
+      "feature_id": "E-05-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.35
+    },
+    {
+      "feature_id": "E-06-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.96
+    },
+    {
+      "feature_id": "E-07-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.31
+    },
+    {
+      "feature_id": "E-08-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.22
+    },
+    {
+      "feature_id": "E-09-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.64
+    },
+    {
+      "feature_id": "E-10-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.43
+    },
+    {
+      "feature_id": "E-11-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.1
+    },
+    {
+      "feature_id": "E-12-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.07
+    },
+    {
+      "feature_id": "E-13-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.6
+    },
+    {
+      "feature_id": "E-14-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.69
+    },
+    {
+      "feature_id": "E-15-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.34
+    },
+    {
+      "feature_id": "E-16-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.05
+    },
+    {
+      "feature_id": "E-00-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.13
+    },
+    {
+      "feature_id": "E-01-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.51
+    },
+    {
+      "feature_id": "E-02-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.41
+    },
+    {
+      "feature_id": "E-03-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.98
+    },
+    {
+      "feature_id": "E-04-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.72
+    },
+    {
+      "feature_id": "E-05-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.67
+    },
+    {
+      "feature_id": "E-06-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.73
+    },
+    {
+      "feature_id": "E-07-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.37
+    },
+    {
+      "feature_id": "E-08-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.84
+    },
+    {
+      "feature_id": "E-09-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.66
+    },
+    {
+      "feature_id": "E-10-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.41
+    },
+    {
+      "feature_id": "E-11-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.08
+    },
+    {
+      "feature_id": "E-12-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.72
+    },
+    {
+      "feature_id": "E-13-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.12
+    },
+    {
+      "feature_id": "E-14-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.49
+    },
+    {
+      "feature_id": "E-15-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.1
+    },
+    {
+      "feature_id": "E-16-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.15
+    },
+    {
+      "feature_id": "E-00-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.56
+    },
+    {
+      "feature_id": "E-01-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.24
+    },
+    {
+      "feature_id": "E-02-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.56
+    },
+    {
+      "feature_id": "E-03-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.87
+    },
+    {
+      "feature_id": "E-04-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.75
+    },
+    {
+      "feature_id": "E-05-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.9
+    },
+    {
+      "feature_id": "E-06-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.98
+    },
+    {
+      "feature_id": "E-07-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.71
+    },
+    {
+      "feature_id": "E-08-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.91
+    },
+    {
+      "feature_id": "E-09-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.11
+    },
+    {
+      "feature_id": "E-10-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.38
+    },
+    {
+      "feature_id": "E-11-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.37
+    },
+    {
+      "feature_id": "E-12-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.94
+    },
+    {
+      "feature_id": "E-13-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.73
+    },
+    {
+      "feature_id": "E-14-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.37
+    },
+    {
+      "feature_id": "E-15-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.58
+    },
+    {
+      "feature_id": "E-16-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 95.66
+    },
+    {
+      "feature_id": "E-00-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.05
+    },
+    {
+      "feature_id": "E-01-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.43
+    },
+    {
+      "feature_id": "E-02-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 95.72
+    },
+    {
+      "feature_id": "E-03-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.01
+    },
+    {
+      "feature_id": "E-04-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.87
+    },
+    {
+      "feature_id": "E-05-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.0
+    },
+    {
+      "feature_id": "E-06-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.9
+    },
+    {
+      "feature_id": "E-07-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.16
+    },
+    {
+      "feature_id": "E-08-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.52
+    },
+    {
+      "feature_id": "E-09-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.47
+    },
+    {
+      "feature_id": "E-10-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.72
+    },
+    {
+      "feature_id": "E-11-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.48
+    },
+    {
+      "feature_id": "E-12-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.65
+    },
+    {
+      "feature_id": "E-13-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.75
+    },
+    {
+      "feature_id": "E-14-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.42
+    },
+    {
+      "feature_id": "E-15-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.74
+    },
+    {
+      "feature_id": "E-16-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.46
+    },
+    {
+      "feature_id": "E-00-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.64
+    },
+    {
+      "feature_id": "E-01-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.77
+    },
+    {
+      "feature_id": "E-02-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.69
+    },
+    {
+      "feature_id": "E-03-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.51
+    },
+    {
+      "feature_id": "E-04-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.29
+    },
+    {
+      "feature_id": "E-05-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.18
+    },
+    {
+      "feature_id": "E-06-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.4
+    },
+    {
+      "feature_id": "E-07-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.63
+    },
+    {
+      "feature_id": "E-08-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.93
+    },
+    {
+      "feature_id": "E-09-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.5
+    },
+    {
+      "feature_id": "E-10-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.76
+    },
+    {
+      "feature_id": "E-11-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.01
+    },
+    {
+      "feature_id": "E-12-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.68
+    },
+    {
+      "feature_id": "E-13-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.72
+    },
+    {
+      "feature_id": "E-14-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.29
+    },
+    {
+      "feature_id": "E-15-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.08
+    },
+    {
+      "feature_id": "E-16-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.66
+    },
+    {
+      "feature_id": "E-00-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.79
+    },
+    {
+      "feature_id": "E-01-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.08
+    },
+    {
+      "feature_id": "E-02-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.18
+    },
+    {
+      "feature_id": "E-03-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.14
+    },
+    {
+      "feature_id": "E-04-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.34
+    },
+    {
+      "feature_id": "E-05-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.64
+    },
+    {
+      "feature_id": "E-06-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.64
+    },
+    {
+      "feature_id": "E-07-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.33
+    },
+    {
+      "feature_id": "E-08-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.17
+    },
+    {
+      "feature_id": "E-09-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.81
+    },
+    {
+      "feature_id": "E-10-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.12
+    },
+    {
+      "feature_id": "E-11-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.13
+    },
+    {
+      "feature_id": "E-12-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.18
+    },
+    {
+      "feature_id": "E-13-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.43
+    },
+    {
+      "feature_id": "E-14-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.83
+    },
+    {
+      "feature_id": "E-15-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.09
+    },
+    {
+      "feature_id": "E-16-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.61
+    },
+    {
+      "feature_id": "E-00-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 95.84
+    },
+    {
+      "feature_id": "E-01-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.66
+    },
+    {
+      "feature_id": "E-02-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.64
+    },
+    {
+      "feature_id": "E-03-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.15
+    },
+    {
+      "feature_id": "E-04-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.87
+    },
+    {
+      "feature_id": "E-05-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.76
+    },
+    {
+      "feature_id": "E-06-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.54
+    },
+    {
+      "feature_id": "E-07-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.4
+    },
+    {
+      "feature_id": "E-08-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.57
+    },
+    {
+      "feature_id": "E-09-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.97
+    },
+    {
+      "feature_id": "E-10-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.52
+    },
+    {
+      "feature_id": "E-11-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.02
+    },
+    {
+      "feature_id": "E-12-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.48
+    },
+    {
+      "feature_id": "E-13-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.08
+    },
+    {
+      "feature_id": "E-14-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.33
+    },
+    {
+      "feature_id": "E-15-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.11
+    },
+    {
+      "feature_id": "E-16-14",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.59
+    },
+    {
+      "feature_id": "N-00-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.19
+    },
+    {
+      "feature_id": "N-00-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.57
+    },
+    {
+      "feature_id": "N-00-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.38
+    },
+    {
+      "feature_id": "N-00-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.15
+    },
+    {
+      "feature_id": "N-00-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.93
+    },
+    {
+      "feature_id": "N-00-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.29
+    },
+    {
+      "feature_id": "N-00-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.1
+    },
+    {
+      "feature_id": "N-00-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.42
+    },
+    {
+      "feature_id": "N-00-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.05
+    },
+    {
+      "feature_id": "N-00-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.4
+    },
+    {
+      "feature_id": "N-00-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.61
+    },
+    {
+      "feature_id": "N-00-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.45
+    },
+    {
+      "feature_id": "N-00-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.46
+    },
+    {
+      "feature_id": "N-00-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 73.43
+    },
+    {
+      "feature_id": "N-01-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.32
+    },
+    {
+      "feature_id": "N-01-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.2
+    },
+    {
+      "feature_id": "N-01-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.89
+    },
+    {
+      "feature_id": "N-01-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.15
+    },
+    {
+      "feature_id": "N-01-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.13
+    },
+    {
+      "feature_id": "N-01-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.27
+    },
+    {
+      "feature_id": "N-01-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.35
+    },
+    {
+      "feature_id": "N-01-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.18
+    },
+    {
+      "feature_id": "N-01-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.29
+    },
+    {
+      "feature_id": "N-01-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.63
+    },
+    {
+      "feature_id": "N-01-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.44
+    },
+    {
+      "feature_id": "N-01-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.31
+    },
+    {
+      "feature_id": "N-01-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.26
+    },
+    {
+      "feature_id": "N-01-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.17
+    },
+    {
+      "feature_id": "N-02-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.24
+    },
+    {
+      "feature_id": "N-02-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.74
+    },
+    {
+      "feature_id": "N-02-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.5
+    },
+    {
+      "feature_id": "N-02-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.19
+    },
+    {
+      "feature_id": "N-02-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.03
+    },
+    {
+      "feature_id": "N-02-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.91
+    },
+    {
+      "feature_id": "N-02-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.17
+    },
+    {
+      "feature_id": "N-02-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.52
+    },
+    {
+      "feature_id": "N-02-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.95
+    },
+    {
+      "feature_id": "N-02-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.53
+    },
+    {
+      "feature_id": "N-02-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.01
+    },
+    {
+      "feature_id": "N-02-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.55
+    },
+    {
+      "feature_id": "N-02-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.63
+    },
+    {
+      "feature_id": "N-02-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.38
+    },
+    {
+      "feature_id": "N-03-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.43
+    },
+    {
+      "feature_id": "N-03-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.64
+    },
+    {
+      "feature_id": "N-03-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.15
+    },
+    {
+      "feature_id": "N-03-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.09
+    },
+    {
+      "feature_id": "N-03-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.03
+    },
+    {
+      "feature_id": "N-03-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.89
+    },
+    {
+      "feature_id": "N-03-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.69
+    },
+    {
+      "feature_id": "N-03-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.69
+    },
+    {
+      "feature_id": "N-03-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.82
+    },
+    {
+      "feature_id": "N-03-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.16
+    },
+    {
+      "feature_id": "N-03-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.83
+    },
+    {
+      "feature_id": "N-03-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.76
+    },
+    {
+      "feature_id": "N-03-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 75.58
+    },
+    {
+      "feature_id": "N-03-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.57
+    },
+    {
+      "feature_id": "N-04-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.06
+    },
+    {
+      "feature_id": "N-04-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.5
+    },
+    {
+      "feature_id": "N-04-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.27
+    },
+    {
+      "feature_id": "N-04-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.05
+    },
+    {
+      "feature_id": "N-04-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.92
+    },
+    {
+      "feature_id": "N-04-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.91
+    },
+    {
+      "feature_id": "N-04-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.59
+    },
+    {
+      "feature_id": "N-04-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.99
+    },
+    {
+      "feature_id": "N-04-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.52
+    },
+    {
+      "feature_id": "N-04-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.85
+    },
+    {
+      "feature_id": "N-04-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.02
+    },
+    {
+      "feature_id": "N-04-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.42
+    },
+    {
+      "feature_id": "N-04-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.04
+    },
+    {
+      "feature_id": "N-04-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.73
+    },
+    {
+      "feature_id": "N-05-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.53
+    },
+    {
+      "feature_id": "N-05-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.07
+    },
+    {
+      "feature_id": "N-05-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.6
+    },
+    {
+      "feature_id": "N-05-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.14
+    },
+    {
+      "feature_id": "N-05-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.89
+    },
+    {
+      "feature_id": "N-05-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.5
+    },
+    {
+      "feature_id": "N-05-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.85
+    },
+    {
+      "feature_id": "N-05-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.9
+    },
+    {
+      "feature_id": "N-05-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.15
+    },
+    {
+      "feature_id": "N-05-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.64
+    },
+    {
+      "feature_id": "N-05-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.36
+    },
+    {
+      "feature_id": "N-05-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.64
+    },
+    {
+      "feature_id": "N-05-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.01
+    },
+    {
+      "feature_id": "N-05-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.85
+    },
+    {
+      "feature_id": "N-06-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.08
+    },
+    {
+      "feature_id": "N-06-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.47
+    },
+    {
+      "feature_id": "N-06-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.75
+    },
+    {
+      "feature_id": "N-06-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.04
+    },
+    {
+      "feature_id": "N-06-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.35
+    },
+    {
+      "feature_id": "N-06-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.08
+    },
+    {
+      "feature_id": "N-06-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.42
+    },
+    {
+      "feature_id": "N-06-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.11
+    },
+    {
+      "feature_id": "N-06-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.71
+    },
+    {
+      "feature_id": "N-06-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.43
+    },
+    {
+      "feature_id": "N-06-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 75.7
+    },
+    {
+      "feature_id": "N-06-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.39
+    },
+    {
+      "feature_id": "N-06-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.42
+    },
+    {
+      "feature_id": "N-06-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.48
+    },
+    {
+      "feature_id": "N-07-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.07
+    },
+    {
+      "feature_id": "N-07-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.9
+    },
+    {
+      "feature_id": "N-07-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.22
+    },
+    {
+      "feature_id": "N-07-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.63
+    },
+    {
+      "feature_id": "N-07-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.66
+    },
+    {
+      "feature_id": "N-07-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.39
+    },
+    {
+      "feature_id": "N-07-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.37
+    },
+    {
+      "feature_id": "N-07-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.92
+    },
+    {
+      "feature_id": "N-07-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.09
+    },
+    {
+      "feature_id": "N-07-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.62
+    },
+    {
+      "feature_id": "N-08-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.81
+    },
+    {
+      "feature_id": "N-08-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.55
+    },
+    {
+      "feature_id": "N-08-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.59
+    },
+    {
+      "feature_id": "N-08-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.55
+    },
+    {
+      "feature_id": "N-08-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.75
+    },
+    {
+      "feature_id": "N-08-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.67
+    },
+    {
+      "feature_id": "N-08-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.87
+    },
+    {
+      "feature_id": "N-08-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.6
+    },
+    {
+      "feature_id": "N-08-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 74.99
+    },
+    {
+      "feature_id": "N-08-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.43
+    },
+    {
+      "feature_id": "N-09-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.75
+    },
+    {
+      "feature_id": "N-09-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.86
+    },
+    {
+      "feature_id": "N-09-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 75.25
+    },
+    {
+      "feature_id": "N-09-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.98
+    },
+    {
+      "feature_id": "N-09-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.58
+    },
+    {
+      "feature_id": "N-09-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.76
+    },
+    {
+      "feature_id": "N-09-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.44
+    },
+    {
+      "feature_id": "N-09-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.1
+    },
+    {
+      "feature_id": "N-09-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.8
+    },
+    {
+      "feature_id": "N-09-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 93.67
+    },
+    {
+      "feature_id": "N-10-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.99
+    },
+    {
+      "feature_id": "N-10-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.16
+    },
+    {
+      "feature_id": "N-10-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.96
+    },
+    {
+      "feature_id": "N-10-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.55
+    },
+    {
+      "feature_id": "N-10-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.36
+    },
+    {
+      "feature_id": "N-10-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.75
+    },
+    {
+      "feature_id": "N-10-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.03
+    },
+    {
+      "feature_id": "N-10-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.79
+    },
+    {
+      "feature_id": "N-10-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 77.1
+    },
+    {
+      "feature_id": "N-10-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.71
+    },
+    {
+      "feature_id": "N-10-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.46
+    },
+    {
+      "feature_id": "N-10-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.57
+    },
+    {
+      "feature_id": "N-10-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.28
+    },
+    {
+      "feature_id": "N-10-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.72
+    },
+    {
+      "feature_id": "N-11-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.65
+    },
+    {
+      "feature_id": "N-11-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.9
+    },
+    {
+      "feature_id": "N-11-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.81
+    },
+    {
+      "feature_id": "N-11-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.28
+    },
+    {
+      "feature_id": "N-11-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.43
+    },
+    {
+      "feature_id": "N-11-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 74.83
+    },
+    {
+      "feature_id": "N-11-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.9
+    },
+    {
+      "feature_id": "N-11-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.28
+    },
+    {
+      "feature_id": "N-11-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.84
+    },
+    {
+      "feature_id": "N-11-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.57
+    },
+    {
+      "feature_id": "N-11-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.8
+    },
+    {
+      "feature_id": "N-11-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.41
+    },
+    {
+      "feature_id": "N-11-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.7
+    },
+    {
+      "feature_id": "N-11-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.08
+    },
+    {
+      "feature_id": "N-12-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.98
+    },
+    {
+      "feature_id": "N-12-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.34
+    },
+    {
+      "feature_id": "N-12-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.08
+    },
+    {
+      "feature_id": "N-12-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.76
+    },
+    {
+      "feature_id": "N-12-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.64
+    },
+    {
+      "feature_id": "N-12-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.36
+    },
+    {
+      "feature_id": "N-12-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.15
+    },
+    {
+      "feature_id": "N-12-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 94.29
+    },
+    {
+      "feature_id": "N-12-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 75.35
+    },
+    {
+      "feature_id": "N-12-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.22
+    },
+    {
+      "feature_id": "N-12-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 75.13
+    },
+    {
+      "feature_id": "N-12-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.61
+    },
+    {
+      "feature_id": "N-12-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.49
+    },
+    {
+      "feature_id": "N-12-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.89
+    },
+    {
+      "feature_id": "N-13-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.69
+    },
+    {
+      "feature_id": "N-13-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.02
+    },
+    {
+      "feature_id": "N-13-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.35
+    },
+    {
+      "feature_id": "N-13-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.48
+    },
+    {
+      "feature_id": "N-13-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.56
+    },
+    {
+      "feature_id": "N-13-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.59
+    },
+    {
+      "feature_id": "N-13-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.58
+    },
+    {
+      "feature_id": "N-13-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.0
+    },
+    {
+      "feature_id": "N-13-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.42
+    },
+    {
+      "feature_id": "N-13-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.48
+    },
+    {
+      "feature_id": "N-13-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.81
+    },
+    {
+      "feature_id": "N-13-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.7
+    },
+    {
+      "feature_id": "N-13-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.15
+    },
+    {
+      "feature_id": "N-13-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.97
+    },
+    {
+      "feature_id": "N-14-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.49
+    },
+    {
+      "feature_id": "N-14-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.87
+    },
+    {
+      "feature_id": "N-14-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.65
+    },
+    {
+      "feature_id": "N-14-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.54
+    },
+    {
+      "feature_id": "N-14-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.75
+    },
+    {
+      "feature_id": "N-14-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.73
+    },
+    {
+      "feature_id": "N-14-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 74.89
+    },
+    {
+      "feature_id": "N-14-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.74
+    },
+    {
+      "feature_id": "N-14-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.76
+    },
+    {
+      "feature_id": "N-14-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.42
+    },
+    {
+      "feature_id": "N-14-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.62
+    },
+    {
+      "feature_id": "N-14-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.72
+    },
+    {
+      "feature_id": "N-14-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.8
+    },
+    {
+      "feature_id": "N-14-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 75.55
+    },
+    {
+      "feature_id": "N-15-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.02
+    },
+    {
+      "feature_id": "N-15-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.37
+    },
+    {
+      "feature_id": "N-15-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.45
+    },
+    {
+      "feature_id": "N-15-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.82
+    },
+    {
+      "feature_id": "N-15-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 74.3
+    },
+    {
+      "feature_id": "N-15-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.04
+    },
+    {
+      "feature_id": "N-15-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.63
+    },
+    {
+      "feature_id": "N-15-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.56
+    },
+    {
+      "feature_id": "N-15-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 80.21
+    },
+    {
+      "feature_id": "N-15-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.98
+    },
+    {
+      "feature_id": "N-15-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.81
+    },
+    {
+      "feature_id": "N-15-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.69
+    },
+    {
+      "feature_id": "N-15-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.82
+    },
+    {
+      "feature_id": "N-15-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.79
+    },
+    {
+      "feature_id": "N-16-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.44
+    },
+    {
+      "feature_id": "N-16-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.99
+    },
+    {
+      "feature_id": "N-16-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.82
+    },
+    {
+      "feature_id": "N-16-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.44
+    },
+    {
+      "feature_id": "N-16-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.45
+    },
+    {
+      "feature_id": "N-16-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.58
+    },
+    {
+      "feature_id": "N-16-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 85.82
+    },
+    {
+      "feature_id": "N-16-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 74.41
+    },
+    {
+      "feature_id": "N-16-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 92.92
+    },
+    {
+      "feature_id": "N-16-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.87
+    },
+    {
+      "feature_id": "N-16-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 75.49
+    },
+    {
+      "feature_id": "N-16-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 87.7
+    },
+    {
+      "feature_id": "N-16-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 79.04
+    },
+    {
+      "feature_id": "N-16-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.22
+    },
+    {
+      "feature_id": "N-17-00",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.16
+    },
+    {
+      "feature_id": "N-17-01",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.34
+    },
+    {
+      "feature_id": "N-17-02",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 84.11
+    },
+    {
+      "feature_id": "N-17-03",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.56
+    },
+    {
+      "feature_id": "N-17-04",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 82.81
+    },
+    {
+      "feature_id": "N-17-05",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 91.62
+    },
+    {
+      "feature_id": "N-17-06",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 78.09
+    },
+    {
+      "feature_id": "N-17-07",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 83.3
+    },
+    {
+      "feature_id": "N-17-08",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 86.05
+    },
+    {
+      "feature_id": "N-17-09",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.34
+    },
+    {
+      "feature_id": "N-17-10",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 89.82
+    },
+    {
+      "feature_id": "N-17-11",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 81.37
+    },
+    {
+      "feature_id": "N-17-12",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 88.73
+    },
+    {
+      "feature_id": "N-17-13",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 76.64
+    },
+    {
+      "feature_id": "isolated-oneway-A",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 86.15
+    },
+    {
+      "feature_id": "isolated-oneway-B",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 86.15
+    },
+    {
+      "feature_id": "isolated-loop-0",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 172.29
+    },
+    {
+      "feature_id": "isolated-loop-1",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 166.79
+    },
+    {
+      "feature_id": "isolated-loop-2",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 172.29
+    },
+    {
+      "feature_id": "isolated-loop-3",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 166.79
+    },
+    {
+      "feature_id": "private-spur",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 148.09
+    },
+    {
+      "feature_id": "injected-duplicate",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 90.06
+    },
+    {
+      "feature_id": "injected-unnoded-T",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 20.02
+    },
+    {
+      "feature_id": "injected-near-miss",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 24.46
+    },
+    {
+      "feature_id": "injected-self-cross",
+      "part": 0,
+      "vertices": 4,
+      "length_m": 661.89
+    },
+    {
+      "feature_id": "injected-duplicate-vertex",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 103.37
+    },
+    {
+      "feature_id": "injected-outside-boundary",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 86.15
+    },
+    {
+      "feature_id": "grade-separated-bridge",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 947.62
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "QA-000001",
+      "feature_id": "injected-duplicate",
+      "code": "duplicate_geometry",
+      "severity": "warning",
+      "detail": "Identical vertex sequence, including reverse order",
+      "related_feature_id": "E-04-03",
+      "coordinates": [
+        105.82424575,
+        21.02231697
+      ]
+    },
+    {
+      "issue_id": "QA-000002",
+      "feature_id": "injected-zero-length",
+      "code": "duplicate_vertex",
+      "severity": "warning",
+      "detail": "Part 0, consecutive vertices 0/1 overlap",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835438,
+        21.0263
+      ]
+    },
+    {
+      "issue_id": "QA-000003",
+      "feature_id": "injected-zero-length",
+      "code": "zero_length",
+      "severity": "error",
+      "detail": "Zero-length part excluded",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835438,
+        21.0263
+      ]
+    },
+    {
+      "issue_id": "QA-000004",
+      "feature_id": "injected-duplicate-vertex",
+      "code": "duplicate_vertex",
+      "severity": "warning",
+      "detail": "Part 0, consecutive vertices 0/1 overlap",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835936,
+        21.0305
+      ]
+    },
+    {
+      "issue_id": "QA-000005",
+      "feature_id": "injected-duplicate-vertex",
+      "code": "review_maxspeed",
+      "severity": "warning",
+      "detail": "Review maxspeed=fast; not parsed by this profile",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835936,
+        21.0305
+      ]
+    },
+    {
+      "issue_id": "QA-000006",
+      "feature_id": "injected-invalid-crs",
+      "code": "invalid_coordinates",
+      "severity": "error",
+      "detail": "Part 0: Coordinate outside WGS84 bounds",
+      "related_feature_id": null,
+      "coordinates": null
+    },
+    {
+      "issue_id": "QA-000007",
+      "feature_id": "injected-outside-boundary",
+      "code": "outside_boundary",
+      "severity": "warning",
+      "detail": "Vertex outside supplied polygon boundary (not clipping)",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83909,
+        21.02375
+      ]
+    },
+    {
+      "issue_id": "QA-000008",
+      "feature_id": "grade-separated-bridge",
+      "code": "long_vertex_gap",
+      "severity": "warning",
+      "detail": "Part 0, segment 0: 947.6 m",
+      "related_feature_id": null,
+      "coordinates": [
+        105.82249,
+        21.0247625
+      ]
+    },
+    {
+      "issue_id": "QA-000009",
+      "feature_id": "E-04-03",
+      "code": "overlapping_segments",
+      "severity": "warning",
+      "detail": "Collinear overlapping road segments",
+      "related_feature_id": "injected-duplicate",
+      "coordinates": [
+        105.823590755,
+        21.022318300000002
+      ]
+    },
+    {
+      "issue_id": "QA-000010",
+      "feature_id": "E-04-03",
+      "code": "overlapping_segments",
+      "severity": "warning",
+      "detail": "Collinear overlapping road segments",
+      "related_feature_id": "injected-duplicate",
+      "coordinates": [
+        105.824023495,
+        21.022308449999997
+      ]
+    },
+    {
+      "issue_id": "QA-000011",
+      "feature_id": "E-10-09",
+      "code": "junction_without_shared_node",
+      "severity": "warning",
+      "detail": "At-grade crossing or T-junction candidate without explicit shared node",
+      "related_feature_id": "injected-unnoded-T",
+      "coordinates": [
+        105.82843627,
+        21.026708980000002
+      ]
+    },
+    {
+      "issue_id": "QA-000012",
+      "feature_id": "injected-self-cross",
+      "code": "self_intersection",
+      "severity": "warning",
+      "detail": "Non-simple road geometry",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83614349999999,
+        21.0246125
+      ]
+    },
+    {
+      "issue_id": "QA-000013",
+      "feature_id": "isolated-oneway-A",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83577,
+        21.02225
+      ]
+    },
+    {
+      "issue_id": "QA-000014",
+      "feature_id": "isolated-oneway-B",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83743,
+        21.02225
+      ]
+    },
+    {
+      "issue_id": "QA-000015",
+      "feature_id": "private-spur",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.818672,
+        21.02525
+      ]
+    },
+    {
+      "issue_id": "QA-000016",
+      "feature_id": "injected-unnoded-T",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.82843627,
+        21.026888980000003
+      ]
+    },
+    {
+      "issue_id": "QA-000017",
+      "feature_id": "injected-near-miss",
+      "code": "near_miss_endpoint",
+      "severity": "warning",
+      "detail": "Endpoint 1.11 m from another road; review undershoot/near miss",
+      "related_feature_id": "E-13-04",
+      "coordinates": [
+        105.831146595,
+        21.02292727
+      ]
+    },
+    {
+      "issue_id": "QA-000018",
+      "feature_id": "injected-near-miss",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.831146595,
+        21.02314727
+      ]
+    },
+    {
+      "issue_id": "QA-000019",
+      "feature_id": "injected-self-cross",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835272,
+        21.0239
+      ]
+    },
+    {
+      "issue_id": "QA-000020",
+      "feature_id": "injected-self-cross",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.837015,
+        21.0239
+      ]
+    },
+    {
+      "issue_id": "QA-000021",
+      "feature_id": "injected-duplicate-vertex",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835936,
+        21.0305
+      ]
+    },
+    {
+      "issue_id": "QA-000022",
+      "feature_id": "injected-duplicate-vertex",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.836932,
+        21.0305
+      ]
+    },
+    {
+      "issue_id": "QA-000023",
+      "feature_id": "injected-outside-boundary",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83909,
+        21.02375
+      ]
+    },
+    {
+      "issue_id": "QA-000024",
+      "feature_id": "injected-outside-boundary",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83992,
+        21.02375
+      ]
+    },
+    {
+      "issue_id": "QA-000025",
+      "feature_id": "grade-separated-bridge",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.82249,
+        21.0247625
+      ]
+    },
+    {
+      "issue_id": "QA-000026",
+      "feature_id": "grade-separated-bridge",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83162,
+        21.0247625
+      ]
+    },
+    {
+      "issue_id": "QA-000027",
+      "feature_id": "isolated-loop-0",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 4 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83577,
+        21.0275
+      ]
+    },
+    {
+      "issue_id": "QA-000028",
+      "feature_id": "injected-self-cross",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 4 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835272,
+        21.0239
+      ]
+    },
+    {
+      "issue_id": "QA-000029",
+      "feature_id": "isolated-oneway-A",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 3 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83577,
+        21.02225
+      ]
+    },
+    {
+      "issue_id": "QA-000030",
+      "feature_id": "injected-unnoded-T",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 2 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.82843627,
+        21.026708980000002
+      ]
+    },
+    {
+      "issue_id": "QA-000031",
+      "feature_id": "injected-near-miss",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 2 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.831146595,
+        21.02292727
+      ]
+    },
+    {
+      "issue_id": "QA-000032",
+      "feature_id": "injected-duplicate-vertex",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 2 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.835936,
+        21.0305
+      ]
+    },
+    {
+      "issue_id": "QA-000033",
+      "feature_id": "injected-outside-boundary",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 2 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.83909,
+        21.02375
+      ]
+    },
+    {
+      "issue_id": "QA-000034",
+      "feature_id": "grade-separated-bridge",
+      "code": "disconnected_component",
+      "severity": "warning",
+      "detail": "Weak motorcar component with 2 nodes, outside largest component",
+      "related_feature_id": null,
+      "coordinates": [
+        105.82249,
+        21.0247625
+      ]
+    }
+  ],
+  "limitation": "Research screening only; no live road verification or upload eligibility. Routing uses explicit shared nodes, limited static access/oneway tags, no turn restrictions or conditional routing.",
+  "provenance": {
+    "source": "synthetic_urban_test_only",
+    "license_info": "Fictional generated urban road network, not OpenStreetMap",
+    "input": {
+      "filename": "urban_fixture.geojson",
+      "sha256": "269135e81e5c68620e1ea5e1bed3fc47253122971a2a7e2427a3a49b830737e9"
+    },
+    "boundary": {
+      "filename": "urban_boundary.geojson",
+      "sha256": "7cd83de80da75166859b4c1203438fa21192ad1567a70b1ef46c7892bc3d6965"
+    },
+    "route_cases": {
+      "filename": "urban_route_cases.json",
+      "sha256": "76a02b5f40350ec9ac1b7ed4299eaba8ebe5e2ffee6aed6c0567c5b6a796dc42"
+    }
+  }
+}

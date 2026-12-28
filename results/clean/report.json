@@ -1,0 +1,217 @@
+{
+  "schema_version": "2.0",
+  "input_features": 5,
+  "valid_lines": 5,
+  "total_length_m": 637.54,
+  "error_count": 0,
+  "warning_count": 2,
+  "issue_counts": {
+    "unmatched_endpoint": 2
+  },
+  "thresholds": {
+    "max_gap_m": 500,
+    "endpoint_tolerance_m": 2,
+    "bbox": [
+      105.1,
+      20.5,
+      106.1,
+      21.5
+    ],
+    "polygon_boundary": false,
+    "route_snap_m": 30
+  },
+  "graph": {
+    "profile": "experimental motorcar",
+    "nodes": 5,
+    "directed_edges": 5,
+    "weak_components": 1,
+    "largest_component_nodes": 5,
+    "largest_component_share": 1.0
+  },
+  "route_tests": [
+    {
+      "id": "forward main",
+      "start": [
+        105.84,
+        21.03
+      ],
+      "end": [
+        105.842,
+        21.03
+      ],
+      "expected": "reachable",
+      "passed": true,
+      "status": "reachable",
+      "distance_m": 207.58,
+      "coordinates": [
+        [
+          105.84,
+          21.03
+        ],
+        [
+          105.841,
+          21.03
+        ],
+        [
+          105.842,
+          21.03
+        ]
+      ],
+      "feature_ids": [
+        "demo-main",
+        "demo-main"
+      ],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "reverse oneway",
+      "start": [
+        105.842,
+        21.03
+      ],
+      "end": [
+        105.84,
+        21.03
+      ],
+      "expected": "unreachable",
+      "passed": true,
+      "status": "unreachable",
+      "distance_m": null,
+      "coordinates": [],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "junction route",
+      "start": [
+        105.84,
+        21.03
+      ],
+      "end": [
+        105.842,
+        21.031
+      ],
+      "expected": "reachable",
+      "passed": true,
+      "status": "reachable",
+      "distance_m": 318.77,
+      "coordinates": [
+        [
+          105.84,
+          21.03
+        ],
+        [
+          105.841,
+          21.03
+        ],
+        [
+          105.841,
+          21.031
+        ],
+        [
+          105.842,
+          21.031
+        ]
+      ],
+      "feature_ids": [
+        "demo-main",
+        "demo-north",
+        "demo-east"
+      ],
+      "snap_start_m": 0.0,
+      "snap_end_m": 0.0
+    },
+    {
+      "id": "private road excluded",
+      "start": [
+        105.842,
+        21.03
+      ],
+      "end": [
+        105.843,
+        21.03
+      ],
+      "expected": "unsnapped",
+      "passed": true,
+      "status": "unsnapped",
+      "distance_m": null,
+      "coordinates": [],
+      "snap_start_m": 0.0,
+      "snap_end_m": 103.78867144242828
+    }
+  ],
+  "source_metadata": {},
+  "lines": [
+    {
+      "feature_id": "demo-main",
+      "part": 0,
+      "vertices": 3,
+      "length_m": 207.58
+    },
+    {
+      "feature_id": "demo-north",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 111.2
+    },
+    {
+      "feature_id": "demo-east",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 103.79
+    },
+    {
+      "feature_id": "demo-return",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 111.2
+    },
+    {
+      "feature_id": "demo-service",
+      "part": 0,
+      "vertices": 2,
+      "length_m": 103.79
+    }
+  ],
+  "issues": [
+    {
+      "issue_id": "QA-000001",
+      "feature_id": "demo-main",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.84,
+        21.03
+      ]
+    },
+    {
+      "issue_id": "QA-000002",
+      "feature_id": "demo-service",
+      "code": "unmatched_endpoint",
+      "severity": "warning",
+      "detail": "No same-level nearby road within threshold; may be a legitimate dead end",
+      "related_feature_id": null,
+      "coordinates": [
+        105.843,
+        21.03
+      ]
+    }
+  ],
+  "limitation": "Research screening only; no live road verification or upload eligibility. Routing uses explicit shared nodes, limited static access/oneway tags, no turn restrictions or conditional routing.",
+  "provenance": {
+    "source": "synthetic_test_only",
+    "license_info": "Fictional geometry, not OSM",
+    "input": {
+      "filename": "synthetic_clean.geojson",
+      "sha256": "06433cf30aeccd9a2e4575ebde7f380779097a375c86035553b3bfcbe98ca5ec"
+    },
+    "boundary": null,
+    "route_cases": {
+      "filename": "route_cases.json",
+      "sha256": "498b2d1c217b35298767dec18d403e58f1ea5b478f81fcae3e1a850bca81f157"
+    }
+  }
+}

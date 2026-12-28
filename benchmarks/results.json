@@ -1,0 +1,27 @@
+{
+  "python": "3.12.16",
+  "scope": "Synthetic regular road strips. Includes topology/graph QA, excludes export and input loading.",
+  "results": [
+    {
+      "features": 100,
+      "audit_seconds": 0.005,
+      "valid_lines": 100,
+      "errors": 0,
+      "warnings": 2
+    },
+    {
+      "features": 1000,
+      "audit_seconds": 0.0594,
+      "valid_lines": 1000,
+      "errors": 0,
+      "warnings": 5
+    },
+    {
+      "features": 5000,
+      "audit_seconds": 0.304,
+      "valid_lines": 5000,
+      "errors": 0,
+      "warnings": 29
+    }
+  ]
+}

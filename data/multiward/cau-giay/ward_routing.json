@@ -1,0 +1,7790 @@
+{
+  "restrictions": [
+    {
+      "id": "9803036",
+      "tags": {
+        "except": "motorcycle",
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "703997645",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "592761913",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1000435074",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "9803037",
+      "tags": {
+        "except": "motorcycle",
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "592761909",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "703997645",
+          "role": "to"
+        },
+        {
+          "type": "way",
+          "ref": "1000435074",
+          "role": "from"
+        }
+      ]
+    },
+    {
+      "id": "9812109",
+      "tags": {
+        "except": "bicycle;hgv;moped;psv",
+        "restriction": "no_right_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "157031811",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "157031807",
+          "role": "to"
+        },
+        {
+          "type": "node",
+          "ref": "1692597081",
+          "role": "via"
+        }
+      ]
+    },
+    {
+      "id": "10756225",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "687233229",
+          "role": "to"
+        },
+        {
+          "type": "way",
+          "ref": "705519695",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "776703516",
+          "role": "from"
+        }
+      ]
+    },
+    {
+      "id": "10756226",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1572351294",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "705519696",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "705519697",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "15283727",
+      "tags": {
+        "restriction": "no_right_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1573336610",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "5719259322",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1573509761",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "15766209",
+      "tags": {
+        "except": "motorcycle;bicycle",
+        "restriction": "no_right_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1325575768",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "6443034310",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "163053434",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "15864898",
+      "tags": {
+        "except": "motorcycle",
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "703997645",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1887751321",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "592761913",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16284462",
+      "tags": {
+        "except": "bicycle;motorcycle",
+        "restriction:conditional": "no_right_turn @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1205146902",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398065",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "156898450",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16284468",
+      "tags": {
+        "except": "motorcycle;bicycle",
+        "restriction:conditional": "no_left_turn @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1241122650",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398065",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "156898450",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16284472",
+      "tags": {
+        "except": "bicycle;motorcycle",
+        "restriction:conditional": "no_right_turn @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1205147833",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398176",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271402726",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16284473",
+      "tags": {
+        "except": "bicycle;motorcycle",
+        "restriction:conditional": "no_straight_on @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "156898450",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398176",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271402726",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16284475",
+      "tags": {
+        "except": "bicycle;motorcycle",
+        "restriction:conditional": "no_left_turn @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1205148104",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398176",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271402726",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748322",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "967878674",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "317129361",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1339280401",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748327",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_right_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1226379263",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "317129361",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1339280401",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748341",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "37863217",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "444250180",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1226381525",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748344",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_right_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1226381524",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "444250180",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1226381525",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748350",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_straight_on",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "157339307",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "444250180",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1226381525",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748353",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_right_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1226382104",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398133",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "157339307",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748354",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_straight_on",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1226382105",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398133",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "157339307",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "16748355",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "37863224",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398133",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "157339307",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17448304",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction:conditional": "no_straight_on @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1271092750",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398125",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271092751",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17448305",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction:conditional": "no_right_turn @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "195070976",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398125",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271092751",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17448306",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction:conditional": "no_left_turn @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "570605109",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398125",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271092751",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17448307",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction:conditional": "no_straight_on @ (06:00-08:00,16:00-18:00)",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1271092751",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "5718908526",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "157394830",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17452384",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "156898460",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398105",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271092750",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17452385",
+      "tags": {
+        "except": "bicycle;motorcycle;mofa;moped",
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "601578048",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "5717110597",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1271402727",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17613970",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "177776815",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1881928008",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1115710781",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "17613971",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1115710781",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1881927757",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "177776801",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "18332975",
+      "tags": {
+        "except": "bicycle;motorcycle",
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1337871556",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "705175748",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "704705860",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "18332977",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1337871555",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "703519573",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "705175748",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "18332978",
+      "tags": {
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "704705861",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "703519573",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "705175748",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "19306416",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1123342074",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "11106979044",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1196988282",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "20318677",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "704705860",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "704705861",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1563945037",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "20318678",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1337871557",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "704705860",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "704705861",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1563945037",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "21257796",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "704705860",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1691398148",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "704705861",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "21663413",
+      "tags": {
+        "restriction": "only_straight_on",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1568407765",
+          "role": "from"
+        },
+        {
+          "type": "node",
+          "ref": "1696156956",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1239581822",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "21700375",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1567537401",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "1567541891",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1287590942",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "21700376",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1563949837",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "1567541891",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1567537401",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "22334725",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1314534273",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "1567229130",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1585836466",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "22334726",
+      "tags": {
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1314534273",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "1567229130",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1585836466",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1567229129",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "954183009",
+          "role": "to"
+        }
+      ]
+    },
+    {
+      "id": "22764839",
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      },
+      "members": [
+        {
+          "type": "way",
+          "ref": "1590015709",
+          "role": "from"
+        },
+        {
+          "type": "way",
+          "ref": "1567229129",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1590015710",
+          "role": "via"
+        },
+        {
+          "type": "way",
+          "ref": "1314534274",
+          "role": "to"
+        }
+      ]
+    }
+  ],
+  "node_tags": {
+    "10004395285": {
+      "highway": "crossing"
+    },
+    "10202060520": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10202060522": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10202060525": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10202060526": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10203920335": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10203920337": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10206313979": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10206313992": {
+      "highway": "crossing"
+    },
+    "10206313995": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10206313996": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10206313998": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10206314008": {
+      "highway": "crossing"
+    },
+    "10206314009": {
+      "highway": "crossing"
+    },
+    "10206314010": {
+      "highway": "crossing"
+    },
+    "10206314014": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10206343428": {
+      "highway": "crossing"
+    },
+    "10206343429": {
+      "highway": "crossing"
+    },
+    "10206343439": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10206343440": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10206343443": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10206343444": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10216643659": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10216659818": {
+      "highway": "crossing"
+    },
+    "10216659819": {
+      "highway": "crossing"
+    },
+    "10216659820": {
+      "highway": "crossing"
+    },
+    "10216659824": {
+      "highway": "crossing"
+    },
+    "10216659825": {
+      "highway": "crossing"
+    },
+    "10216659826": {
+      "highway": "crossing"
+    },
+    "10216659827": {
+      "highway": "crossing"
+    },
+    "10216659828": {
+      "highway": "crossing"
+    },
+    "10216659829": {
+      "highway": "crossing"
+    },
+    "10222924459": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10223784250": {
+      "entrance": "main"
+    },
+    "10224678166": {
+      "entrance": "yes"
+    },
+    "10225378780": {
+      "highway": "crossing"
+    },
+    "10225378781": {
+      "highway": "crossing"
+    },
+    "10225378782": {
+      "highway": "crossing"
+    },
+    "10225378783": {
+      "highway": "crossing"
+    },
+    "10225378784": {
+      "highway": "crossing"
+    },
+    "10225378795": {
+      "highway": "crossing"
+    },
+    "10225378807": {
+      "highway": "crossing"
+    },
+    "10225378808": {
+      "highway": "crossing"
+    },
+    "10225394922": {
+      "highway": "crossing"
+    },
+    "10225394923": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225394924": {
+      "highway": "crossing"
+    },
+    "10225394935": {
+      "highway": "crossing"
+    },
+    "10225394936": {
+      "highway": "crossing"
+    },
+    "10225394963": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10225394966": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225394994": {
+      "highway": "crossing"
+    },
+    "10225395001": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225395030": {
+      "highway": "crossing"
+    },
+    "10225395031": {
+      "highway": "crossing"
+    },
+    "10225395032": {
+      "highway": "crossing"
+    },
+    "10225395033": {
+      "highway": "crossing"
+    },
+    "10225395034": {
+      "highway": "crossing"
+    },
+    "10225395035": {
+      "highway": "crossing"
+    },
+    "10225395076": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10225395078": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225808933": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225808942": {
+      "highway": "crossing"
+    },
+    "10225808952": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225808962": {
+      "highway": "crossing"
+    },
+    "10225808963": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225808964": {
+      "highway": "crossing"
+    },
+    "10225808970": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225808971": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225808995": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225809014": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225809035": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225809041": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225809044": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225809057": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225809062": {
+      "highway": "crossing"
+    },
+    "10225809072": {
+      "highway": "crossing"
+    },
+    "10225809073": {
+      "highway": "crossing"
+    },
+    "10225809074": {
+      "highway": "crossing"
+    },
+    "10225809075": {
+      "highway": "crossing"
+    },
+    "10225809076": {
+      "highway": "crossing"
+    },
+    "10225809081": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10225809111": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225809112": {
+      "highway": "crossing"
+    },
+    "10225809113": {
+      "highway": "crossing"
+    },
+    "10225916081": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225916083": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225916085": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225916088": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225916102": {
+      "highway": "crossing"
+    },
+    "10225916103": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10225916104": {
+      "highway": "crossing"
+    },
+    "10225916105": {
+      "highway": "crossing"
+    },
+    "10225916109": {
+      "highway": "crossing"
+    },
+    "10225916110": {
+      "highway": "crossing"
+    },
+    "10225916111": {
+      "highway": "crossing"
+    },
+    "10225965918": {
+      "highway": "crossing"
+    },
+    "10225965919": {
+      "highway": "crossing"
+    },
+    "10225965944": {
+      "highway": "crossing"
+    },
+    "10225965945": {
+      "highway": "crossing"
+    },
+    "10225965946": {
+      "highway": "crossing"
+    },
+    "10225965947": {
+      "highway": "crossing"
+    },
+    "10225965948": {
+      "highway": "crossing"
+    },
+    "10225965952": {
+      "highway": "crossing"
+    },
+    "10225965954": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225965961": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10225965972": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10230902535": {
+      "highway": "crossing"
+    },
+    "10230902536": {
+      "highway": "crossing"
+    },
+    "10230902537": {
+      "highway": "crossing"
+    },
+    "10230902546": {
+      "highway": "crossing"
+    },
+    "10230902548": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10230902564": {
+      "highway": "crossing"
+    },
+    "10230902567": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10230902569": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10230902571": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10230902579": {
+      "highway": "crossing"
+    },
+    "10230902585": {
+      "highway": "crossing"
+    },
+    "10230902602": {
+      "highway": "crossing"
+    },
+    "10230902604": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10230902621": {
+      "highway": "crossing"
+    },
+    "10230902622": {
+      "highway": "crossing"
+    },
+    "10230902624": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10230902625": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10230902635": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10230902652": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10230902662": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10230902671": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10230902707": {
+      "highway": "crossing"
+    },
+    "10230902710": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10232818044": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232818047": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232818113": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232818116": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232835319": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232835326": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232835339": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232835348": {
+      "highway": "crossing"
+    },
+    "10232835349": {
+      "highway": "crossing"
+    },
+    "10232835350": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232835401": {
+      "crossing": "uncontrolled",
+      "crossing:island": "no",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232835405": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232835418": {
+      "highway": "crossing"
+    },
+    "10232835419": {
+      "highway": "crossing"
+    },
+    "10232835435": {
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10232835436": {
+      "highway": "crossing"
+    },
+    "10232835437": {
+      "highway": "crossing"
+    },
+    "10232835438": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232835439": {
+      "crossing": "uncontrolled",
+      "crossing:island": "no",
+      "highway": "crossing"
+    },
+    "10232835440": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232835441": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232835442": {
+      "highway": "crossing"
+    },
+    "10232835443": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232835444": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232835445": {
+      "highway": "crossing"
+    },
+    "10232835471": {
+      "highway": "crossing"
+    },
+    "10232835472": {
+      "highway": "crossing"
+    },
+    "10232999187": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232999211": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10232999214": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10232999216": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068518": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068556": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10233068560": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10233068562": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10233068582": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068583": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068585": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068588": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068591": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068609": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068611": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068627": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068629": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068630": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068632": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068650": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068654": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10233068656": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068659": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10233068681": {
+      "highway": "crossing"
+    },
+    "10233068682": {
+      "highway": "crossing"
+    },
+    "10233068684": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068686": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068688": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10233068691": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068710": {
+      "highway": "crossing"
+    },
+    "10233068742": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10233068744": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10233068748": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10236590527": {
+      "highway": "crossing"
+    },
+    "10236590528": {
+      "highway": "crossing"
+    },
+    "10236590530": {
+      "highway": "crossing"
+    },
+    "10236726395": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10236726398": {
+      "barrier": "gate"
+    },
+    "10236726401": {
+      "noexit": "yes"
+    },
+    "10236726405": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "10246094384": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "10248704931": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "10248704934": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "10248832785": {
+      "highway": "crossing"
+    },
+    "10248832786": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10248832787": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10248832788": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10248832789": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10248832793": {
+      "highway": "crossing"
+    },
+    "10248832798": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "1025803403": {
+      "crossing": "unmarked",
+      "crossing:island": "no",
+      "crossing:markings": "no",
+      "highway": "crossing",
+      "kerb": "lowered"
+    },
+    "10259539409": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10259539418": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10260853665": {
+      "highway": "crossing"
+    },
+    "10260853666": {
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10260853667": {
+      "highway": "crossing"
+    },
+    "10260853668": {
+      "highway": "crossing"
+    },
+    "10260853669": {
+      "highway": "crossing"
+    },
+    "10260853670": {
+      "highway": "crossing"
+    },
+    "10260853671": {
+      "highway": "crossing"
+    },
+    "10260853672": {
+      "highway": "crossing"
+    },
+    "10260853673": {
+      "highway": "crossing"
+    },
+    "10260853675": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "backward"
+    },
+    "10260853677": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10260853681": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "backward"
+    },
+    "10260853685": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260853688": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260853691": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860218": {
+      "barrier": "kerb",
+      "kerb": "lowered"
+    },
+    "10260860226": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860227": {
+      "crossing": "uncontrolled",
+      "crossing:island": "no",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860228": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860229": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860230": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860231": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860232": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860233": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860234": {
+      "crossing:island": "no",
+      "crossing:markings": "no",
+      "crossing:signals": "no",
+      "highway": "crossing"
+    },
+    "10260860235": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860237": {
+      "crossing:island": "no",
+      "crossing:markings": "no",
+      "crossing:signals": "no",
+      "highway": "crossing"
+    },
+    "10260860238": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860239": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860240": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860241": {
+      "barrier": "kerb",
+      "kerb": "raised"
+    },
+    "10260860242": {
+      "crossing": "uncontrolled",
+      "crossing:island": "no",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860245": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10260860248": {
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10260860251": {
+      "crossing": "uncontrolled",
+      "crossing:island": "no",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860254": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860257": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860260": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10260860265": {
+      "highway": "crossing"
+    },
+    "10260860266": {
+      "highway": "crossing"
+    },
+    "10260860270": {
+      "highway": "crossing"
+    },
+    "10260860271": {
+      "highway": "crossing"
+    },
+    "10260860273": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860280": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860309": {
+      "highway": "crossing"
+    },
+    "10260860310": {
+      "highway": "crossing"
+    },
+    "10260860313": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10260860315": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948229": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10261948230": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10261948231": {
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "10261948232": {
+      "highway": "crossing"
+    },
+    "10261948233": {
+      "highway": "crossing"
+    },
+    "10261948234": {
+      "highway": "crossing"
+    },
+    "10261948235": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10261948236": {
+      "highway": "crossing"
+    },
+    "10261948237": {
+      "highway": "crossing"
+    },
+    "10261948246": {
+      "highway": "crossing"
+    },
+    "10261948254": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948259": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948287": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948288": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948295": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10261948296": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10261948297": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10261948298": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10261948299": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "backward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10261948313": {
+      "highway": "crossing"
+    },
+    "10261948315": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948322": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10261948323": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948324": {
+      "crossing": "uncontrolled",
+      "crossing:island": "no",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948325": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10261948326": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10261948332": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10261948333": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10268959241": {
+      "highway": "crossing"
+    },
+    "10269216353": {
+      "noexit": "yes"
+    },
+    "10272739922": {
+      "highway": "crossing"
+    },
+    "10272739923": {
+      "highway": "crossing"
+    },
+    "10272739926": {
+      "highway": "crossing"
+    },
+    "10272739927": {
+      "barrier": "lift_gate"
+    },
+    "10272739928": {
+      "barrier": "lift_gate"
+    },
+    "10280203843": {
+      "highway": "crossing"
+    },
+    "10280203848": {
+      "highway": "crossing"
+    },
+    "10280203850": {
+      "highway": "crossing"
+    },
+    "10280203853": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10280203863": {
+      "highway": "crossing"
+    },
+    "10280203864": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10280203878": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "backward"
+    },
+    "10280203889": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10280203895": {
+      "access": "yes",
+      "addr:city": "Hà Nội",
+      "addr:district": "Quận Cầu Giấy",
+      "addr:housenumber": "2",
+      "addr:province": "Hà Nội",
+      "addr:street": "Đường Phạm Văn Đồng",
+      "addr:subdistrict": "Phường Dịch Vọng Hậu",
+      "barrier": "gate"
+    },
+    "10280203898": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10280208109": {
+      "highway": "crossing"
+    },
+    "10280208110": {
+      "highway": "crossing"
+    },
+    "10280208111": {
+      "highway": "crossing"
+    },
+    "10280208112": {
+      "highway": "crossing"
+    },
+    "10280208113": {
+      "highway": "crossing"
+    },
+    "10280208117": {
+      "highway": "crossing"
+    },
+    "10280208118": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "10280208119": {
+      "highway": "crossing"
+    },
+    "10292538821": {
+      "highway": "crossing"
+    },
+    "10302064921": {
+      "noexit": "yes"
+    },
+    "10304029945": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "10304029961": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10304029962": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10304029964": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no"
+    },
+    "10304029965": {
+      "crossing": "traffic_signals",
+      "highway": "crossing",
+      "traffic_signals:sound": "no"
+    },
+    "10304029981": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304029982": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304029983": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304029986": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304030000": {
+      "highway": "crossing"
+    },
+    "10304030001": {
+      "highway": "crossing"
+    },
+    "10304030004": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304030005": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304030006": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304135381": {
+      "highway": "crossing"
+    },
+    "10304135382": {
+      "highway": "crossing"
+    },
+    "10304135388": {
+      "highway": "crossing"
+    },
+    "10304135389": {
+      "highway": "crossing"
+    },
+    "10304135390": {
+      "highway": "crossing"
+    },
+    "10304135391": {
+      "highway": "crossing"
+    },
+    "10304135396": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "10304135405": {
+      "barrier": "kerb",
+      "kerb": "lowered"
+    },
+    "10304262513": {
+      "crossing:island": "no",
+      "crossing:signals": "no",
+      "highway": "crossing"
+    },
+    "10304262525": {
+      "highway": "crossing"
+    },
+    "10304262537": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262538": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262541": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262542": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262555": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262556": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262563": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262580": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262581": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262598": {
+      "highway": "crossing"
+    },
+    "10304262599": {
+      "highway": "crossing"
+    },
+    "10304262600": {
+      "highway": "crossing"
+    },
+    "10304262601": {
+      "highway": "crossing"
+    },
+    "10304262606": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262617": {
+      "highway": "crossing"
+    },
+    "10304262643": {
+      "highway": "crossing"
+    },
+    "10304262644": {
+      "highway": "crossing"
+    },
+    "10304262646": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262650": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10304262651": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10304262652": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "10304262653": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10304262654": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "10304262657": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304262658": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10304971560": {
+      "highway": "crossing"
+    },
+    "10312557507": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "10542217409": {
+      "noexit": "yes"
+    },
+    "10542375156": {
+      "source": "https://www.streetview.vn/?lat=21.030486572&lng=105.786884029&picId=2444a238-2617-44c3-9fd7-53bdd31c7f3f&yaw=356&pitch=0"
+    },
+    "10548083721": {
+      "noexit": "yes"
+    },
+    "10699042538": {
+      "highway": "crossing"
+    },
+    "10699042539": {
+      "highway": "crossing"
+    },
+    "10765175276": {
+      "highway": "crossing"
+    },
+    "10806599642": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "10943481551": {
+      "barrier": "height_restrictor",
+      "maxheight": "4.2"
+    },
+    "11012669692": {
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "11012669695": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11012669704": {
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "11012687206": {
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11015596977": {
+      "entrance": "yes"
+    },
+    "11015596978": {
+      "access": "yes",
+      "door": "yes",
+      "entrance": "yes",
+      "wheelchair": "yes"
+    },
+    "11015596979": {
+      "highway": "crossing"
+    },
+    "11015596980": {
+      "entrance": "yes"
+    },
+    "11015677355": {
+      "barrier": "gate"
+    },
+    "11080417861": {
+      "barrier": "yes"
+    },
+    "11089863943": {
+      "highway": "crossing"
+    },
+    "11090059636": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "11090059760": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "11090059797": {
+      "highway": "crossing"
+    },
+    "11090059798": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "11104640462": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "11104640463": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "11125253025": {
+      "source": "https://www.streetview.vn/?lat=21.02740928&lng=105.79844704&picId=0bc6de06-f382-475f-8157-e840f7b4638f&yaw=248&pitch=-50"
+    },
+    "11167471337": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "11167471338": {
+      "barrier": "kerb",
+      "kerb": "raised"
+    },
+    "11167471340": {
+      "barrier": "kerb",
+      "kerb": "raised"
+    },
+    "11167471341": {
+      "crossing": "uncontrolled",
+      "crossing:island": "no",
+      "highway": "crossing"
+    },
+    "11167471342": {
+      "barrier": "kerb",
+      "kerb": "raised"
+    },
+    "11167471343": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "11167471345": {
+      "barrier": "kerb",
+      "kerb": "raised"
+    },
+    "11167471346": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "11167471356": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11167471357": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11167471358": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11209529615": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "11209529616": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "11209542747": {
+      "access": "private",
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "11209542755": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "11209542756": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "11245123650": {
+      "noexit": "yes"
+    },
+    "11245168446": {
+      "access": "no",
+      "barrier": "debris"
+    },
+    "11245168447": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "11259025316": {
+      "noexit": "yes"
+    },
+    "11282872359": {
+      "highway": "crossing"
+    },
+    "11282880172": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "11282880173": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "11282880184": {
+      "highway": "crossing"
+    },
+    "11282880244": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "11282880245": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "11282880264": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "11282880269": {
+      "access": "private",
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "11282880305": {
+      "access": "private",
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "11282880317": {
+      "highway": "crossing"
+    },
+    "11282880318": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "11353587816": {
+      "noexit": "yes"
+    },
+    "11372615178": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "11416928837": {
+      "highway": "crossing"
+    },
+    "11491039919": {
+      "noexit": "yes"
+    },
+    "11499586440": {
+      "noexit": "yes"
+    },
+    "11502263570": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "11518355687": {
+      "highway": "crossing"
+    },
+    "11518514502": {
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "11518514507": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11548474533": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11562735865": {
+      "access": "permissive",
+      "barrier": "lift_gate"
+    },
+    "11578230220": {
+      "entrance": "main"
+    },
+    "11578230221": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "11591002558": {
+      "entrance": "yes"
+    },
+    "11591002559": {
+      "entrance": "yes"
+    },
+    "11591002560": {
+      "entrance": "yes"
+    },
+    "11591002561": {
+      "entrance": "yes"
+    },
+    "11591002562": {
+      "entrance": "yes"
+    },
+    "11591002563": {
+      "entrance": "yes"
+    },
+    "11591031158": {
+      "entrance": "yes"
+    },
+    "11591031159": {
+      "entrance": "yes"
+    },
+    "11591031160": {
+      "entrance": "main"
+    },
+    "11591072624": {
+      "natural": "tree"
+    },
+    "11591072657": {
+      "entrance": "main"
+    },
+    "11591818470": {
+      "access": "no",
+      "entrance": "main"
+    },
+    "11593409080": {
+      "entrance": "main"
+    },
+    "11593409084": {
+      "entrance": "yes"
+    },
+    "11597627930": {
+      "entrance": "main"
+    },
+    "11597687651": {
+      "entrance": "yes"
+    },
+    "11597711896": {
+      "entrance": "main"
+    },
+    "11597711902": {
+      "entrance": "yes"
+    },
+    "11597765704": {
+      "noexit": "yes"
+    },
+    "11597765706": {
+      "noexit": "yes"
+    },
+    "11597765710": {
+      "amenity": "parking_entrance",
+      "parking": "surface"
+    },
+    "11597765713": {
+      "amenity": "parking_entrance",
+      "parking": "surface"
+    },
+    "11597884061": {
+      "barrier": "gate"
+    },
+    "11597898594": {
+      "entrance": "main"
+    },
+    "11598181071": {
+      "noexit": "yes"
+    },
+    "11600943177": {
+      "entrance": "main"
+    },
+    "11600943186": {
+      "noexit": "yes"
+    },
+    "11602135468": {
+      "entrance": "yes"
+    },
+    "11602931619": {
+      "barrier": "gate"
+    },
+    "11607808375": {
+      "entrance": "main"
+    },
+    "11607808380": {
+      "amenity": "parking_entrance"
+    },
+    "11607808394": {
+      "entrance": "yes"
+    },
+    "11607808395": {
+      "entrance": "yes"
+    },
+    "11607808424": {
+      "amenity": "parking_entrance",
+      "parking": "multi-storey"
+    },
+    "11607808439": {
+      "entrance": "main"
+    },
+    "11607808442": {
+      "entrance": "main"
+    },
+    "11607879832": {
+      "entrance": "yes"
+    },
+    "11607885151": {
+      "amenity": "parking_entrance"
+    },
+    "11609333276": {
+      "barrier": "gate"
+    },
+    "11609354506": {
+      "highway": "turning_circle"
+    },
+    "11609372861": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "11609372868": {
+      "level": "0",
+      "name": "Lối ra 1",
+      "name:en": "Exit 1",
+      "name:ko": "1번 출구",
+      "railway": "subway_entrance",
+      "ref": "1",
+      "wheelchair": "yes"
+    },
+    "11609373690": {
+      "barrier": "gate"
+    },
+    "11609440590": {
+      "natural": "tree"
+    },
+    "11609443062": {
+      "amenity": "parking_entrance",
+      "parking": "multi-storey"
+    },
+    "11609506470": {
+      "level": "0",
+      "name": "Lối ra 1",
+      "name:en": "Exit 1",
+      "name:ko": "1번 출구",
+      "railway": "subway_entrance",
+      "ref": "1",
+      "wheelchair": "yes"
+    },
+    "11609506472": {
+      "level": "0",
+      "name": "Lối ra 2",
+      "name:en": "Exit 2",
+      "name:ko": "2번 출구",
+      "railway": "subway_entrance",
+      "ref": "2",
+      "wheelchair": "yes"
+    },
+    "11609506473": {
+      "highway": "elevator"
+    },
+    "11610535809": {
+      "amenity": "parking_entrance",
+      "parking": "multi-storey"
+    },
+    "11612841866": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "11612987677": {
+      "access": "private",
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "11612987682": {
+      "access": "private",
+      "barrier": "gate",
+      "name": "Cổng Ký túc xá - Ngõ 199 Trần Quốc Hoàn"
+    },
+    "11612987685": {
+      "barrier": "gate"
+    },
+    "11614903231": {
+      "entrance": "yes"
+    },
+    "11614903251": {
+      "barrier": "gate"
+    },
+    "11614903252": {
+      "entrance": "main"
+    },
+    "11614903255": {
+      "barrier": "gate"
+    },
+    "11614903259": {
+      "entrance": "yes"
+    },
+    "11614945269": {
+      "entrance": "yes"
+    },
+    "11614945273": {
+      "entrance": "main"
+    },
+    "11614945290": {
+      "entrance": "yes"
+    },
+    "11651397204": {
+      "highway": "crossing"
+    },
+    "11651397211": {
+      "highway": "crossing"
+    },
+    "11651397218": {
+      "barrier": "height_restrictor",
+      "locked": "no",
+      "maxheight": "3"
+    },
+    "11652146951": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "11652151133": {
+      "noexit": "yes"
+    },
+    "11652151218": {
+      "noexit": "yes"
+    },
+    "11655456310": {
+      "man_made": "ceremonial_gate",
+      "name": "Ngõ Đa Lộc"
+    },
+    "11655957733": {
+      "highway": "crossing"
+    },
+    "11659613074": {
+      "highway": "crossing"
+    },
+    "11661611166": {
+      "highway": "crossing"
+    },
+    "11662050276": {
+      "barrier": "height_restrictor",
+      "maxheight": "2"
+    },
+    "11675862886": {
+      "source": "OpenMap Data Collector's; https://www.streetview.vn/?lat=21.03334229&lng=105.78817863&picId=da616ff7-1363-4a79-a4e4-39ab465f2fb4&yaw=191&pitch=-15"
+    },
+    "11675862887": {
+      "source": "OpenMap Data Collector's; https://www.streetview.vn/?lat=21.03286696&lng=105.78805621&picId=af483ef4-60af-44bb-8a06-54f601581481&yaw=294&pitch=19"
+    },
+    "11680789139": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "11763408259": {
+      "noexit": "yes"
+    },
+    "11786331954": {
+      "noexit": "yes"
+    },
+    "11837005755": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "11919293395": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "11919293396": {
+      "barrier": "gate"
+    },
+    "11928023886": {
+      "highway": "crossing"
+    },
+    "11939807873": {
+      "source": "https://www.streetview.vn/?lat=21.027427488&lng=105.796829172&picId=fca4dcd4-edb8-4d0a-a81c-3b08e9c70d4f&yaw=118&pitch=3"
+    },
+    "11941540954": {
+      "noexit": "yes"
+    },
+    "12016463681": {
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "12017852739": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "12027324514": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "12027324515": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "12027905883": {
+      "noexit": "yes"
+    },
+    "12098604711": {
+      "entrance": "main",
+      "level": "1"
+    },
+    "12098604712": {
+      "level": "0",
+      "name": "Lối ra 2",
+      "name:en": "Exit 2",
+      "name:ko": "2번 출구",
+      "railway": "subway_entrance",
+      "ref": "2",
+      "wheelchair": "no"
+    },
+    "12098604714": {
+      "level": "0",
+      "name": "Lối ra 1",
+      "name:en": "Exit 1",
+      "name:ko": "1번 출구",
+      "railway": "subway_entrance",
+      "ref": "1",
+      "wheelchair": "yes"
+    },
+    "12098604716": {
+      "entrance": "main",
+      "level": "1"
+    },
+    "12098604719": {
+      "level": "0",
+      "name": "Lối ra 4",
+      "name:en": "Exit 4",
+      "name:ko": "4번 출구",
+      "railway": "subway_entrance",
+      "ref": "4",
+      "wheelchair": "yes"
+    },
+    "12098604721": {
+      "level": "0",
+      "name": "Lối ra 3",
+      "name:en": "Exit 3",
+      "name:ko": "1번 출구",
+      "railway": "subway_entrance",
+      "ref": "3",
+      "wheelchair": "yes"
+    },
+    "12098604727": {
+      "level": "0",
+      "name": "Lối ra 4",
+      "name:en": "Exit 4",
+      "name:ko": "4번 출구",
+      "railway": "subway_entrance",
+      "ref": "4",
+      "wheelchair": "yes"
+    },
+    "12098604730": {
+      "highway": "elevator",
+      "level": "0;1",
+      "wheelchair": "yes"
+    },
+    "12098604733": {
+      "level": "0",
+      "name": "Lối ra 3",
+      "name:en": "Exit 3",
+      "name:ko": "3번 출구",
+      "railway": "subway_entrance",
+      "ref": "3",
+      "wheelchair": "yes"
+    },
+    "12183716787": {
+      "barrier": "gate"
+    },
+    "12183716788": {
+      "barrier": "gate"
+    },
+    "12189549342": {
+      "highway": "crossing"
+    },
+    "12189549343": {
+      "highway": "crossing"
+    },
+    "12189549397": {
+      "highway": "crossing"
+    },
+    "12189549398": {
+      "highway": "crossing"
+    },
+    "1220930798": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "1220930870": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "highway": "crossing",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "1221049366": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "12234237552": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12234237555": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12234408389": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12234412494": {
+      "direction": "both",
+      "traffic_calming": "rumble_strip"
+    },
+    "12234412495": {
+      "direction": "both",
+      "traffic_calming": "rumble_strip"
+    },
+    "12234412496": {
+      "direction": "both",
+      "traffic_calming": "rumble_strip"
+    },
+    "12234412517": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12234412518": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12234412519": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12234412520": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12234412521": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "12254610720": {
+      "access": "yes",
+      "barrier": "gate"
+    },
+    "12272843292": {
+      "highway": "crossing"
+    },
+    "12272843295": {
+      "highway": "crossing"
+    },
+    "12337414881": {
+      "highway": "crossing"
+    },
+    "12337414882": {
+      "highway": "crossing"
+    },
+    "12337414883": {
+      "highway": "crossing"
+    },
+    "12337414885": {
+      "access": "private",
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "12337414887": {
+      "source": "https://www.streetview.vn/?lat=21.030603825&lng=105.785859924&picId=eeb722b9-24f1-47a2-9b12-bc9bade68ca8&yaw=356&pitch=0"
+    },
+    "12337414889": {
+      "highway": "crossing"
+    },
+    "12339038255": {
+      "barrier": "gate"
+    },
+    "12339038265": {
+      "highway": "crossing"
+    },
+    "12339038271": {
+      "barrier": "gate"
+    },
+    "12449927490": {
+      "entrance": "main",
+      "level": "1",
+      "name": "Lối ra 4",
+      "name:en": "Exit 4",
+      "name:ko": "4번 출구"
+    },
+    "12449927500": {
+      "entrance": "main",
+      "level": "1",
+      "name": "Lối ra 1",
+      "name:en": "Exit 1",
+      "name:ko": "1번 출구",
+      "ref": "1"
+    },
+    "12449958208": {
+      "entrance": "main",
+      "level": "1",
+      "name": "Lối ra 3",
+      "name:en": "Exit 3",
+      "name:ko": "3번 출구",
+      "ref": "3"
+    },
+    "12449958215": {
+      "entrance": "main",
+      "level": "1",
+      "name": "Lối ra 2",
+      "name:en": "Exit 2",
+      "name:ko": "2번 출구",
+      "ref": "2"
+    },
+    "12492476525": {
+      "highway": "crossing"
+    },
+    "12549262744": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "12589868471": {
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "12589868474": {
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "12589868476": {
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "12606538036": {
+      "traffic_sign": "yes",
+      "traffic_sign:direction": "forward"
+    },
+    "12643547379": {
+      "access": "no",
+      "barrier": "yes"
+    },
+    "12643547380": {
+      "access": "no",
+      "barrier": "yes"
+    },
+    "12672907320": {
+      "button_operated": "yes",
+      "crossing": "traffic_signals",
+      "crossing:island": "yes",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "traffic_signals:countdown": "yes",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "12672907321": {
+      "button_operated": "yes",
+      "crossing": "traffic_signals",
+      "crossing:island": "yes",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "traffic_signals:countdown": "yes",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "12912069164": {
+      "highway": "crossing"
+    },
+    "12912069165": {
+      "highway": "crossing"
+    },
+    "12964138641": {
+      "highway": "crossing"
+    },
+    "12989006355": {
+      "highway": "crossing"
+    },
+    "12989006356": {
+      "barrier": "gate",
+      "locked": "no"
+    },
+    "13059085096": {
+      "highway": "crossing"
+    },
+    "13072013444": {
+      "highway": "crossing"
+    },
+    "13088553215": {
+      "highway": "crossing"
+    },
+    "13097858452": {
+      "noexit": "yes",
+      "source": "https://www.streetview.vn/?lat=21.027616813&lng=105.796484046&picId=a11d5b44-e931-42ae-96fc-98111458bd4a&yaw=118&pitch=3"
+    },
+    "13232666864": {
+      "highway": "crossing"
+    },
+    "13232666865": {
+      "highway": "crossing"
+    },
+    "13341839931": {
+      "noexit": "yes"
+    },
+    "13341839933": {
+      "noexit": "yes"
+    },
+    "13341839936": {
+      "noexit": "yes"
+    },
+    "13341839938": {
+      "noexit": "yes"
+    },
+    "13341839941": {
+      "noexit": "yes"
+    },
+    "13341839942": {
+      "noexit": "yes"
+    },
+    "13342379546": {
+      "source": "https://www.streetview.vn/?lat=21.026330813&lng=105.796530519&picId=895a7d4b-dea7-4290-a5b8-58d0e249559f&yaw=283&pitch=-7"
+    },
+    "13344729902": {
+      "noexit": "yes"
+    },
+    "13344729905": {
+      "noexit": "yes"
+    },
+    "13344729907": {
+      "noexit": "yes"
+    },
+    "13344729911": {
+      "noexit": "yes"
+    },
+    "13344729912": {
+      "barrier": "gate"
+    },
+    "13407505468": {
+      "barrier": "yes"
+    },
+    "13410812005": {
+      "noexit": "yes"
+    },
+    "13410812006": {
+      "noexit": "yes"
+    },
+    "13410812007": {
+      "barrier": "gate"
+    },
+    "13410812011": {
+      "noexit": "yes"
+    },
+    "13410812012": {
+      "barrier": "gate"
+    },
+    "13432103415": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "13523324950": {
+      "highway": "crossing"
+    },
+    "13523354365": {
+      "access": "yes",
+      "barrier": "bollard",
+      "motorcar": "no"
+    },
+    "13523354366": {
+      "barrier": "yes",
+      "motorcar": "no"
+    },
+    "13536119986": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "13638555596": {
+      "highway": "crossing"
+    },
+    "13710213461": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "13710213462": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "13784020044": {
+      "barrier": "gate"
+    },
+    "13784040301": {
+      "highway": "crossing"
+    },
+    "13784040309": {
+      "highway": "crossing"
+    },
+    "13784041633": {
+      "entrance": "yes"
+    },
+    "13785490102": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "13830160442": {
+      "noexit": "yes"
+    },
+    "13830160453": {
+      "noexit": "yes"
+    },
+    "13830160460": {
+      "noexit": "yes"
+    },
+    "13830160462": {
+      "noexit": "yes"
+    },
+    "13830160464": {
+      "noexit": "yes"
+    },
+    "13830160465": {
+      "noexit": "yes"
+    },
+    "13845369679": {
+      "amenity": "parking_entrance",
+      "parking": "underground"
+    },
+    "13845482616": {
+      "access": "customers",
+      "barrier": "gate"
+    },
+    "13845482617": {
+      "access": "customers",
+      "barrier": "gate"
+    },
+    "13848978338": {
+      "noexit": "yes"
+    },
+    "13848978343": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "13848978344": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "13848978347": {
+      "noexit": "yes"
+    },
+    "13848978348": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "13848978350": {
+      "noexit": "yes"
+    },
+    "13848978351": {
+      "highway": "crossing"
+    },
+    "13888717605": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "13888717608": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "13888717610": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "13926320381": {
+      "noexit": "yes"
+    },
+    "13926320382": {
+      "noexit": "yes"
+    },
+    "13959152196": {
+      "barrier": "yes",
+      "motor_vehicle": "no"
+    },
+    "13966977037": {
+      "noexit": "yes"
+    },
+    "13972360569": {
+      "barrier": "gate"
+    },
+    "13972390332": {
+      "noexit": "yes"
+    },
+    "14053859864": {
+      "noexit": "yes"
+    },
+    "14068686099": {
+      "access": "no",
+      "barrier": "yes"
+    },
+    "14162070840": {
+      "barrier": "yes"
+    },
+    "14162070841": {
+      "barrier": "yes"
+    },
+    "14208052588": {
+      "access": "permissive",
+      "barrier": "gate",
+      "name": "Cổng 1 - Cảng cạn ICD Mỹ Đình"
+    },
+    "14226267089": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "signal",
+      "traffic_signals:direction": "forward"
+    },
+    "14226267099": {
+      "highway": "traffic_signals",
+      "traffic_signals": "signal",
+      "traffic_signals:direction": "forward"
+    },
+    "14236722067": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14263782915": {
+      "highway": "crossing"
+    },
+    "14263782916": {
+      "access": "yes",
+      "barrier": "entrance"
+    },
+    "14263782917": {
+      "access": "no",
+      "barrier": "sliding_gate"
+    },
+    "14263782923": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "14264015326": {
+      "access": "permissive",
+      "barrier": "lift_gate",
+      "name": "Cổng 2 - Cảng cạn ICD Mỹ Đình"
+    },
+    "14264015328": {
+      "highway": "crossing"
+    },
+    "14264015331": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14272277478": {
+      "highway": "crossing"
+    },
+    "14275532589": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "14275532590": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "14275686816": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14275686817": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14275686818": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14276075903": {
+      "highway": "crossing"
+    },
+    "14276075922": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "14276149295": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "14276149296": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14276390405": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "14276404231": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "14276404232": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14276458444": {
+      "highway": "crossing"
+    },
+    "14278605011": {
+      "highway": "crossing"
+    },
+    "14278605014": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14278605015": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14278690116": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14279248206": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14279248219": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14279431602": {
+      "highway": "crossing"
+    },
+    "14279431611": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14279431612": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14279593552": {
+      "highway": "crossing"
+    },
+    "14279668298": {
+      "highway": "crossing"
+    },
+    "14279701089": {
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "14279701098": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "14279819434": {
+      "highway": "crossing"
+    },
+    "14279819446": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14279830524": {
+      "highway": "crossing"
+    },
+    "14279891476": {
+      "highway": "crossing"
+    },
+    "14282139965": {
+      "highway": "crossing"
+    },
+    "14282200942": {
+      "highway": "crossing"
+    },
+    "14282200947": {
+      "highway": "crossing"
+    },
+    "14282200950": {
+      "highway": "crossing"
+    },
+    "14282200953": {
+      "highway": "crossing"
+    },
+    "14282200956": {
+      "highway": "crossing"
+    },
+    "14282200964": {
+      "highway": "crossing"
+    },
+    "14282200967": {
+      "highway": "crossing"
+    },
+    "14282200971": {
+      "highway": "crossing"
+    },
+    "14282200980": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "14282201856": {
+      "access": "yes",
+      "barrier": "gate"
+    },
+    "14282220582": {
+      "highway": "crossing"
+    },
+    "14282228721": {
+      "highway": "crossing"
+    },
+    "14282228736": {
+      "highway": "crossing"
+    },
+    "14282228739": {
+      "highway": "crossing"
+    },
+    "14282228742": {
+      "highway": "crossing"
+    },
+    "14282228758": {
+      "highway": "crossing"
+    },
+    "14282228763": {
+      "highway": "crossing"
+    },
+    "14282839398": {
+      "highway": "crossing"
+    },
+    "14282856501": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14282856503": {
+      "highway": "crossing"
+    },
+    "14282856509": {
+      "highway": "crossing"
+    },
+    "14282856512": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "14282856513": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "14282856534": {
+      "highway": "crossing"
+    },
+    "14285556877": {
+      "highway": "traffic_signals",
+      "traffic_signals": "signal",
+      "traffic_signals:direction": "forward"
+    },
+    "14286229520": {
+      "highway": "crossing"
+    },
+    "14286229522": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14288961417": {
+      "access": "private",
+      "barrier": "lift_gate"
+    },
+    "14288961419": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "14314429340": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14314524432": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "14314620745": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "14314681951": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "14324554910": {
+      "highway": "crossing"
+    },
+    "14332907217": {
+      "highway": "crossing"
+    },
+    "14398541318": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "14398799216": {
+      "highway": "crossing"
+    },
+    "14398799235": {
+      "highway": "crossing"
+    },
+    "14399816816": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "14399836321": {
+      "highway": "crossing"
+    },
+    "14399836322": {
+      "highway": "traffic_signals",
+      "traffic_signals": "signal",
+      "traffic_signals:direction": "backward"
+    },
+    "14399836323": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14400344687": {
+      "noexit": "yes"
+    },
+    "14406202136": {
+      "access": "permissive",
+      "barrier": "lift_gate"
+    },
+    "14406202137": {
+      "access": "permissive",
+      "barrier": "lift_gate"
+    },
+    "14427030122": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14427030124": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14427030125": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "14454555833": {
+      "access": "private",
+      "barrier": "gate",
+      "name": "Cổng 2"
+    },
+    "14454555834": {
+      "access": "private",
+      "barrier": "gate",
+      "name": "Cổng 1"
+    },
+    "14454555835": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14462599709": {
+      "noexit": "yes"
+    },
+    "14462599711": {
+      "barrier": "gate"
+    },
+    "14462599714": {
+      "noexit": "yes"
+    },
+    "14462599716": {
+      "noexit": "yes"
+    },
+    "14462599721": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14462599722": {
+      "access": "private",
+      "barrier": "gate"
+    },
+    "14512052075": {
+      "noexit": "yes"
+    },
+    "14525680182": {
+      "amenity": "parking_entrance"
+    },
+    "14525680186": {
+      "amenity": "parking_entrance"
+    },
+    "1613087785": {
+      "source": "https://www.streetview.vn/?lat=21.024602666&lng=105.797311366&picId=a00b8bd1-7e47-485a-9857-92cb82e2f4a6&yaw=195&pitch=0"
+    },
+    "1613087821": {
+      "source": "https://www.streetview.vn/?lat=21.026359355&lng=105.797809173&picId=7590e964-7731-4d5c-b8f3-dc2ec7b62e6b&yaw=304&pitch=0"
+    },
+    "1691398065": {
+      "source": "https://www.streetview.vn/?lat=21.029595147&lng=105.791891985&picId=53bf107f-fe2b-46e0-8c47-c717876335e9&yaw=356&pitch=0"
+    },
+    "1691398078": {
+      "source": "https://www.streetview.vn/?lat=21.029215638&lng=105.793127513&picId=f7146de3-26b0-4f2a-a573-0ddeb9b4d30a&yaw=356&pitch=0"
+    },
+    "1691398085": {
+      "source": "https://www.streetview.vn/?lat=21.028663&lng=105.794714955&picId=4bcbf2b7-50e6-48a3-b917-0d7d61c339c7&yaw=356&pitch=0"
+    },
+    "1691398086": {
+      "source": "https://www.streetview.vn/?lat=21.029837717&lng=105.791096476&picId=d838f1fc-186c-4415-8f4b-c0b584a5cf6d&yaw=356&pitch=0"
+    },
+    "1691398110": {
+      "noexit": "yes"
+    },
+    "1691398123": {
+      "source": "https://www.streetview.vn/?lat=21.030957239&lng=105.783973945&picId=99042a17-d45f-482d-ba86-8a2a6827f4c1&yaw=21&pitch=-16"
+    },
+    "1691398126": {
+      "source": "https://www.streetview.vn/?lat=21.028941301&lng=105.793957209&picId=98b0803d-ca98-419f-8fbc-24a3a506b957&yaw=356&pitch=0"
+    },
+    "1691398154": {
+      "source": "https://www.streetview.vn/?lat=21.030046819&lng=105.789616201&picId=bbd2a72a-7575-4661-ad74-661ecb7cfce0&yaw=356&pitch=0"
+    },
+    "1696156961": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "1696156980": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no"
+    },
+    "1696157003": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals:direction": "backward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "1707941858": {
+      "source": "https://www.streetview.vn/?lat=21.030697109&lng=105.785113207&picId=c6906950-a183-41a3-b150-83d229d66fdc&yaw=356&pitch=0"
+    },
+    "1748294239": {
+      "source": "https://www.streetview.vn/?lat=21.028582773&lng=105.799530125&picId=b45401a8-4e60-4305-905a-56575f344421&yaw=349&pitch=-43"
+    },
+    "1878956437": {
+      "source": "https://www.streetview.vn/?lat=21.02094516&lng=105.78752044&picId=3058b348-e8ab-4868-a883-7c21c6595946&yaw=335&pitch=7"
+    },
+    "1919866822": {
+      "entrance": "main"
+    },
+    "2185731879": {
+      "source": "https://www.streetview.vn/?lat=21.029825838&lng=105.791301657&picId=296ea76e-5428-4c88-9eda-ec3bc5a8a39f&yaw=356&pitch=0"
+    },
+    "2302146479": {
+      "maxspeed": "60"
+    },
+    "2302149449": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "2302149451": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "2302158598": {
+      "highway": "turning_circle"
+    },
+    "2302158601": {
+      "source": "OpenMap Data Collector's; https://streetview.vn/?lat=21.03676721&lng=105.78167888&picId=7ba50455-ed8a-4171-8b1b-c690e89f553e&yaw=261&pitch=0"
+    },
+    "2302158617": {
+      "addr:city": "Hà Nội",
+      "addr:district": "Quận Cầu Giấy",
+      "addr:housenumber": "136",
+      "addr:province": "Hà Nội",
+      "addr:street": "Đường Xuân Thủy",
+      "addr:subdistrict": "Phường Dịch Vọng Hậu",
+      "entrance": "main"
+    },
+    "2302158639": {
+      "entrance": "main"
+    },
+    "2302158752": {
+      "source": "OpenMap Data Collector's; https://streetview.vn/?lat=21.03668523&lng=105.78164943&picId=8163a775-e98d-46b2-a4f6-9c0f16f89df7&yaw=104&pitch=-27"
+    },
+    "3075526393": {
+      "highway": "crossing"
+    },
+    "311718514": {
+      "highway": "traffic_signals",
+      "traffic_signals": "signal",
+      "traffic_signals:direction": "both"
+    },
+    "317129293": {
+      "junction": "yes"
+    },
+    "3571201298": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals:direction": "backward"
+    },
+    "4048412950": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "maxspeed": "60",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "4064826360": {
+      "source": "https://www.streetview.vn/?lat=21.031156528&lng=105.782448762&picId=557a2186-07a6-41e4-bffe-1eb678adfac3&yaw=180&pitch=-2"
+    },
+    "4064826363": {
+      "source": "https://www.streetview.vn/?lat=21.030957239&lng=105.783973945&picId=99042a17-d45f-482d-ba86-8a2a6827f4c1&yaw=21&pitch=-16"
+    },
+    "4072998516": {
+      "source": "https://www.streetview.vn/?lat=21.028016993&lng=105.795726775&picId=f74e8388-7dc9-40c3-a5b7-0306fbc8716d&yaw=27&pitch=-11"
+    },
+    "4074799407": {
+      "highway": "stop"
+    },
+    "442993524": {
+      "source": "https://www.streetview.vn/?lat=21.027272741&lng=105.796980172&picId=a0e29654-62e2-49fd-bc21-8ef35d9718e9&yaw=285&pitch=-11"
+    },
+    "442993525": {
+      "source": "https://www.streetview.vn/?lat=21.026330813&lng=105.796530519&picId=895a7d4b-dea7-4290-a5b8-58d0e249559f&yaw=283&pitch=-7"
+    },
+    "442993527": {
+      "source": "https://www.streetview.vn/?lat=21.025529389&lng=105.796021101&picId=e81d31cf-477e-42b9-8898-4dc002c408da&yaw=283&pitch=-7"
+    },
+    "442993528": {
+      "source": "https://www.streetview.vn/?lat=21.024911281&lng=105.795284782&picId=91c14dfd-822a-4975-844f-1dc564bae704&yaw=283&pitch=-7"
+    },
+    "442993529": {
+      "source": "https://www.streetview.vn/?lat=21.024794843&lng=105.795046545&picId=6973a6b3-758d-4440-a98f-e3bed715b077&yaw=283&pitch=-7"
+    },
+    "442993530": {
+      "source": "https://www.streetview.vn/?lat=21.024686327&lng=105.79474126&picId=152c823c-15c5-4af3-b0f6-c956906fc4f0&yaw=283&pitch=-7"
+    },
+    "442993534": {
+      "source": "https://www.streetview.vn/?lat=21.024327754&lng=105.793649021&picId=4f9965d4-378d-4ee6-baac-f62baca312ce&yaw=283&pitch=-7"
+    },
+    "443148436": {
+      "source": "https://www.streetview.vn/?lat=21.027145718&lng=105.797385669&picId=dac1f141-a743-4079-a66c-7265580f7bb1&yaw=118&pitch=3"
+    },
+    "4751723695": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "4877044533": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "5485795639": {
+      "noexit": "yes"
+    },
+    "5703641511": {
+      "noexit": "yes"
+    },
+    "5703645224": {
+      "access": "no",
+      "barrier": "gate"
+    },
+    "5703645229": {
+      "noexit": "yes"
+    },
+    "5703645230": {
+      "noexit": "yes"
+    },
+    "5703645231": {
+      "noexit": "yes"
+    },
+    "5707037504": {
+      "amenity": "parking_entrance",
+      "parking": "multi-storey"
+    },
+    "5710318135": {
+      "maxspeed": "60"
+    },
+    "5710653486": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "5716571830": {
+      "noexit": "yes"
+    },
+    "5716571834": {
+      "source": "https://www.streetview.vn/?lat=21.025968541&lng=105.796320336&picId=98f67721-97c1-4427-b6ea-cc08e516fa46&yaw=283&pitch=-7"
+    },
+    "5716571835": {
+      "source": "https://www.streetview.vn/?lat=21.02487982&lng=105.797387845&picId=3c307503-3c47-484a-a620-dc7e4d633d8e&yaw=195&pitch=0"
+    },
+    "5716671983": {
+      "entrance": "yes"
+    },
+    "5716813579": {
+      "highway": "crossing"
+    },
+    "5716965684": {
+      "barrier": "gate"
+    },
+    "5718885698": {
+      "noexit": "yes"
+    },
+    "5718908079": {
+      "noexit": "yes"
+    },
+    "5719258311": {
+      "source": "https://www.streetview.vn/?lat=21.030603825&lng=105.785859924&picId=eeb722b9-24f1-47a2-9b12-bc9bade68ca8&yaw=356&pitch=0;https://www.streetview.vn/?lat=21.030486572&lng=105.786884029&picId=2444a238-2617-44c3-9fd7-53bdd31c7f3f&yaw=356&pitch=0"
+    },
+    "5719258315": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "5719258319": {
+      "source": "https://www.streetview.vn/?lat=21.030076065&lng=105.789360555&picId=96a30f6b-912f-467f-8324-e88529520fc0&yaw=356&pitch=0"
+    },
+    "5719259322": {
+      "source": "https://www.streetview.vn/?lat=21.030247266&lng=105.788239094&picId=1821857a-63d1-43d1-a451-9b85392e0b81&yaw=356&pitch=0"
+    },
+    "5719259323": {
+      "source": "https://www.streetview.vn/?lat=21.030365873&lng=105.788117009&picId=8a29ad81-8503-4341-bc36-ccf38caa1a94&yaw=356&pitch=0"
+    },
+    "5719259328": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "5719519977": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no"
+    },
+    "6443034310": {
+      "source": "https://www.streetview.vn/?lat=21.030294827&lng=105.800982459&picId=546c9111-c415-44b1-b219-c432d9dcd7ee&yaw=349&pitch=-43"
+    },
+    "6606797243": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6606862441": {
+      "crossing": "traffic_signals",
+      "highway": "crossing",
+      "traffic_signals:sound": "no"
+    },
+    "6606862442": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "6606946223": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "6610490485": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620474986": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620474989": {
+      "barrier": "sliding_gate"
+    },
+    "6620503407": {
+      "barrier": "sliding_gate"
+    },
+    "6620503408": {
+      "noexit": "yes"
+    },
+    "6620503410": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6620503411": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620503412": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6620589974": {
+      "barrier": "gate"
+    },
+    "6620589977": {
+      "barrier": "gate"
+    },
+    "6620589981": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620589982": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620685127": {
+      "access": "permissive",
+      "barrier": "lift_gate"
+    },
+    "6620685128": {
+      "access": "permissive",
+      "barrier": "lift_gate"
+    },
+    "6620685131": {
+      "access": "permissive",
+      "barrier": "gate"
+    },
+    "6620725509": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620725510": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620861692": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6620861693": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "6624890274": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6624890275": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6624890276": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6624890277": {
+      "crossing": "uncontrolled",
+      "highway": "crossing"
+    },
+    "6624890278": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6624890279": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6624890281": {
+      "maxspeed": "60"
+    },
+    "6624890282": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6624890283": {
+      "access": "private",
+      "barrier": "lift_gate",
+      "lift_gate:type": "double"
+    },
+    "6624890284": {
+      "access": "private",
+      "barrier": "lift_gate",
+      "lift_gate:type": "double"
+    },
+    "6624973471": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6624973472": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6624973475": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no"
+    },
+    "6624973476": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "6624973481": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no"
+    },
+    "6624973482": {
+      "crossing": "traffic_signals",
+      "highway": "crossing",
+      "traffic_signals:sound": "no"
+    },
+    "6624973483": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625014976": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625014977": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625028333": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6625028334": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6625028336": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6625028337": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6625029785": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625029786": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625029787": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625029788": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625029789": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625029790": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6625048122": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "6625048123": {
+      "highway": "crossing"
+    },
+    "6625048125": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "6625048126": {
+      "highway": "crossing"
+    },
+    "6625048128": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no"
+    },
+    "6625048129": {
+      "highway": "crossing"
+    },
+    "6625048131": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no"
+    },
+    "6625048132": {
+      "crossing:markings": "no",
+      "crossing:signals": "no",
+      "highway": "crossing"
+    },
+    "6625048134": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6627847278": {
+      "crossing": "traffic_signals",
+      "highway": "crossing",
+      "traffic_signals:sound": "no"
+    },
+    "6627847279": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "6627847282": {
+      "crossing": "traffic_signals",
+      "highway": "crossing"
+    },
+    "6627847283": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "6627847284": {
+      "crossing": "traffic_signals",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "6628403279": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6629490555": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6629490557": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6629490558": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6629490565": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6629490566": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "6629490567": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6629490568": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6629490569": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6629490570": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "6631818421": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6631818422": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6631818423": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6631818424": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "6631864808": {
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "backward"
+    },
+    "6638366121": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing",
+      "traffic_signals:sound": "no"
+    },
+    "6638366122": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6638366123": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward"
+    },
+    "6638402716": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "6672519667": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6672519668": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6672692458": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6672692461": {
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "backward"
+    },
+    "6672692462": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6672692463": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6672724156": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6672724160": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "zebra",
+      "highway": "crossing"
+    },
+    "6672748590": {
+      "highway": "crossing"
+    },
+    "6868612776": {
+      "noexit": "yes"
+    },
+    "7246861062": {
+      "button_operated": "no",
+      "crossing": "traffic_signals",
+      "crossing:markings": "zebra",
+      "highway": "traffic_signals",
+      "traffic_signals": "traffic_lights",
+      "traffic_signals:direction": "forward",
+      "traffic_signals:sound": "no",
+      "traffic_signals:vibration": "no"
+    },
+    "7483592559": {
+      "noexit": "yes"
+    },
+    "7483620009": {
+      "noexit": "yes"
+    },
+    "7483620017": {
+      "noexit": "yes"
+    },
+    "7483620051": {
+      "source": "https://www.streetview.vn/?lat=21.02818949&lng=105.799206389&picId=1191b624-8a42-4d70-8a7a-aef840a8f946&yaw=91&pitch=-18"
+    },
+    "7483620054": {
+      "source": "https://www.streetview.vn/?lat=21.028305948&lng=105.799269417&picId=02ef72db-2636-4581-910f-8f966262d2ac&yaw=347&pitch=-9"
+    },
+    "7483620066": {
+      "source": "https://www.streetview.vn/?lat=21.028128592&lng=105.79556843&picId=1d1f03a2-7d6a-44e8-9e4e-3226f85751a2&yaw=27&pitch=-11"
+    },
+    "7483620073": {
+      "source": "https://www.streetview.vn/?lat=21.026035948&lng=105.797703769&picId=9b163609-7451-4ee6-b498-7e3642abc4b3&yaw=321&pitch=6"
+    },
+    "7483620087": {
+      "source": "https://www.streetview.vn/?lat=21.025904589&lng=105.797592085&picId=ce400523-a840-423c-9596-e597e9d9f1a0&yaw=321&pitch=6"
+    },
+    "7483620091": {
+      "source": "https://www.streetview.vn/?lat=21.025747681&lng=105.797626618&picId=9d4146eb-3ae0-4f08-b38b-a8c2e8f1e735&yaw=206&pitch=-6"
+    },
+    "7483620094": {
+      "source": "https://www.streetview.vn/?lat=21.025463333&lng=105.797480786&picId=3a99426a-a666-4da9-b6f0-1663ab104c40&yaw=195&pitch=0"
+    },
+    "7483620095": {
+      "noexit": "yes"
+    },
+    "7483620106": {
+      "source": "https://www.streetview.vn/?lat=21.027518273&lng=105.796662055&picId=c42d9eca-953a-450c-8416-fe3ee0266bfd&yaw=118&pitch=3"
+    },
+    "7483620109": {
+      "source": "https://www.streetview.vn/?lat=21.027841337&lng=105.796116865&picId=928e9f49-5dbf-4c32-80e0-b6c53aa04055&yaw=118&pitch=3"
+    },
+    "7483620111": {
+      "source": "https://www.streetview.vn/?lat=21.027878776&lng=105.796047542&picId=e3020e9e-a613-454f-8dad-5dab6c9ee674&yaw=118&pitch=3"
+    },
+    "7483620114": {
+      "source": "https://www.streetview.vn/?lat=21.027981455&lng=105.795855289&picId=012bc6bc-7147-4760-a227-f82bb9008657&yaw=27&pitch=-11"
+    },
+    "7483620120": {
+      "source": "https://www.streetview.vn/?lat=21.026594054&lng=105.796687784&picId=beebe063-c028-4300-96ab-46662a1ba11c&yaw=283&pitch=-7"
+    },
+    "7483620173": {
+      "source": "https://www.streetview.vn/?lat=21.025281182&lng=105.797347989&picId=c21c36ea-edb2-478f-a8bb-d69b0a1bc0fb&yaw=195&pitch=0"
+    },
+    "7483620187": {
+      "source": "https://www.streetview.vn/?lat=21.024886231&lng=105.795236725&picId=e0ad3fd4-9a44-4fa3-977b-df8817a20fe9&yaw=283&pitch=-7"
+    },
+    "7483620191": {
+      "source": "https://www.streetview.vn/?lat=21.024652546&lng=105.794459765&picId=949aa32c-d03b-4df2-8bad-3dd479a2525b&yaw=283&pitch=-7"
+    },
+    "7483620193": {
+      "source": "https://www.streetview.vn/?lat=21.024620464&lng=105.794157662&picId=f579f3b8-b968-4e40-b1d2-49672feee851&yaw=283&pitch=-7"
+    },
+    "7483620209": {
+      "source": "https://www.streetview.vn/?lat=21.025062477&lng=105.795512139&picId=a4d01e68-eb03-4724-a3ff-e19d4a54fbb3&yaw=283&pitch=-7"
+    },
+    "7483620215": {
+      "source": "https://www.streetview.vn/?lat=21.025322379&lng=105.795842856&picId=c9ab03d7-5910-4929-b9b4-f6a3f8e3c391&yaw=283&pitch=-7"
+    },
+    "7484296214": {
+      "noexit": "yes"
+    },
+    "7484296220": {
+      "noexit": "yes"
+    },
+    "8129888983": {
+      "highway": "motorway_junction",
+      "note": "Nút giao hiện đang ký tự bằng chữ, không phải số",
+      "ref": "Mai Dịch"
+    },
+    "8446468039": {
+      "crossing": "marked",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "8834840931": {
+      "noexit": "yes"
+    },
+    "9301717061": {
+      "crossing": "unmarked",
+      "crossing:markings": "no",
+      "highway": "crossing"
+    },
+    "9308526549": {
+      "noexit": "yes"
+    },
+    "9383070817": {
+      "crossing": "uncontrolled",
+      "crossing:markings": "yes",
+      "highway": "crossing"
+    },
+    "9577517036": {
+      "noexit": "yes"
+    },
+    "9897867304": {
+      "access": "no",
+      "barrier": "gate"
+    }
+  },
+  "metadata": {
+    "osm_base": "2026-12-28T05:56:58Z",
+    "source_sha256": "b67af77e3008e88ca79f2ac0eb4498da42890eb103b6ddf75610ed1f25410188",
+    "counts": {
+      "nodes": 16803,
+      "ways": 4580,
+      "relations": 123
+    },
+    "ward_area_km2": 3.931252,
+    "buffer_area_km2": 3.931252,
+    "buffer_m": 0.0,
+    "query_bbox_wsen": null,
+    "excluded_ways": {
+      "outside_buffer": 1507,
+      "nonlinear_or_area": 27
+    },
+    "missing_node_ways": [],
+    "relation_id": "19335053",
+    "restriction_count_raw": 64,
+    "scope": "ward",
+    "selected_ways": 2838,
+    "ward_length_km": 178.04351,
+    "scope_length_km": 178.04351,
+    "whole_length_km": 184.96633,
+    "turn_restriction_relations": 42,
+    "raw_way_ids": [
+      "1007504618",
+      "1008862741",
+      "1008862744",
+      "1008862745",
+      "1008862746",
+      "1008862747",
+      "1008862748",
+      "1016029704",
+      "1017278301",
+      "1020811161",
+      "1020874830",
+      "1020874831",
+      "1032606889",
+      "1040176764",
+      "1040431958",
+      "106029720",
+      "106042137",
+      "106049738",
+      "106049739",
+      "1079066841",
+      "1079066842",
+      "1079066845",
+      "1092376517",
+      "1098003248",
+      "1107384911",
+      "1110149612",
+      "1110149613",
+      "1115516738",
+      "1115516740",
+      "1115710778",
+      "1115710780",
+      "1115710781",
+      "1115710783",
+      "1115710784",
+      "1115710785",
+      "1115710786",
+      "1115892963",
+      "1115892964",
+      "1115892965",
+      "1115892966",
+      "1115892967",
+      "1115892968",
+      "1115892969",
+      "1115892971",
+      "1115892972",
+      "1115892973",
+      "1115892974",
+      "1115943237",
+      "1115943238",
+      "1115943241",
+      "1115943242",
+      "1115943243",
+      "1115943244",
+      "1117090285",
+      "1117090286",
+      "1117090287",
+      "1117090288",
+      "1117090289",
+      "1117139628",
+      "1117139633",
+      "1117139634",
+      "1117139635",
+      "1117139636",
+      "1117425138",
+      "1117425139",
+      "1117521891",
+      "1117521892",
+      "1117525527",
+      "1117840843",
+      "1117842250",
+      "1118030749",
+      "1118030750",
+      "1118030751",
+      "1118030752",
+      "1118030753",
+      "1118030754",
+      "1118030755",
+      "1118030756",
+      "1118030757",
+      "1118030758",
+      "1118030759",
+      "1118030760",
+      "1118030761",
+      "1118030762",
+      "1118030763",
+      "1118030764",
+      "1118030765",
+      "1118083745",
+      "1118083746",
+      "1118083747",
+      "1118083748",
+      "1118083749",
+      "1118083750",
+      "1118083752",
+      "1118083753",
+      "1118083754",
+      "1118083755",
+      "1118083756",
+      "1118083757",
+      "1118083759",
+      "1118083760",
+      "1118083761",
+      "1118083762",
+      "1118083763",
+      "1118083764",
+      "1118083765",
+      "1118083766",
+      "1118083767",
+      "1118083768",
+      "1118083769",
+      "1118083770",
+      "1118105859",
+      "1118105860",
+      "1118105861",
+      "1118105862",
+      "1118105863",
+      "1118105864",
+      "1118105865",
+      "1118105866",
+      "1118105867",
+      "1118105868",
+      "1118105870",
+      "1118105871",
+      "1118105872",
+      "1118105873",
+      "1118105874",
+      "1118105875",
+      "1118105876",
+      "1118105877",
+      "1118105878",
+      "1118105879",
+      "1118105880",
+      "1118105881",
+      "1118496005",
+      "1118639911",
+      "1118639912",
+      "1118639913",
+      "1118639914",
+      "1118639917",
+      "1118639918",
+      "1118639920",
+      "1118639921",
+      "1118639922",
+      "1118639923",
+      "1118639924",
+      "1118639925",
+      "1118639926",
+      "1118639927",
+      "1118639928",
+      "1118639929",
+      "1118639930",
+      "1118639931",
+      "1118639933",
+      "1118639934",
+      "1118639936",
+      "1118639937",
+      "1118639938",
+      "1118639939",
+      "1118639941",
+      "1118639942",
+      "1118639943",
+      "1118871364",
+      "1118871365",
+      "1118871366",
+      "1118871367",
+      "1118871369",
+      "1118871370",
+      "1118871373",
+      "1118871374",
+      "1118871377",
+      "1118871378",
+      "1118871379",
+      "1118871380",
+      "1118871381",
+      "1118871382",
+      "1118871383",
+      "1118871384",
+      "1118871385",
+      "1118871386",
+      "1118871387",
+      "1118871388",
+      "1118871389",
+      "1118871390",
+      "1118871391",
+      "1118871392",
+      "1118871396",
+      "1118906836",
+      "1118906837",
+      "1118906838",
+      "1118906839",
+      "1118906840",
+      "1118906841",
+      "1118906842",
+      "1118906843",
+      "1118906844",
+      "1118906845",
+      "1118906846",
+      "1118906847",
+      "1118906848",
+      "1118906849",
+      "1118906850",
+      "1118906851",
+      "1118906852",
+      "1118906853",
+      "1118906854",
+      "1118906855",
+      "1118906856",
+      "1118906857",
+      "1118906858",
+      "1118906859",
+      "1118906860",
+      "1118906861",
+      "1118906862",
+      "1118906863",
+      "1118906864",
+      "1118906865",
+      "1118906866",
+      "1118906867",
+      "1118906868",
+      "1118906869",
+      "1118906870",
+      "1118906871",
+      "1118906872",
+      "1118906873",
+      "1118906876",
+      "1118906877",
+      "1118906878",
+      "1118922971",
+      "1118922976",
+      "1118924138",
+      "1119279637",
+      "1119279638",
+      "1119279639",
+      "1119279641",
+      "1119279642",
+      "1119291006",
+      "1119291007",
+      "1119291008",
+      "1119291009",
+      "1119291010",
+      "1119291011",
+      "1119291013",
+      "1119291014",
+      "1119291016",
+      "1119291017",
+      "1119291018",
+      "1120542536",
+      "1120542537",
+      "1120557989",
+      "1120557990",
+      "1120557991",
+      "1120557992",
+      "1121868212",
+      "1121868215",
+      "1121868216",
+      "1121868217",
+      "1121868218",
+      "1121868219",
+      "1121868220",
+      "1121868221",
+      "1121868222",
+      "1121868223",
+      "1121868224",
+      "1121868225",
+      "1121868226",
+      "1121868227",
+      "1121868229",
+      "1121868230",
+      "1121868231",
+      "1121868232",
+      "1121868233",
+      "1121868234",
+      "1121868235",
+      "1121868236",
+      "1121868237",
+      "1121868238",
+      "1121989311",
+      "1121989312",
+      "1121989313",
+      "1121989314",
+      "1121989315",
+      "1121989316",
+      "1121989317",
+      "1121989319",
+      "1121989320",
+      "1121989325",
+      "1121989326",
+      "1121989327",
+      "1121989328",
+      "1121989329",
+      "1121989330",
+      "1121989331",
+      "1121989332",
+      "1121989333",
+      "1121989334",
+      "1121989335",
+      "1121989336",
+      "1121989337",
+      "1121989338",
+      "1121989339",
+      "1121989340",
+      "1121989341",
+      "1122824080",
+      "1122842813",
+      "1122842815",
+      "1122842816",
+      "1122847477",
+      "1122850405",
+      "1123088641",
+      "1123088642",
+      "1123088643",
+      "1123088644",
+      "1123088645",
+      "1123088646",
+      "1123088647",
+      "1123088648",
+      "1123088649",
+      "1123088650",
+      "1123088651",
+      "1123088652",
+      "1123088654",
+      "1123088655",
+      "1123088657",
+      "1123093690",
+      "1123093691",
+      "1123093701",
+      "1123093702",
+      "1123277045",
+      "1123277046",
+      "1123282984",
+      "1123342074",
+      "1123526889",
+      "1123527672",
+      "1124148037",
+      "1124148038",
+      "1124148039",
+      "1124148040",
+      "1124148041",
+      "1124148044",
+      "1124148046",
+      "1124148047",
+      "1124148048",
+      "1126644414",
+      "1126644415",
+      "1126644418",
+      "1126644419",
+      "1126644420",
+      "1126644421",
+      "1126644422",
+      "1126644427",
+      "1126669552",
+      "1126669553",
+      "1126669554",
+      "1126669555",
+      "1126669556",
+      "1126863573",
+      "1126863574",
+      "1126863600",
+      "1126863601",
+      "1126863602",
+      "1126863604",
+      "1126863605",
+      "1126863606",
+      "1126863607",
+      "1126863608",
+      "1126863609",
+      "1126891919",
+      "1126891920",
+      "1126891921",
+      "1126891922",
+      "1126891923",
+      "1126891924",
+      "1126891925",
+      "1126891926",
+      "1126891927",
+      "1126891928",
+      "1126891929",
+      "1126891930",
+      "1126891931",
+      "1126891932",
+      "1126891934",
+      "1126891935",
+      "1126891936",
+      "1126891937",
+      "1126891939",
+      "1126891940",
+      "1126891941",
+      "1126891942",
+      "1126891943",
+      "1126891944",
+      "1126891945",
+      "1127958651",
+      "1130717667",
+      "1130717668",
+      "1131071468",
+      "1131071469",
+      "1131072476",
+      "1131075656",
+      "1131469489",
+      "1131469490",
+      "1131469491",
+      "1131469492",
+      "1131469493",
+      "1131469494",
+      "1131471291",
+      "1131471292",
+      "1131471719",
+      "1131471965",
+      "1148378821",
+      "1150113207",
+      "1150113208",
+      "1161959704",
+      "1163315863",
+      "1164063282",
+      "1164063283",
+      "1164063284",
+      "1164063286",
+      "1164063288",
+      "1164107358",
+      "1164107361",
+      "1164107362",
+      "116432097",
+      "116432101",
+      "116432102",
+      "1174924127",
+      "1176166788",
+      "1176166790",
+      "1178012522",
+      "1178012524",
+      "1178012526",
+      "1180639391",
+      "1185553298",
+      "1185553299",
+      "1185553300",
+      "1185553303",
+      "1185924373",
+      "1185924374",
+      "1185924375",
+      "1185924376",
+      "1185924377",
+      "1185924378",
+      "1185924381",
+      "1185924382",
+      "1185924386",
+      "1185924387",
+      "1185924388",
+      "1185924389",
+      "1185924390",
+      "1185924391",
+      "1185924392",
+      "1185931468",
+      "1185931469",
+      "1185931470",
+      "1185931471",
+      "1185931472",
+      "1185931473",
+      "1185931478",
+      "1185931479",
+      "1185931480",
+      "1185931481",
+      "1185931482",
+      "1185931483",
+      "1185931484",
+      "1185931485",
+      "1185931486",
+      "1185931487",
+      "1185931489",
+      "1185931491",
+      "1185931492",
+      "1185931493",
+      "1185931494",
+      "1185931495",
+      "1185931496",
+      "1185934755",
+      "1185934765",
+      "1185935132",
+      "1185938057",
+      "1187539398",
+      "1187539399",
+      "1190957401",
+      "1190957402",
+      "1194822397",
+      "1194822398",
+      "1194822399",
+      "1194822400",
+      "1194822401",
+      "1194822403",
+      "1194822404",
+      "1194822405",
+      "1194822406",
+      "1194822407",
+      "1194822408",
+      "1194822409",
+      "1194822410",
+      "1194822411",
+      "1194822412",
+      "1194822413",
+      "1194822414",
+      "1194822415",
+      "1194822417",
+      "1194925752",
+      "1196688059",
+      "1196775650",
+      "1196988280",
+      "1196988281",
+      "1196988282",
+      "1199489832",
+      "1204961058",
+      "1204961061",
+      "1204961062",
+      "1204961063",
+      "1204961064",
+      "1204961065",
+      "1204961066",
+      "1204961067",
+      "1204961068",
+      "1204961069",
+      "1204961070",
+      "1204961071",
+      "1204961072",
+      "1205146902",
+      "1205147387",
+      "1205147833",
+      "1205148104",
+      "1205148105",
+      "1208744164",
+      "1208957763",
+      "1208967162",
+      "1208967163",
+      "1208967164",
+      "1209957277",
+      "1209957278",
+      "1209957279",
+      "1209957280",
+      "1209957281",
+      "1209957282",
+      "1209957283",
+      "1209957284",
+      "1209957285",
+      "1209957299",
+      "1209957300",
+      "1209957301",
+      "1209957302",
+      "1210672711",
+      "1210672712",
+      "1212445846",
+      "1212445847",
+      "1213007839",
+      "1213514592",
+      "1213759516",
+      "1213763398",
+      "1213765415",
+      "1213765417",
+      "1215216691",
+      "1215216692",
+      "1215216693",
+      "1217693998",
+      "1217693999",
+      "1217694000",
+      "1217694001",
+      "1217694002",
+      "1217694004",
+      "1217694005",
+      "1217694008",
+      "1217694017",
+      "1217694018",
+      "1217694019",
+      "1217694020",
+      "1217694021",
+      "1217694022",
+      "1217694023",
+      "1217694024",
+      "1217694025",
+      "1217694026",
+      "1217694027",
+      "1217694028",
+      "1217694033",
+      "1217694034",
+      "1224030121",
+      "1224034951",
+      "1226379263",
+      "1226381524",
+      "1226381525",
+      "1226382104",
+      "1226382105",
+      "1227067676",
+      "1227067677",
+      "1227067678",
+      "1227067679",
+      "1229058068",
+      "1229058069",
+      "1230516976",
+      "1230529098",
+      "1231065275",
+      "1237194361",
+      "1237997922",
+      "1238741233",
+      "1238741234",
+      "1239581821",
+      "1239581822",
+      "1239816472",
+      "1239818143",
+      "1239820875",
+      "1239829061",
+      "1239831761",
+      "1240182989",
+      "1240182990",
+      "1240344625",
+      "1240344626",
+      "1240355964",
+      "1240365575",
+      "1240365576",
+      "1240365577",
+      "1240683345",
+      "1240683346",
+      "1240683351",
+      "1241122650",
+      "1241275766",
+      "1241605198",
+      "1241605219",
+      "1242690101",
+      "1242691197",
+      "1242691198",
+      "1242691199",
+      "1242730946",
+      "1243128255",
+      "1243476212",
+      "1243935361",
+      "1245445652",
+      "1246777484",
+      "1246777485",
+      "1246777486",
+      "1246777487",
+      "1246782641",
+      "1246782642",
+      "1246782643",
+      "1246782654",
+      "1246784591",
+      "1246784594",
+      "1246789427",
+      "1246789430",
+      "1246789431",
+      "1246789432",
+      "1246789434",
+      "1246789439",
+      "1246789441",
+      "1246789442",
+      "1246874611",
+      "1246878418",
+      "1246878419",
+      "1246878420",
+      "1246878421",
+      "1246878422",
+      "1246878423",
+      "1246878424",
+      "1246878425",
+      "1246878426",
+      "1246878427",
+      "1246878428",
+      "1246878430",
+      "1246878431",
+      "1246878432",
+      "1246878433",
+      "1246878434",
+      "1246878435",
+      "1247545588",
+      "1247545589",
+      "1247545590",
+      "1247552062",
+      "1247552068",
+      "1247552071",
+      "1247565019",
+      "1247565020",
+      "1247565021",
+      "1247565022",
+      "1247587300",
+      "1247587302",
+      "1247587307",
+      "1247587308",
+      "1247629331",
+      "1247629332",
+      "1247629333",
+      "1247629336",
+      "1247966968",
+      "1247966970",
+      "1248115662",
+      "1248115663",
+      "1248162971",
+      "1248258010",
+      "1248258011",
+      "1248258012",
+      "1248258013",
+      "1248258014",
+      "1248810736",
+      "1248810738",
+      "1248810739",
+      "1248810740",
+      "1248810741",
+      "1248810748",
+      "1248810752",
+      "1248810756",
+      "1248810757",
+      "1248810758",
+      "1248810759",
+      "1248811939",
+      "1248822609",
+      "1248822610",
+      "1248822612",
+      "1248822618",
+      "1248822619",
+      "1248822620",
+      "1248825416",
+      "1248964757",
+      "1248964759",
+      "1248964760",
+      "1248964762",
+      "1248970098",
+      "1248970099",
+      "1248970103",
+      "1248973010",
+      "1248973011",
+      "1248973012",
+      "1248973013",
+      "1248973014",
+      "1248981659",
+      "1248984740",
+      "1248984741",
+      "1248984742",
+      "1248984743",
+      "1248984744",
+      "1248984745",
+      "1248984746",
+      "1248984747",
+      "1248984748",
+      "1248984749",
+      "1248984750",
+      "1248984751",
+      "1248984752",
+      "1249063568",
+      "1249112313",
+      "1249112315",
+      "1249112316",
+      "1249112317",
+      "1249424136",
+      "1249424137",
+      "1249424138",
+      "1249428330",
+      "1249428333",
+      "1249428334",
+      "1249428335",
+      "1249428894",
+      "1249428895",
+      "1249428896",
+      "1249561353",
+      "1249561354",
+      "1249561358",
+      "1249561359",
+      "1249561360",
+      "1249561361",
+      "1249561363",
+      "1249561365",
+      "1249561367",
+      "1249561368",
+      "1249561370",
+      "1249571052",
+      "1249571053",
+      "1249571054",
+      "1249908429",
+      "1250177148",
+      "1250177149",
+      "1250177150",
+      "1250177151",
+      "1250177152",
+      "1250177153",
+      "1250177154",
+      "1250665154",
+      "1251925028",
+      "1252786920",
+      "1253464058",
+      "1253464059",
+      "1253464060",
+      "1253464061",
+      "1253464063",
+      "1253464065",
+      "1253519176",
+      "1253519178",
+      "1253519179",
+      "1253519180",
+      "1253519181",
+      "1253519182",
+      "1253519183",
+      "1253519184",
+      "1253519185",
+      "1253519186",
+      "1253519187",
+      "1253519188",
+      "1253519189",
+      "1253519190",
+      "1253519191",
+      "1253519192",
+      "1253519193",
+      "1253519194",
+      "1253519196",
+      "1253519197",
+      "1253519200",
+      "1253519202",
+      "1253519203",
+      "1253519204",
+      "1253519205",
+      "1253519206",
+      "1253519207",
+      "1253519208",
+      "1253519210",
+      "1253519211",
+      "1253519212",
+      "1253519213",
+      "1253519214",
+      "1253519215",
+      "1253519216",
+      "1253519217",
+      "1253519218",
+      "1253519219",
+      "1253519220",
+      "1253519221",
+      "1253519222",
+      "1253519223",
+      "1253519224",
+      "1253519225",
+      "1253519227",
+      "1253519228",
+      "1253519229",
+      "1253519230",
+      "1253519231",
+      "1253519232",
+      "1253519233",
+      "1253519235",
+      "1253519237",
+      "1253519238",
+      "1253519240",
+      "1253519241",
+      "1253519242",
+      "1253519243",
+      "1253519244",
+      "1253519245",
+      "1253519246",
+      "1253519249",
+      "1253519250",
+      "1253519252",
+      "1253519255",
+      "1253519256",
+      "1253519257",
+      "1253519258",
+      "1253519259",
+      "1253519260",
+      "1253519261",
+      "1253519262",
+      "1253519263",
+      "1253519264",
+      "1253519265",
+      "1253519266",
+      "1253519267",
+      "1253519269",
+      "1253519270",
+      "1253519275",
+      "1253519276",
+      "1253519277",
+      "1253519278",
+      "1253519279",
+      "1253519281",
+      "1253519282",
+      "1253519283",
+      "1253519284",
+      "1253519285",
+      "1253519286",
+      "1253519287",
+      "1253519288",
+      "1253519289",
+      "1253519290",
+      "1253519291",
+      "1253519292",
+      "1253519293",
+      "1253519294",
+      "1253519295",
+      "1253519296",
+      "1253519297",
+      "1253519298",
+      "1253519299",
+      "1253519300",
+      "1253519301",
+      "1253519302",
+      "1253519303",
+      "1253519304",
+      "1253519305",
+      "1253519306",
+      "1253519307",
+      "1253519308",
+      "1253519309",
+      "1253519310",
+      "1253519311",
+      "1253519312",
+      "1253519314",
+      "1253531605",
+      "1253531606",
+      "1253531607",
+      "1253531608",
+      "1253531609",
+      "1253531610",
+      "1253531612",
+      "1253531613",
+      "1253531615",
+      "1253531616",
+      "1253531618",
+      "1253531619",
+      "1253531620",
+      "1253531621",
+      "1253531622",
+      "1253531623",
+      "1253531624",
+      "1253531625",
+      "1253531626",
+      "1253531628",
+      "1253531630",
+      "1253531631",
+      "1253531633",
+      "1253537174",
+      "1253537175",
+      "1253537176",
+      "1253537177",
+      "1253537178",
+      "1253537179",
+      "1253537180",
+      "1253537181",
+      "1253537182",
+      "1253537183",
+      "1253537184",
+      "1253537186",
+      "1253537187",
+      "1253537188",
+      "1253537191",
+      "1253537192",
+      "1253537193",
+      "1253537194",
+      "1253537195",
+      "1253537197",
+      "1253537198",
+      "1253537199",
+      "1253537200",
+      "1253537201",
+      "1253841057",
+      "1253841058",
+      "1254507006",
+      "1254510547",
+      "1254515322",
+      "1254515333",
+      "1254515334",
+      "1254544249",
+      "1254814822",
+      "1255919811",
+      "1255919812",
+      "1255922815",
+      "1262069486",
+      "1262069487",
+      "1262069488",
+      "1262069489",
+      "1264411568",
+      "1264411569",
+      "1264419681",
+      "1267662001",
+      "1271090830",
+      "1271090831",
+      "1271092750",
+      "1271092751",
+      "1271402726",
+      "1271402727",
+      "1271665647",
+      "1280138577",
+      "1280444763",
+      "1284866589",
+      "1285871360",
+      "1285872809",
+      "1285896941",
+      "1285896942",
+      "1287590942",
+      "1287978625",
+      "1289527847",
+      "1291821164",
+      "1292662269",
+      "1296804722",
+      "1296804723",
+      "1298340652",
+      "1298340653",
+      "1306332598",
+      "1306332599",
+      "1306332600",
+      "1306332601",
+      "1306332602",
+      "1306332603",
+      "1306332604",
+      "1306332605",
+      "1306332606",
+      "1306332607",
+      "1306332608",
+      "1306332609",
+      "1306332610",
+      "1306332611",
+      "1306332612",
+      "1306332613",
+      "1306332614",
+      "1306332615",
+      "1306332616",
+      "1306332617",
+      "1306332618",
+      "1306332619",
+      "1306332620",
+      "1311473052",
+      "1311473053",
+      "1314534273",
+      "1314534274",
+      "1315631936",
+      "1316345711",
+      "1317073804",
+      "1317073805",
+      "1318357867",
+      "1318357868",
+      "1322061258",
+      "1323994653",
+      "1324722577",
+      "1324722579",
+      "1325575768",
+      "1326446009",
+      "1326446010",
+      "1327299056",
+      "1327299057",
+      "1327299058",
+      "1327299059",
+      "1327299060",
+      "1327299062",
+      "1327299063",
+      "1327299064",
+      "1328596043",
+      "1328596045",
+      "1328721233",
+      "1328721234",
+      "1328721235",
+      "1328721236",
+      "1328721237",
+      "1333518932",
+      "1333518933",
+      "1333518934",
+      "1333518935",
+      "1333686604",
+      "1333686605",
+      "1333686606",
+      "1333686611",
+      "1333686612",
+      "1333686613",
+      "1333686615",
+      "1333686620",
+      "1333686621",
+      "1333686626",
+      "1333686627",
+      "1333686628",
+      "1333686629",
+      "1333686630",
+      "1333686631",
+      "1333686632",
+      "1333686633",
+      "1333686634",
+      "1333686635",
+      "1333686636",
+      "1333686639",
+      "1333686640",
+      "1333686642",
+      "1333686643",
+      "1337332948",
+      "1337871557",
+      "1337871558",
+      "1339280401",
+      "1348863263",
+      "1350868391",
+      "1350868392",
+      "1353294984",
+      "1355962995",
+      "1359074565",
+      "1359336358",
+      "1360061186",
+      "1360061187",
+      "1360061188",
+      "1360061191",
+      "1360061192",
+      "1360061193",
+      "1361646380",
+      "1361646381",
+      "1361646384",
+      "1361646385",
+      "1361646388",
+      "1361646397",
+      "136572163",
+      "136572164",
+      "1368278650",
+      "1368317682",
+      "1368373099",
+      "1388561864",
+      "1388561865",
+      "1390610761",
+      "1390613355",
+      "1394908401",
+      "1396155624",
+      "1409394221",
+      "1410869268",
+      "1410869269",
+      "1410870526",
+      "1410870527",
+      "1413411145",
+      "1413612560",
+      "1417258126",
+      "1417258127",
+      "1417258128",
+      "1417744707",
+      "1421082726",
+      "1422423737",
+      "1423180528",
+      "1424043535",
+      "1424764868",
+      "1425288811",
+      "1426817671",
+      "1426817672",
+      "1426817673",
+      "1427039148",
+      "1432239243",
+      "1432239244",
+      "1432239245",
+      "1432239246",
+      "1448204936",
+      "1453258416",
+      "1453258418",
+      "1453258419",
+      "1454822369",
+      "1454822370",
+      "1454822371",
+      "1454822372",
+      "1454822373",
+      "1454822374",
+      "1455170440",
+      "1455170441",
+      "1455170442",
+      "1455170443",
+      "1455170444",
+      "1455170445",
+      "1455170446",
+      "1456419835",
+      "1456419836",
+      "1456419837",
+      "1458914359",
+      "1458914360",
+      "1459832136",
+      "1461747114",
+      "1461747115",
+      "1462080251",
+      "1462080252",
+      "1462080253",
+      "1462080254",
+      "1464308860",
+      "1467790157",
+      "1478595504",
+      "148202856",
+      "148202925",
+      "1487689190",
+      "1487689191",
+      "1487689192",
+      "1496839640",
+      "1505121024",
+      "1507379564",
+      "1507379565",
+      "1507379566",
+      "1507379567",
+      "1507379568",
+      "1507379569",
+      "1507379570",
+      "1507379571",
+      "1507379572",
+      "1507379573",
+      "1507379574",
+      "1507379575",
+      "1507379576",
+      "1507379577",
+      "1507379578",
+      "1507379579",
+      "1507379580",
+      "1507379581",
+      "1507379582",
+      "1507379583",
+      "1507379584",
+      "1507379586",
+      "1507385469",
+      "1507387398",
+      "1507388005",
+      "1507420099",
+      "1507420105",
+      "1507428032",
+      "1507532421",
+      "1507532422",
+      "1507535266",
+      "1507543736",
+      "1507555029",
+      "1507555030",
+      "1507561810",
+      "1507561811",
+      "1507561812",
+      "1507561813",
+      "1507575239",
+      "1507575240",
+      "1507582473",
+      "1507590214",
+      "1507590215",
+      "1507591044",
+      "1507591045",
+      "1507591046",
+      "1507592068",
+      "1507592069",
+      "1507595262",
+      "1507600822",
+      "1513898821",
+      "1513898822",
+      "1513898823",
+      "1513898824",
+      "1513898825",
+      "1513898826",
+      "1516353930",
+      "1516992695",
+      "1516992696",
+      "1516992697",
+      "1516992698",
+      "1523604814",
+      "1523604815",
+      "1523604816",
+      "1530564603",
+      "1534647379",
+      "1539507105",
+      "1539929375",
+      "1545090501",
+      "1545090502",
+      "1545090503",
+      "1546187492",
+      "1546771314",
+      "1547219726",
+      "1550482028",
+      "1550515711",
+      "1550713596",
+      "1551220381",
+      "1551220382",
+      "1552208810",
+      "1553153803",
+      "1553153804",
+      "1553154086",
+      "1553154087",
+      "1554562734",
+      "1554703623",
+      "1554703628",
+      "1555031332",
+      "1555031333",
+      "1555083869",
+      "1555083875",
+      "1555083876",
+      "1555083881",
+      "1558776436",
+      "1558776437",
+      "1558776438",
+      "1558776439",
+      "1558776440",
+      "1558777137",
+      "1558777138",
+      "1558777139",
+      "1558777140",
+      "1558778326",
+      "1558988754",
+      "1558988755",
+      "1558988756",
+      "1558988757",
+      "1558988759",
+      "1558988760",
+      "1558988761",
+      "1558988762",
+      "1558988763",
+      "1558988765",
+      "1559049576",
+      "1559049577",
+      "1561483852",
+      "1561494565",
+      "1561852188",
+      "1561852190",
+      "1561876851",
+      "1561893887",
+      "1561895560",
+      "1561895579",
+      "1562104265",
+      "1562133922",
+      "1562138154",
+      "1562146132",
+      "1562146133",
+      "1563023660",
+      "1563063682",
+      "1563350749",
+      "1563724232",
+      "1563724233",
+      "1563737752",
+      "1563737754",
+      "1563737756",
+      "1563737757",
+      "1563737758",
+      "1563737759",
+      "1563737760",
+      "1563737761",
+      "1563737762",
+      "1563737764",
+      "1563737766",
+      "1563737768",
+      "1563737770",
+      "1563737771",
+      "1563737772",
+      "1563948635",
+      "1563948636",
+      "1563949826",
+      "1563949828",
+      "1563949837",
+      "1563949838",
+      "1563949839",
+      "1563949840",
+      "1563949841",
+      "1563950532",
+      "1563950533",
+      "1563950534",
+      "1563950535",
+      "1563950536",
+      "1563950546",
+      "1563950547",
+      "1563954632",
+      "1563954633",
+      "1563954634",
+      "1563954637",
+      "1563954639",
+      "1563954640",
+      "1563954641",
+      "1563954642",
+      "1563954645",
+      "1563958083",
+      "1565093123",
+      "1565344471",
+      "1565344472",
+      "1565344559",
+      "1565344669",
+      "1565377182",
+      "1565377184",
+      "1565377185",
+      "1565377186",
+      "1565377187",
+      "1565377188",
+      "1565452853",
+      "1565452855",
+      "1565452856",
+      "1565452857",
+      "1565453087",
+      "1565453088",
+      "1566436503",
+      "1566436512",
+      "1566436519",
+      "1566436520",
+      "1566437105",
+      "1566439267",
+      "1566439269",
+      "1566439271",
+      "1566457399",
+      "1566457401",
+      "1566457414",
+      "1566457416",
+      "1566457417",
+      "1566457419",
+      "1566457421",
+      "1566464475",
+      "1566464478",
+      "1566464485",
+      "1566464487",
+      "1567229129",
+      "1567229130",
+      "1567496239",
+      "1567497221",
+      "1567497222",
+      "1567500696",
+      "1567500699",
+      "1567500709",
+      "1567500712",
+      "1567500719",
+      "1567500722",
+      "1567501683",
+      "1567511908",
+      "1567511910",
+      "1567511915",
+      "1567511919",
+      "1567537396",
+      "1567537401",
+      "1567537402",
+      "1567537403",
+      "1567537404",
+      "1567537405",
+      "1567537407",
+      "1567537415",
+      "1567541891",
+      "1567541904",
+      "1567541911",
+      "1567546543",
+      "1567554191",
+      "1567554201",
+      "1567568545",
+      "1567568548",
+      "1567568549",
+      "1567568550",
+      "1567568551",
+      "1567568552",
+      "1567570375",
+      "1567572885",
+      "1567572886",
+      "1567576556",
+      "1567577938",
+      "1567810912",
+      "1567810914",
+      "1567810918",
+      "1567863142",
+      "1567863148",
+      "1567863150",
+      "1567863156",
+      "1567863158",
+      "1567863160",
+      "1567863165",
+      "1567866601",
+      "1567868150",
+      "1567868152",
+      "1567868466",
+      "1567870902",
+      "1567880321",
+      "1567880322",
+      "1567880327",
+      "1567880329",
+      "1567880330",
+      "1567880332",
+      "1567880625",
+      "1567891486",
+      "1567891487",
+      "1567891488",
+      "1567891489",
+      "1567891498",
+      "1567891499",
+      "1567891506",
+      "1567891655",
+      "1567891656",
+      "1567891657",
+      "1567891662",
+      "1567891664",
+      "1567891665",
+      "1567891674",
+      "1567891675",
+      "1567896538",
+      "1567896539",
+      "1567896545",
+      "1567896546",
+      "1567896548",
+      "1567900508",
+      "1567900514",
+      "1567900515",
+      "1567900517",
+      "1567900522",
+      "1567900523",
+      "1567900524",
+      "1567900527",
+      "1567902455",
+      "1567907144",
+      "1567907145",
+      "1567907146",
+      "1567907149",
+      "1567907150",
+      "1567907152",
+      "1567909833",
+      "1567909837",
+      "1567909840",
+      "1567909843",
+      "1567912000",
+      "1567912001",
+      "1567915211",
+      "1567915218",
+      "1567915221",
+      "1567917374",
+      "1567917377",
+      "1568121847",
+      "1568121851",
+      "1568121869",
+      "1568121871",
+      "1568121874",
+      "1568121877",
+      "1568121882",
+      "1568121888",
+      "1568121890",
+      "1568121893",
+      "1568121895",
+      "1568121897",
+      "1568121899",
+      "1568121900",
+      "1568121912",
+      "1568121916",
+      "1568121919",
+      "1568121921",
+      "1568121927",
+      "1568121929",
+      "1568121937",
+      "1568121939",
+      "1568121940",
+      "1568122044",
+      "1568122045",
+      "1568122046",
+      "1568122047",
+      "1568122048",
+      "1568122049",
+      "1568122052",
+      "1568122062",
+      "1568122064",
+      "1568124687",
+      "1568124690",
+      "1568124691",
+      "1568124692",
+      "1568124693",
+      "1568124694",
+      "1568124695",
+      "1568124696",
+      "1568124697",
+      "1568124698",
+      "1568124699",
+      "1568124700",
+      "1568124703",
+      "1568124704",
+      "1568124705",
+      "1568124707",
+      "1568124709",
+      "1568124711",
+      "1568124713",
+      "1568124715",
+      "1568124717",
+      "1568124718",
+      "1568124720",
+      "1568124721",
+      "1568124723",
+      "1568124725",
+      "1568124726",
+      "1568124727",
+      "1568124729",
+      "1568124731",
+      "1568124732",
+      "1568124734",
+      "1568124736",
+      "1568124737",
+      "1568124739",
+      "1568125122",
+      "1568130855",
+      "1568139703",
+      "1568139705",
+      "1568183958",
+      "1568183960",
+      "1568183963",
+      "1568183964",
+      "1568183973",
+      "1568183975",
+      "1568183976",
+      "1568183978",
+      "1568183985",
+      "1568183989",
+      "1568183990",
+      "1568183991",
+      "1568183992",
+      "1568183998",
+      "1568183999",
+      "1568184002",
+      "1568184003",
+      "1568184006",
+      "1568184007",
+      "1568184023",
+      "1568201448",
+      "1568201450",
+      "1568201451",
+      "1568201452",
+      "1568201454",
+      "1568201466",
+      "1568201473",
+      "1568201474",
+      "1568201477",
+      "1568201479",
+      "1568201484",
+      "1568201485",
+      "1568201500",
+      "1568201501",
+      "1568201506",
+      "1568201508",
+      "1568201510",
+      "1568201511",
+      "1568201513",
+      "1568210823",
+      "1568210826",
+      "1568212869",
+      "1568398141",
+      "1568398142",
+      "1568398149",
+      "1568398150",
+      "1568399451",
+      "1568399797",
+      "1568402074",
+      "1568402076",
+      "1568402089",
+      "1568402091",
+      "1568403030",
+      "1568403654",
+      "1568403655",
+      "1568404957",
+      "1568404962",
+      "1568406181",
+      "1568407764",
+      "1568407765",
+      "1568454680",
+      "1568454686",
+      "1568454688",
+      "1568454698",
+      "1568454701",
+      "1568466107",
+      "1568466109",
+      "1568466111",
+      "1568466113",
+      "1568673049",
+      "1568673050",
+      "1568673465",
+      "1568675019",
+      "1568675032",
+      "1568681121",
+      "1568681123",
+      "1568681137",
+      "1568681140",
+      "1568681146",
+      "1568681148",
+      "1568702652",
+      "1568702653",
+      "1568702654",
+      "1568710780",
+      "1568710782",
+      "1568710784",
+      "1568710786",
+      "1568710788",
+      "1568710790",
+      "1568711099",
+      "1568711101",
+      "1568739316",
+      "1568739318",
+      "156898445",
+      "156898446",
+      "156898447",
+      "156898450",
+      "156898455",
+      "156898458",
+      "156898459",
+      "156898460",
+      "156898461",
+      "156898462",
+      "156898463",
+      "156898464",
+      "156898466",
+      "156898468",
+      "156898469",
+      "156898472",
+      "156898474",
+      "156898476",
+      "156898477",
+      "156898478",
+      "156898479",
+      "156898480",
+      "157031805",
+      "157031806",
+      "157031807",
+      "157031808",
+      "157031809",
+      "157031810",
+      "157031811",
+      "157031813",
+      "1571041741",
+      "1571041742",
+      "1571041743",
+      "1571041744",
+      "1571228489",
+      "1571228490",
+      "1571228491",
+      "1571228492",
+      "1571228502",
+      "1571228503",
+      "1571228506",
+      "1571228511",
+      "1571228512",
+      "1571228519",
+      "1571228520",
+      "1571228523",
+      "1571228524",
+      "1571228525",
+      "1571228526",
+      "1571228527",
+      "1571228532",
+      "1571228533",
+      "1571232617",
+      "1571232619",
+      "1571232620",
+      "1571232621",
+      "1571232623",
+      "1571232626",
+      "1571232629",
+      "1571232630",
+      "1571232639",
+      "1571232640",
+      "1571232641",
+      "1571232648",
+      "1571232651",
+      "1571232652",
+      "1571232653",
+      "1571232654",
+      "1571232655",
+      "1571232658",
+      "1571233276",
+      "1571233277",
+      "1571233281",
+      "1571233282",
+      "1571233284",
+      "1571233777",
+      "1571234663",
+      "1571234664",
+      "1571234671",
+      "1571234674",
+      "1571234675",
+      "1571234676",
+      "1571237443",
+      "1571237449",
+      "1571237452",
+      "1571237454",
+      "1571237455",
+      "1571237469",
+      "1571237473",
+      "1571237474",
+      "1571237475",
+      "1571237485",
+      "1571237486",
+      "1571237487",
+      "1571237488",
+      "1571237490",
+      "1571237492",
+      "1571237494",
+      "1571237498",
+      "1571237958",
+      "1571237961",
+      "1571237962",
+      "1571237973",
+      "1571238940",
+      "1571238941",
+      "1571238942",
+      "1571253193",
+      "1571253194",
+      "1571253203",
+      "1571253205",
+      "1571253206",
+      "1571253215",
+      "1571253216",
+      "1571253217",
+      "1571253218",
+      "1571253221",
+      "1571253225",
+      "1571253231",
+      "1571255919",
+      "1571256566",
+      "1571256568",
+      "1571256569",
+      "1571256571",
+      "1571256572",
+      "1571256573",
+      "1571257800",
+      "1571257806",
+      "1571257808",
+      "1571257810",
+      "1571257892",
+      "1571257893",
+      "1571257894",
+      "1571259909",
+      "1571259910",
+      "1571259911",
+      "1571259914",
+      "1571259918",
+      "1571260992",
+      "1571260993",
+      "1571880574",
+      "1571880576",
+      "1571880978",
+      "1571880979",
+      "1571880981",
+      "1571888142",
+      "1571888143",
+      "1571888144",
+      "1571888146",
+      "1571888147",
+      "1571888149",
+      "1571888158",
+      "1571888160",
+      "1571888167",
+      "1571888168",
+      "1571888179",
+      "1571888186",
+      "1571888187",
+      "1571888192",
+      "1571888197",
+      "1571888198",
+      "1571888200",
+      "1571888204",
+      "1571888205",
+      "1572095960",
+      "1572095970",
+      "1572095974",
+      "1572095976",
+      "1572095988",
+      "1572095990",
+      "1572100767",
+      "1572100773",
+      "1572100776",
+      "1572100781",
+      "1572100783",
+      "1572100792",
+      "1572100796",
+      "1572100798",
+      "1572100805",
+      "1572100814",
+      "1572100816",
+      "1572100826",
+      "1572100829",
+      "1572100833",
+      "1572100835",
+      "1572100844",
+      "1572100847",
+      "1572100852",
+      "1572102978",
+      "1572102981",
+      "1572102989",
+      "1572102993",
+      "1572102995",
+      "1572102996",
+      "1572102999",
+      "1572103001",
+      "1572103002",
+      "1572103004",
+      "1572103006",
+      "1572103008",
+      "1572103010",
+      "1572103014",
+      "1572103016",
+      "1572103018",
+      "1572103019",
+      "1572103021",
+      "1572103023",
+      "1572103025",
+      "1572103028",
+      "1572103029",
+      "1572103031",
+      "1572103034",
+      "1572103041",
+      "1572103043",
+      "1572103046",
+      "1572103048",
+      "1572103057",
+      "1572103059",
+      "1572103060",
+      "1572103069",
+      "1572103071",
+      "1572103075",
+      "1572103077",
+      "1572103080",
+      "1572103083",
+      "1572103086",
+      "1572103088",
+      "1572103633",
+      "1572103635",
+      "1572103636",
+      "1572103638",
+      "1572105193",
+      "1572105196",
+      "1572116130",
+      "1572116132",
+      "1572116138",
+      "1572116141",
+      "1572116149",
+      "1572116152",
+      "1572116158",
+      "1572116161",
+      "1572116163",
+      "1572140476",
+      "1572140477",
+      "1572140478",
+      "1572140479",
+      "1572140480",
+      "1572140481",
+      "1572140482",
+      "1572140486",
+      "1572140490",
+      "1572140491",
+      "1572140492",
+      "1572140493",
+      "1572140494",
+      "1572140495",
+      "1572140496",
+      "1572140497",
+      "1572140498",
+      "1572140499",
+      "1572140500",
+      "1572140501",
+      "1572140502",
+      "1572140503",
+      "1572140524",
+      "1572140525",
+      "1572140531",
+      "1572140562",
+      "1572140564",
+      "1572140567",
+      "1572140568",
+      "1572140569",
+      "1572140570",
+      "1572140571",
+      "1572145629",
+      "1572147125",
+      "1572147126",
+      "1572147127",
+      "1572147128",
+      "1572147129",
+      "1572147131",
+      "1572147133",
+      "1572149739",
+      "1572149740",
+      "1572149741",
+      "1572149742",
+      "1572149743",
+      "1572149744",
+      "1572149745",
+      "1572149746",
+      "1572167474",
+      "1572167476",
+      "1572167478",
+      "1572167480",
+      "1572167484",
+      "1572167486",
+      "1572167487",
+      "1572345744",
+      "1572345745",
+      "1572345756",
+      "1572351241",
+      "1572351243",
+      "1572351254",
+      "1572351256",
+      "1572351262",
+      "1572351263",
+      "1572351270",
+      "1572351272",
+      "1572351273",
+      "1572351283",
+      "1572351284",
+      "1572351294",
+      "1572351296",
+      "1572351300",
+      "1572351317",
+      "1572351320",
+      "1572351900",
+      "1572451671",
+      "1572451672",
+      "1572451673",
+      "1572451674",
+      "1572451675",
+      "1573255234",
+      "1573255236",
+      "1573255238",
+      "1573268501",
+      "1573331036",
+      "1573331037",
+      "1573331039",
+      "1573331043",
+      "1573331045",
+      "1573332528",
+      "1573332530",
+      "1573332532",
+      "1573332534",
+      "1573332536",
+      "1573332538",
+      "1573336017",
+      "1573336018",
+      "1573336020",
+      "1573336023",
+      "1573336030",
+      "1573336032",
+      "1573336034",
+      "1573336610",
+      "157339303",
+      "157339304",
+      "157339307",
+      "157339310",
+      "157339311",
+      "1573506782",
+      "1573507637",
+      "1573507643",
+      "1573507644",
+      "1573507645",
+      "1573507646",
+      "1573507989",
+      "1573507990",
+      "1573509761",
+      "1573509763",
+      "1573510758",
+      "1573510759",
+      "1573510761",
+      "1573510764",
+      "1573559725",
+      "1573559730",
+      "1573559739",
+      "1573559752",
+      "1573559754",
+      "1573559764",
+      "1573559767",
+      "1573574425",
+      "1573574426",
+      "1573574427",
+      "1573574428",
+      "1573574429",
+      "1573574430",
+      "1573574432",
+      "1573574444",
+      "1573574447",
+      "1573574451",
+      "1573599986",
+      "1573599988",
+      "1573599991",
+      "1573599996",
+      "1573599999",
+      "1573600003",
+      "1573600005",
+      "1573600006",
+      "1573600007",
+      "1573600012",
+      "1573600014",
+      "1573600971",
+      "1573604123",
+      "1573604125",
+      "1573604127",
+      "1573604133",
+      "1573604134",
+      "1573604141",
+      "1573604149",
+      "1573604150",
+      "1573604661",
+      "157394813",
+      "157394814",
+      "157394815",
+      "157394824",
+      "157394825",
+      "157394829",
+      "157394830",
+      "157480575",
+      "1575982712",
+      "1575982716",
+      "1576485674",
+      "1576485675",
+      "1576485696",
+      "1576485697",
+      "1576485770",
+      "1576485771",
+      "1576485893",
+      "1582246985",
+      "1582293319",
+      "1582293341",
+      "1582293342",
+      "1582293343",
+      "1582293344",
+      "1582293345",
+      "1582293347",
+      "1582308217",
+      "1582308218",
+      "1582308220",
+      "1582308221",
+      "1582311350",
+      "1582311351",
+      "1582311352",
+      "1582311353",
+      "1582311354",
+      "1582311355",
+      "1582311357",
+      "1582311359",
+      "1582311360",
+      "1582311361",
+      "1582311362",
+      "1582311363",
+      "1582311365",
+      "1582311366",
+      "1582311367",
+      "1582311368",
+      "1582311369",
+      "1582311370",
+      "1582311371",
+      "1582311372",
+      "1582311373",
+      "1582311374",
+      "1582311375",
+      "1582311376",
+      "1582311377",
+      "1582311378",
+      "1582311379",
+      "1582311380",
+      "1582311381",
+      "1582311382",
+      "1582311383",
+      "1582311384",
+      "1582311385",
+      "1582311386",
+      "1582311387",
+      "1582311388",
+      "1582311389",
+      "1582311390",
+      "1582311391",
+      "1582311392",
+      "1582311393",
+      "1582311394",
+      "1582311395",
+      "1582311396",
+      "1582311397",
+      "1582311398",
+      "1582311399",
+      "1582311400",
+      "1582311401",
+      "1582311402",
+      "1582311403",
+      "1582311404",
+      "1582311405",
+      "1582311406",
+      "1582311407",
+      "1582311408",
+      "1582311937",
+      "1582311938",
+      "1582311939",
+      "1582311940",
+      "1582311941",
+      "1582311942",
+      "1582311943",
+      "1582312327",
+      "1582423375",
+      "1582423376",
+      "1582479001",
+      "1582479002",
+      "1582481630",
+      "1582481631",
+      "1582495038",
+      "1582495039",
+      "1582495040",
+      "1582495041",
+      "1582495043",
+      "1582495046",
+      "1582518748",
+      "1583062621",
+      "1583062622",
+      "1583062623",
+      "1583062624",
+      "1583062625",
+      "1583062627",
+      "1583062628",
+      "1583062629",
+      "1583062632",
+      "1583062633",
+      "1583062634",
+      "1583062637",
+      "1585836465",
+      "1585836466",
+      "158632063",
+      "158632065",
+      "158632067",
+      "158632069",
+      "158829325",
+      "1588300549",
+      "1588300550",
+      "1588977037",
+      "1590015702",
+      "1590015703",
+      "1590015704",
+      "1590015709",
+      "1590015710",
+      "1590900397",
+      "1590900398",
+      "1595423634",
+      "1596625016",
+      "1596625017",
+      "1596625018",
+      "1596625019",
+      "1597932566",
+      "1597932567",
+      "1597932568",
+      "1597932569",
+      "162640264",
+      "162640266",
+      "162640268",
+      "162640276",
+      "162640278",
+      "162640280",
+      "162640281",
+      "162640283",
+      "162640294",
+      "162640295",
+      "162640296",
+      "162640297",
+      "162640306",
+      "162640307",
+      "162640310",
+      "162640318",
+      "162654541",
+      "162654542",
+      "162654543",
+      "162654545",
+      "162654546",
+      "162654547",
+      "162654599",
+      "163053422",
+      "163053423",
+      "163053424",
+      "163053426",
+      "163053428",
+      "163053430",
+      "163053431",
+      "163053433",
+      "163053434",
+      "163053435",
+      "163053611",
+      "163361493",
+      "163361494",
+      "163361495",
+      "163361496",
+      "163361497",
+      "163361500",
+      "163361504",
+      "163361506",
+      "175975023",
+      "177434433",
+      "177434693",
+      "177467457",
+      "177776815",
+      "181564349",
+      "184919487",
+      "184919488",
+      "195070972",
+      "195070975",
+      "195070976",
+      "207306753",
+      "207306754",
+      "207306756",
+      "207306757",
+      "208259668",
+      "208259694",
+      "208261008",
+      "208261020",
+      "208261022",
+      "208261026",
+      "221158909",
+      "221158910",
+      "221158911",
+      "221159061",
+      "221159206",
+      "221160127",
+      "221160130",
+      "221160131",
+      "221160132",
+      "221160134",
+      "221160135",
+      "221160138",
+      "221160141",
+      "221160142",
+      "221160144",
+      "221160146",
+      "221160174",
+      "221160678",
+      "221160857",
+      "295514386",
+      "330357141",
+      "35978226",
+      "370406771",
+      "37447734",
+      "37765289",
+      "37765299",
+      "37863217",
+      "37863224",
+      "38030916",
+      "399204053",
+      "399346533",
+      "399346724",
+      "399346760",
+      "399407005",
+      "402098501",
+      "402098502",
+      "402098503",
+      "404213371",
+      "405076990",
+      "405076992",
+      "405076994",
+      "405269245",
+      "405269246",
+      "406406341",
+      "406406342",
+      "408800725",
+      "420754266",
+      "420754271",
+      "482324745",
+      "548846064",
+      "548846065",
+      "548846066",
+      "548846067",
+      "548846069",
+      "548846070",
+      "548846071",
+      "548846072",
+      "548846073",
+      "548846074",
+      "548846075",
+      "548846076",
+      "548846077",
+      "548846078",
+      "557220452",
+      "563554405",
+      "563554406",
+      "570401887",
+      "570591930",
+      "570591931",
+      "570591934",
+      "570591936",
+      "570591937",
+      "570594283",
+      "570594284",
+      "570594285",
+      "570594286",
+      "570605109",
+      "588629761",
+      "588765579",
+      "592761913",
+      "599507170",
+      "599507172",
+      "599507173",
+      "599507174",
+      "599507175",
+      "599507176",
+      "599507177",
+      "599507179",
+      "599507180",
+      "599507181",
+      "599510184",
+      "599510185",
+      "599521469",
+      "599521472",
+      "599521477",
+      "599521478",
+      "599524716",
+      "600018736",
+      "600018745",
+      "600018746",
+      "600018748",
+      "600018750",
+      "600018752",
+      "600018755",
+      "600018758",
+      "600018760",
+      "600018762",
+      "600018763",
+      "600018765",
+      "600018766",
+      "600018768",
+      "600018771",
+      "600018773",
+      "600020756",
+      "600025622",
+      "600025624",
+      "600037811",
+      "600037818",
+      "600037820",
+      "600037828",
+      "600037829",
+      "600037830",
+      "600037831",
+      "600037832",
+      "600037833",
+      "600037834",
+      "600054866",
+      "600054867",
+      "600054871",
+      "600479742",
+      "600510444",
+      "600510447",
+      "600516938",
+      "600516939",
+      "600516940",
+      "600516941",
+      "600516942",
+      "600516943",
+      "600516944",
+      "600516945",
+      "600516946",
+      "600516949",
+      "600516951",
+      "600543467",
+      "600543469",
+      "600543471",
+      "600543472",
+      "600543474",
+      "600543475",
+      "600552897",
+      "600552899",
+      "600597494",
+      "600597496",
+      "600597497",
+      "600597499",
+      "600597505",
+      "600597512",
+      "600597515",
+      "600597517",
+      "600597521",
+      "600597523",
+      "600597525",
+      "600597527",
+      "600597529",
+      "600597535",
+      "600616009",
+      "600616010",
+      "600616011",
+      "600616013",
+      "600616014",
+      "600616015",
+      "600622935",
+      "601475416",
+      "601475417",
+      "601475418",
+      "601483854",
+      "601492974",
+      "601492975",
+      "601492976",
+      "601492977",
+      "601492979",
+      "601492985",
+      "601492987",
+      "601492990",
+      "601492992",
+      "601492993",
+      "601492994",
+      "601519289",
+      "601519290",
+      "601519291",
+      "601519292",
+      "601519293",
+      "601519294",
+      "601519295",
+      "601519296",
+      "601519301",
+      "601519302",
+      "601519303",
+      "601519305",
+      "601519306",
+      "601519308",
+      "601522753",
+      "601522755",
+      "601529652",
+      "601529654",
+      "601529656",
+      "601529658",
+      "601529660",
+      "601549094",
+      "601549095",
+      "601549096",
+      "601549099",
+      "601549100",
+      "601551278",
+      "601551279",
+      "601558825",
+      "601558827",
+      "601558829",
+      "601558831",
+      "601558833",
+      "601569879",
+      "601569880",
+      "601569881",
+      "601578043",
+      "601578047",
+      "601578048",
+      "601578049",
+      "601578050",
+      "601578052",
+      "601578053",
+      "601860660",
+      "601860661",
+      "601860662",
+      "601860663",
+      "601860671",
+      "601860674",
+      "601860675",
+      "601865051",
+      "601865052",
+      "601865053",
+      "601865056",
+      "601865057",
+      "601865058",
+      "601865059",
+      "601865061",
+      "601865063",
+      "601865064",
+      "601893024",
+      "601899170",
+      "601899171",
+      "601899172",
+      "601900534",
+      "601900536",
+      "601900538",
+      "601900539",
+      "601900541",
+      "601900543",
+      "601900545",
+      "601900548",
+      "601900551",
+      "601900553",
+      "601900554",
+      "601900556",
+      "601900558",
+      "601900559",
+      "601916437",
+      "601916438",
+      "601916439",
+      "601921032",
+      "601921038",
+      "601921040",
+      "601921044",
+      "601921047",
+      "601921049",
+      "601921051",
+      "601921053",
+      "601921055",
+      "601930763",
+      "601930764",
+      "601930765",
+      "601930766",
+      "601930772",
+      "601934512",
+      "601934513",
+      "601934516",
+      "601973256",
+      "602021268",
+      "605979282",
+      "607615915",
+      "607823943",
+      "615426395",
+      "615426398",
+      "615426402",
+      "616482634",
+      "616545719",
+      "616545721",
+      "675318583",
+      "675318585",
+      "675318586",
+      "675318589",
+      "675483599",
+      "675483606",
+      "675483619",
+      "683629473",
+      "683632718",
+      "683632719",
+      "683632945",
+      "683876670",
+      "683876671",
+      "683883230",
+      "683883231",
+      "683883235",
+      "683890150",
+      "684061714",
+      "684061715",
+      "684064416",
+      "684064418",
+      "684067713",
+      "684067714",
+      "687233229",
+      "687360753",
+      "687360754",
+      "687360756",
+      "687360757",
+      "687373725",
+      "687669333",
+      "688285086",
+      "688303165",
+      "701844725",
+      "703518981",
+      "703521533",
+      "703521534",
+      "703521535",
+      "703521536",
+      "703523507",
+      "703986439",
+      "703992422",
+      "703992424",
+      "703992427",
+      "703997644",
+      "703997645",
+      "703997646",
+      "704705860",
+      "704705861",
+      "704890519",
+      "704890521",
+      "704890522",
+      "704890523",
+      "704890524",
+      "704895801",
+      "704895802",
+      "704895803",
+      "704895805",
+      "704908910",
+      "704908911",
+      "704914646",
+      "704916623",
+      "704922536",
+      "704938980",
+      "704959985",
+      "705175745",
+      "705175746",
+      "705175747",
+      "705175748",
+      "705241731",
+      "705264515",
+      "705271805",
+      "705276690",
+      "705276691",
+      "705277846",
+      "705277847",
+      "705277848",
+      "705279729",
+      "705279730",
+      "705279731",
+      "705280639",
+      "705280640",
+      "705280641",
+      "705280642",
+      "705460363",
+      "705460365",
+      "705460366",
+      "705480069",
+      "705480072",
+      "705480073",
+      "705486882",
+      "705489738",
+      "705519695",
+      "705519696",
+      "705519697",
+      "705564895",
+      "705564896",
+      "705564899",
+      "705564900",
+      "705564901",
+      "705564902",
+      "705791869",
+      "705791870",
+      "705792285",
+      "706451798",
+      "706451799",
+      "709788184",
+      "709788187",
+      "709788190",
+      "709788192",
+      "709804807",
+      "709804808",
+      "709804809",
+      "709804810",
+      "709804811",
+      "709811007",
+      "709811008",
+      "709811009",
+      "709811010",
+      "709816348",
+      "709816349",
+      "712065730",
+      "712065731",
+      "733437306",
+      "733437307",
+      "733437308",
+      "743361460",
+      "755794022",
+      "763081539",
+      "763081540",
+      "771257039",
+      "771909991",
+      "771909992",
+      "771909993",
+      "776692699",
+      "776692700",
+      "776703516",
+      "776703518",
+      "788967973",
+      "791279943",
+      "800205871",
+      "800205872",
+      "800205873",
+      "800205874",
+      "800205875",
+      "800205876",
+      "800205877",
+      "800205878",
+      "800205879",
+      "800205880",
+      "800205881",
+      "800205882",
+      "800205883",
+      "800205884",
+      "800205886",
+      "800205887",
+      "800205888",
+      "800205889",
+      "800205891",
+      "800205892",
+      "800205893",
+      "800205894",
+      "800205895",
+      "800205896",
+      "800205897",
+      "800205898",
+      "800205899",
+      "800205900",
+      "800205901",
+      "800205902",
+      "800205903",
+      "800205904",
+      "800205906",
+      "800205907",
+      "800205908",
+      "800205909",
+      "800205910",
+      "800205912",
+      "800205913",
+      "800205914",
+      "800205915",
+      "800205916",
+      "800205917",
+      "800205918",
+      "800205919",
+      "800205920",
+      "800205921",
+      "800205922",
+      "800205923",
+      "800205924",
+      "800205925",
+      "800205926",
+      "800205927",
+      "800205928",
+      "800205929",
+      "800205930",
+      "800205931",
+      "800205932",
+      "800205933",
+      "800205934",
+      "800205935",
+      "800205936",
+      "800205938",
+      "800205939",
+      "800205940",
+      "800205946",
+      "800205948",
+      "800269007",
+      "800269008",
+      "800269009",
+      "800269010",
+      "800269011",
+      "800272641",
+      "800272642",
+      "800272643",
+      "800272644",
+      "800272645",
+      "800272646",
+      "800272648",
+      "800272649",
+      "810684489",
+      "813917716",
+      "815619171",
+      "815619172",
+      "841154651",
+      "843817898",
+      "873057528",
+      "895431390",
+      "895433234",
+      "895438071",
+      "895440898",
+      "895449227",
+      "896635215",
+      "896639732",
+      "896639733",
+      "896642450",
+      "896888594",
+      "897390268",
+      "897390666",
+      "897493744",
+      "935868525",
+      "941188192",
+      "945783761",
+      "945783768",
+      "945783769",
+      "947077259",
+      "947077260",
+      "947077273",
+      "947606114",
+      "947835481",
+      "953158818",
+      "953278976",
+      "954152762",
+      "954183008",
+      "954183015",
+      "954183039",
+      "954209639",
+      "954511596",
+      "954511600",
+      "954523152",
+      "954523155",
+      "956690101",
+      "958138881",
+      "958138882",
+      "958138884",
+      "958138885",
+      "958138886",
+      "958138887",
+      "958138891",
+      "961661885",
+      "961685424",
+      "961877160",
+      "967878671",
+      "967878672",
+      "967878673",
+      "967878674",
+      "973485822",
+      "983234491",
+      "983234492",
+      "983234493"
+    ]
+  }
+}

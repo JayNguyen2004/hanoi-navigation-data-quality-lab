@@ -1,0 +1,43 @@
+test_T_junction (test_audit.AuditTest.test_T_junction) ... ok
+test_bad_coordinate (test_audit.AuditTest.test_bad_coordinate) ... ok
+test_bad_projection (test_audit.AuditTest.test_bad_projection) ... ok
+test_bbox (test_audit.AuditTest.test_bbox) ... ok
+test_boundary_inclusive (test_audit.AuditTest.test_boundary_inclusive) ... ok
+test_boundary_invalid (test_audit.AuditTest.test_boundary_invalid) ... ok
+test_boundary_with_hole (test_audit.AuditTest.test_boundary_with_hole) ... ok
+test_cli_output (test_audit.AuditTest.test_cli_output) ... ok
+test_conditional_excluded (test_audit.AuditTest.test_conditional_excluded) ... ok
+test_connected (test_audit.AuditTest.test_connected) ... ok
+test_disconnected_loops (test_audit.AuditTest.test_disconnected_loops) ... ok
+test_distance (test_audit.AuditTest.test_distance) ... ok
+test_duplicate_geometry (test_audit.AuditTest.test_duplicate_geometry) ... ok
+test_duplicate_id (test_audit.AuditTest.test_duplicate_id) ... ok
+test_duplicate_vertex_and_gap (test_audit.AuditTest.test_duplicate_vertex_and_gap) ... ok
+test_empty_network (test_audit.AuditTest.test_empty_network) ... ok
+test_explicit_T_junction (test_audit.AuditTest.test_explicit_T_junction) ... ok
+test_export_and_html_escape (test_audit.AuditTest.test_export_and_html_escape) ... ok
+test_failed_route (test_audit.AuditTest.test_failed_route) ... ok
+test_grade_separation (test_audit.AuditTest.test_grade_separation) ... ok
+test_inconsistent_osm_id (test_audit.AuditTest.test_inconsistent_osm_id) ... ok
+test_invalid_document (test_audit.AuditTest.test_invalid_document) ... ok
+test_mode_specific_access (test_audit.AuditTest.test_mode_specific_access) ... ok
+test_multiline (test_audit.AuditTest.test_multiline) ... ok
+test_near_miss (test_audit.AuditTest.test_near_miss) ... ok
+test_oneway (test_audit.AuditTest.test_oneway) ... ok
+test_osm_distinct_nodes_at_same_coord (test_audit.AuditTest.test_osm_distinct_nodes_at_same_coord) ... ok
+test_osm_shared_node_across_layers (test_audit.AuditTest.test_osm_shared_node_across_layers) ... ok
+test_osm_xml (test_audit.AuditTest.test_osm_xml) ... ok
+test_overlap (test_audit.AuditTest.test_overlap) ... ok
+test_private_access (test_audit.AuditTest.test_private_access) ... ok
+test_reverse_oneway (test_audit.AuditTest.test_reverse_oneway) ... ok
+test_roundabout (test_audit.AuditTest.test_roundabout) ... ok
+test_self_intersection (test_audit.AuditTest.test_self_intersection) ... ok
+test_self_overlap (test_audit.AuditTest.test_self_overlap) ... ok
+test_threshold (test_audit.AuditTest.test_threshold) ... ok
+test_zero_length_not_valid (test_audit.AuditTest.test_zero_length_not_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.012s
+
+OK
+Road parts: 1 | Errors: 0 | Warnings: 2 | Components: 1

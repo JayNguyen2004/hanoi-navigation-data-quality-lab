@@ -1,0 +1,255 @@
+{
+  "data": {
+    "osm_base": "2026-12-28T05:47:51Z",
+    "source_sha256": "43c72ae4244019f8ea9367938d8397cb0624e2d957d676b0e68acd05183936b5",
+    "counts": {
+      "nodes": 17710,
+      "ways": 4568,
+      "relations": 188
+    },
+    "ward_area_km2": 2.610549,
+    "buffer_area_km2": 6.566675,
+    "buffer_m": 450,
+    "query_bbox_wsen": [
+      105.8362,
+      21.0028,
+      105.8711,
+      21.0251
+    ],
+    "excluded_ways": {
+      "outside_buffer": 913,
+      "nonlinear_or_area": 25
+    },
+    "missing_node_ways": [],
+    "relation_id": "19331654",
+    "restriction_count_raw": 162
+  },
+  "case_count": 40,
+  "algorithm_pairs": 480,
+  "algorithm_agreement": 480,
+  "query_count": 960,
+  "scenarios": [
+    {
+      "scope": "ward",
+      "mode": "motorcar",
+      "slot": "morning",
+      "cases": 40,
+      "reachable": 33,
+      "unreachable": 7,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 0.8941,
+      "dijkstra_median_ms_reachable": 1.3814,
+      "astar_expansions_reachable": 11180,
+      "dijkstra_expansions_reachable": 28349
+    },
+    {
+      "scope": "ward",
+      "mode": "motorcar",
+      "slot": "midday",
+      "cases": 40,
+      "reachable": 33,
+      "unreachable": 7,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 0.9245,
+      "dijkstra_median_ms_reachable": 1.4485,
+      "astar_expansions_reachable": 11154,
+      "dijkstra_expansions_reachable": 28255
+    },
+    {
+      "scope": "ward",
+      "mode": "motorcycle",
+      "slot": "morning",
+      "cases": 40,
+      "reachable": 37,
+      "unreachable": 3,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 1.2721,
+      "dijkstra_median_ms_reachable": 2.7348,
+      "astar_expansions_reachable": 16815,
+      "dijkstra_expansions_reachable": 47873
+    },
+    {
+      "scope": "ward",
+      "mode": "motorcycle",
+      "slot": "midday",
+      "cases": 40,
+      "reachable": 37,
+      "unreachable": 3,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 1.2382,
+      "dijkstra_median_ms_reachable": 2.5611,
+      "astar_expansions_reachable": 16807,
+      "dijkstra_expansions_reachable": 47835
+    },
+    {
+      "scope": "ward",
+      "mode": "foot",
+      "slot": "morning",
+      "cases": 40,
+      "reachable": 39,
+      "unreachable": 1,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 2.5547,
+      "dijkstra_median_ms_reachable": 7.9523,
+      "astar_expansions_reachable": 34632,
+      "dijkstra_expansions_reachable": 118080
+    },
+    {
+      "scope": "ward",
+      "mode": "foot",
+      "slot": "midday",
+      "cases": 40,
+      "reachable": 39,
+      "unreachable": 1,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 2.8146,
+      "dijkstra_median_ms_reachable": 7.9701,
+      "astar_expansions_reachable": 34632,
+      "dijkstra_expansions_reachable": 118080
+    },
+    {
+      "scope": "buffer",
+      "mode": "motorcar",
+      "slot": "morning",
+      "cases": 40,
+      "reachable": 35,
+      "unreachable": 5,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 1.274,
+      "dijkstra_median_ms_reachable": 3.4899,
+      "astar_expansions_reachable": 14034,
+      "dijkstra_expansions_reachable": 64796
+    },
+    {
+      "scope": "buffer",
+      "mode": "motorcar",
+      "slot": "midday",
+      "cases": 40,
+      "reachable": 35,
+      "unreachable": 5,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 1.3559,
+      "dijkstra_median_ms_reachable": 5.7652,
+      "astar_expansions_reachable": 14008,
+      "dijkstra_expansions_reachable": 65188
+    },
+    {
+      "scope": "buffer",
+      "mode": "motorcycle",
+      "slot": "morning",
+      "cases": 40,
+      "reachable": 37,
+      "unreachable": 3,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 2.0885,
+      "dijkstra_median_ms_reachable": 7.8054,
+      "astar_expansions_reachable": 19721,
+      "dijkstra_expansions_reachable": 104028
+    },
+    {
+      "scope": "buffer",
+      "mode": "motorcycle",
+      "slot": "midday",
+      "cases": 40,
+      "reachable": 37,
+      "unreachable": 3,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 1.8871,
+      "dijkstra_median_ms_reachable": 7.3547,
+      "astar_expansions_reachable": 19715,
+      "dijkstra_expansions_reachable": 103993
+    },
+    {
+      "scope": "buffer",
+      "mode": "foot",
+      "slot": "morning",
+      "cases": 40,
+      "reachable": 39,
+      "unreachable": 1,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 3.4502,
+      "dijkstra_median_ms_reachable": 15.291,
+      "astar_expansions_reachable": 39334,
+      "dijkstra_expansions_reachable": 211741
+    },
+    {
+      "scope": "buffer",
+      "mode": "foot",
+      "slot": "midday",
+      "cases": 40,
+      "reachable": 39,
+      "unreachable": 1,
+      "unsnapped": 0,
+      "algorithm_agreement": 40,
+      "astar_median_ms_reachable": 3.6457,
+      "dijkstra_median_ms_reachable": 17.9202,
+      "astar_expansions_reachable": 39334,
+      "dijkstra_expansions_reachable": 211741
+    }
+  ],
+  "qa": {
+    "audited_context_ways": 3530,
+    "valid_context_lines": 3530,
+    "context_rule_errors": 0,
+    "ward_candidate_records": 284,
+    "ward_counts_by_code": {
+      "self_intersection": 1,
+      "junction_without_shared_node": 1,
+      "unmatched_endpoint": 276,
+      "near_miss_endpoint": 6
+    },
+    "ward_priority_counts": {
+      "topology_review": 8,
+      "low_priority_endpoint": 252,
+      "tagged_endpoint": 24
+    },
+    "ward_topology_review_unique_ways": 8,
+    "total_triage_records": 1105,
+    "excluded_legacy_codes": [
+      "conditional_tags_unsupported",
+      "disconnected_component",
+      "empty_motorcar_graph",
+      "unsupported_turn_restrictions"
+    ]
+  },
+  "ablation": {
+    "motorcar": {
+      "cases": 40,
+      "changed": 3
+    },
+    "motorcycle": {
+      "cases": 40,
+      "changed": 0
+    }
+  },
+  "experimental_index": {
+    "score_0_100": 94.58,
+    "metrics": {
+      "geometry_validity": 1.0,
+      "topology_unflagged_proxy": 0.9942321557317952,
+      "named_major_residential_coverage": 0.9205298013245033,
+      "motorcar_largest_component_share": 0.920672,
+      "buffer_motorcar_reachability": 0.875
+    },
+    "weights": {
+      "geometry_validity": 0.2,
+      "topology_unflagged_proxy": 0.25,
+      "named_major_residential_coverage": 0.2,
+      "motorcar_largest_component_share": 0.15,
+      "buffer_motorcar_reachability": 0.2
+    },
+    "warning": "Uncalibrated research index, not OSM accuracy or coverage certification. Mixed-context proxies."
+  },
+  "elapsed_seconds": 7.502
+}

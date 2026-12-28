@@ -1,0 +1,6 @@
+Component sizes: [1503, 135, 12, 10, 9, 6, 4, 4, 4, 4, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+WE-01 unreachable None Different weak components
+EW-02 unreachable None Different weak components
+NS-03 reachable 705.23 Directed path found
+SN-04 reachable 840.1 Directed path found
+SW-SE-05 unreachable None No directed path within same weak component

@@ -1,0 +1,5 @@
+Road parts: 1387 | Errors: 0 | Warnings: 564 | Components: 31
+
+real	0m0.927s
+user	0m0.803s
+sys	0m0.121s
