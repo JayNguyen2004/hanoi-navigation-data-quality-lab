@@ -179,3 +179,5 @@ The earlier synthetic fixtures and original ward analysis are preserved in the [
 ## License and attribution
 
 Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This applies to the included OSM sources and adapted database exports. Software ownership/permissions and licensing must be confirmed before public redistribution; see [LICENSE_NOTE.md](LICENSE_NOTE.md). No new code license was assumed.
+
+[![Live Demo](https://img.shields.io/badge/Live-Demo-087f71)](https://jaynguyen2004.github.io/hanoi-navigation-data-quality-lab/)
