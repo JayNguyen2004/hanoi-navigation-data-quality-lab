@@ -4,6 +4,8 @@
 
 An experimental navigation-data engineering project for Hanoi. It preserves OSM topology, prepares road networks using actual GIS boundaries, audits candidate defects, builds profile-specific directed graphs, applies supported turn restrictions, compares A* and Dijkstra, and produces GIS-ready evidence and an offline routing dashboard.
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-087f71)](https://jaynguyen2004.github.io/hanoi-navigation-data-quality-lab/)
+
 ![Version](https://img.shields.io/badge/version-3.0.0-087f71) ![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab) ![Tests](https://img.shields.io/badge/local_tests-83%2F83_passed-087f71) ![QGIS](https://img.shields.io/badge/QGIS-3.40.6-589632)
 
 [Results](#results) · [Data](#datasets-and-provenance) · [Quick start](#quick-start) · [Architecture](#architecture) · [Limitations](#limitations) · [Evidence files](results/README.md)
@@ -180,4 +182,5 @@ The earlier synthetic fixtures and original ward analysis are preserved in the [
 
 Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). This applies to the included OSM sources and adapted database exports. Software ownership/permissions and licensing must be confirmed before public redistribution; see [LICENSE_NOTE.md](LICENSE_NOTE.md). No new code license was assumed.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-087f71)](https://jaynguyen2004.github.io/hanoi-navigation-data-quality-lab/)
+
+
